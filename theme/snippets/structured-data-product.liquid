@@ -1,0 +1,85 @@
+{%- comment -%}
+  Product structured data. Offers are only emitted for products that are genuinely sold online
+  (priced, in stock, not quote-only) so search engines never see a zero or invented price.
+  "sku" is the catalogue number as printed. No mpn or brand is output: the catalogue does not confirm
+  manufacturer part numbers or a product brand, and the vendor field holds the distributor.
+  Accepts: product, quote_only
+{%- endcomment -%}
+{%- liquid
+  assign base = shop.url
+  assign desc = product.metafields.custom.summary.value | default: product.description | replace: '</', ' </' | replace: '<br', ' <br' | strip_html | strip_newlines | replace: '  ', ' ' | replace: '  ', ' ' | replace: '&amp;', '&' | strip | truncate: 4000
+-%}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    {%- if product.variants.size > 1 %}
+    "@type": "ProductGroup",
+    "productGroupID": {{ product.handle | json }},
+    "variesBy": [
+      {%- for o in product.options -%}
+        {%- case o -%}
+          {%- when 'Material' -%}"https://schema.org/material"
+          {%- when 'Size' -%}"https://schema.org/size"
+          {%- else -%}{{ o | json }}
+        {%- endcase -%}{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ],
+    {%- else %}
+    "@type": "Product",
+    {%- if product.selected_or_first_available_variant.sku != blank %}"sku": {{ product.selected_or_first_available_variant.sku | json }},{% endif %}
+    {%- endif %}
+    "@id": {{ base | append: product.url | append: '#product' | json }},
+    "name": {{ product.title | json }},
+    "url": {{ base | append: product.url | json }},
+    "description": {{ desc | json }},
+    {%- if product.featured_media %}
+    "image": [{% for m in product.media limit: 4 %}{{ m | image_url: width: 1200 | prepend: 'https:' | json }}{% unless forloop.last %},{% endunless %}{% endfor %}],
+    {%- endif %}
+    {%- if product.type != blank %}"category": {{ product.type | json }},{% endif %}
+    "audience": { "@type": "MedicalAudience", "audienceType": "Clinician" },
+    {%- if product.variants.size > 1 %}
+    "hasVariant": [
+      {%- for v in product.variants -%}
+        {
+          "@type": "Product",
+          "@id": {{ base | append: v.url | append: '#variant' | json }},
+          "name": {{ product.title | append: ' – ' | append: v.title | json }},
+          "url": {{ base | append: v.url | json }},
+          {%- if v.sku != blank %}"sku": {{ v.sku | json }},{% endif %}
+          {%- for o in product.options -%}
+            {%- case o -%}
+              {%- when 'Material' -%}"material": {{ v.options[forloop.index0] | json }},
+              {%- when 'Size' -%}"size": {{ v.options[forloop.index0] | json }},
+            {%- endcase -%}
+          {%- endfor %}
+          {%- unless quote_only or v.price == 0 %}
+          "offers": {
+            "@type": "Offer",
+            "url": {{ base | append: v.url | json }},
+            "priceCurrency": {{ cart.currency.iso_code | json }},
+            "price": {{ v.price | divided_by: 100.0 | json }},
+            "availability": {% if v.available %}"https://schema.org/InStock"{% else %}"https://schema.org/OutOfStock"{% endif %},
+            "itemCondition": "https://schema.org/NewCondition",
+            "seller": { "@id": {{ base | append: '/#organization' | json }} }
+          },
+          {%- endunless %}
+          "isVariantOf": { "@id": {{ base | append: product.url | append: '#product' | json }} }
+        }{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ]
+    {%- else -%}
+      {%- assign v = product.selected_or_first_available_variant -%}
+      {%- unless quote_only or v.price == 0 %},
+    "offers": {
+      "@type": "Offer",
+      "url": {{ base | append: product.url | json }},
+      "priceCurrency": {{ cart.currency.iso_code | json }},
+      "price": {{ v.price | divided_by: 100.0 | json }},
+      "availability": {% if v.available %}"https://schema.org/InStock"{% else %}"https://schema.org/OutOfStock"{% endif %},
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": { "@id": {{ base | append: '/#organization' | json }} }
+    }
+      {%- endunless -%}
+    {%- endif %}
+  }
+</script>

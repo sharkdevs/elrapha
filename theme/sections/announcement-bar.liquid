@@ -1,0 +1,22 @@
+<div class="announcement">
+  <div class="page-width">
+    <p style="margin:0;">{{ section.settings.text }}</p>
+    {%- if section.settings.show_contacts -%}
+      <div class="announcement__links">
+        {%- if settings.contact_phone_display != blank -%}<a href="tel:{{ settings.contact_phone_e164 }}">{{ settings.contact_phone_display }}</a>{%- endif -%}
+        {%- if settings.contact_email != blank -%}<a href="mailto:{{ settings.contact_email }}">{{ settings.contact_email }}</a>{%- endif -%}
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Announcement bar",
+  "enabled_on": { "groups": ["header"] },
+  "settings": [
+    { "type": "inline_richtext", "id": "text", "label": "Text", "default": "Orthopaedic trauma implants for hospitals across Kenya and East Africa" },
+    { "type": "checkbox", "id": "show_contacts", "label": "Show phone and email", "default": true }
+  ]
+}
+{% endschema %}

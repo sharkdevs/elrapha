@@ -1,0 +1,58 @@
+{%- comment -%}
+  Product card. Accepts: product, lazy (default true), heading (h2|h3, default h3)
+{%- endcomment -%}
+{%- liquid
+  capture buyable
+    render 'is-buyable', product: product
+  endcapture
+  assign bone_label = ''
+  for tag in product.tags
+    if tag contains 'bone-'
+      capture bone_label
+        render 'tag-label', tag: tag
+      endcapture
+      break
+    endif
+  endfor
+  assign skus = ''
+  for v in product.variants
+    if v.sku != blank
+      assign skus = skus | append: v.sku | append: '|'
+    endif
+  endfor
+  assign skus = skus | split: '|' | uniq
+  assign heading = heading | default: 'h3'
+  assign loading = 'lazy'
+  if lazy == false
+    assign loading = 'eager'
+  endif
+  capture payload
+    render 'quote-payload', product: product
+  endcapture
+-%}
+<article class="card" data-product-card>
+  <div class="tile" aria-hidden="true">
+    {%- if product.featured_media -%}
+      {{- product.featured_media | image_url: width: 640 | image_tag: loading: loading, widths: '240, 360, 480, 640', sizes: '(min-width: 1320px) 290px, (min-width: 990px) 25vw, (min-width: 560px) 33vw, 50vw', alt: '' -}}
+    {%- else -%}
+      {{- 'product-1' | placeholder_svg_tag -}}
+    {%- endif -%}
+  </div>
+  <div class="card__body">
+    <p class="card__meta">{{ product.type }}{% if bone_label != blank %} · {{ bone_label }}{% endif %}</p>
+    <{{ heading }} class="card__title"><a href="{{ product.url }}">{{ product.title }}</a></{{ heading }}>
+    {%- if skus.size > 0 -%}
+      <p class="card__codes">{%- for s in skus -%}<span class="nowrap">{{ s }}</span>{%- unless forloop.last %} · {% endunless -%}{%- endfor -%}</p>
+    {%- endif -%}
+    <div class="card__foot">
+      {%- if buyable == 'true' -%}
+        <span class="card__price">{{ product.price_min | money }}</span>
+      {%- else -%}
+        <span class="card__price card__price--quote">{{ 'products.price_on_quotation' | t }}</span>
+      {%- endif -%}
+      <button type="button" class="btn btn--sm btn--ghost card__add" data-quote-add data-quote-product="{{ payload | strip | escape }}" aria-label="{{ 'quote.add_named' | t: title: product.title | escape }}"{% if product.variants.size > 1 %} aria-haspopup="dialog"{% endif %}>
+        {%- render 'icon', name: 'plus', class: 'icon--sm' -%}{{ 'quote.add_short' | t }}
+      </button>
+    </div>
+  </div>
+</article>

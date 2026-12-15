@@ -1,0 +1,164 @@
+[
+  {
+    "id": "p51_01",
+    "pdf_page": 51,
+    "printed_page": "49",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CORTICAL SCREW 3.5MM (20 TPI) (NON SELF TAPPING) (SELF TAPPING)",
+    "name": "Cortical Screw 3.5mm (20 TPI) (Non Self Tapping) (Self Tapping)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.3.5CSNSTSS",
+    "codes_tit_printed": "S23.3.5CSNSTTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "3.5mm"
+      },
+      {
+        "label": "Length (Hex Drive)",
+        "value": "10.0mm To 60.0mm (Diff. 2.0mm), 60.0mm To 130.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Length (Star Drive)",
+        "value": ""
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Value cell is merged across the LENGTH (HEX DRIVE) and LENGTH (STAR DRIVE) rows; the single printed value sits beside the Hex Drive row, Star Drive has no separate value (recorded as empty) - the value may apply to both. DUPLICATE: same product, codes and length values printed again on p52_06 (p52_06 has a single 'Length' row). Only one code per material although title offers non self tapping and self tapping (code contains 'NST')."
+  },
+  {
+    "id": "p51_02",
+    "pdf_page": 51,
+    "printed_page": "49",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CORTICAL SCREW 4.5MM (NON SELF TAPPING) (SELF TAPPING)",
+    "name": "Cortical Screw 4.5mm (Non Self Tapping) (Self Tapping)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.CS4.5NSTSS",
+    "codes_tit_printed": "S23.CS4.5NSTTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "4.5mm"
+      },
+      {
+        "label": "Length (Hex Drive)",
+        "value": "12.0mm To 100.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Length (Star Drive)",
+        "value": ""
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "LENGTH (STAR DRIVE) row is printed with an empty value cell. Code pattern 'CS4.5' differs from sibling 3.5mm code 'S23.3.5CSNST..'. Only one code per material although title offers non self tapping and self tapping."
+  },
+  {
+    "id": "p51_03",
+    "pdf_page": 51,
+    "printed_page": "49",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CANCELLOUS SCREW 4.0MM ( HALF THREAD , FULL THREAD )",
+    "name": "Cancellous Screw 4.0mm (Half Thread, Full Thread)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.4CCSHTSS",
+    "codes_tit_printed": "S23.4CCSHTTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "4.0mm"
+      },
+      {
+        "label": "Length (Half Thread)",
+        "value": "4.0mm To 60.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Length (Full Thread)",
+        "value": "20.0mm To 120.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Half Thread length printed starting at '4.0mm' (verified by zoom) - looks implausible (possibly intended 14.0mm/40.0mm); kept as printed. Only one code per material (contains 'HT' = half thread) for both half and full thread."
+  },
+  {
+    "id": "p51_04",
+    "pdf_page": 51,
+    "printed_page": "49",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CANCELLOUS SCREW 6.5MM ( 16MM, 32MM, FULL THREAD )",
+    "name": "Cancellous Screw 6.5mm (16mm, 32mm, Full Thread)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.6.5CCS16TSS",
+    "codes_tit_printed": "S23.6.5CCS16TTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "6.5mm"
+      },
+      {
+        "label": "Length (Full Thread)",
+        "value": "10.0mm To 120.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Photo shows three variants (16mm thread, 32mm thread, full thread) but only one code per material (contains '16T'). Same codes also appear on p53_01 (product detail page for the 6.5mm cancellous screw)."
+  },
+  {
+    "id": "p51_05",
+    "pdf_page": 51,
+    "printed_page": "49",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "MALLEOLAR SCREW 4.5MM",
+    "name": "Malleolar Screw 4.5mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.MS4.5SS",
+    "codes_tit_printed": "S23.MS4.5TT",
+    "code_label_anomaly": "Right-hand (titanium) column label is printed 'Cat No. SS :-' instead of 'Cat No. TIT :-'; the code itself ends in TT (S23.MS4.5TT).",
+    "specs": [
+      {
+        "label": "Size",
+        "value": "4.5mm"
+      },
+      {
+        "label": "Length",
+        "value": "10.0mm To 120.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Code label anomaly: right column reads 'Cat No. SS :- S23.MS4.5TT'. codes_tit_printed holds the right-column code as printed."
+  }
+]

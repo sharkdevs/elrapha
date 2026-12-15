@@ -1,0 +1,38 @@
+{%- assign c = section.settings.collection -%}
+<section class="section{% if section.settings.pale %} section--pale{% endif %}" aria-labelledby="Featured-{{ section.id }}">
+  <div class="page-width">
+    <div class="section-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 id="Featured-{{ section.id }}">{{ section.settings.heading | default: c.title }}</h2>
+        {%- if section.settings.text != blank -%}<p>{{ section.settings.text }}</p>{%- endif -%}
+      </div>
+      {%- if c != blank -%}<a class="link-arrow" href="{{ c.url }}">{{ 'collections.view_all_count' | t: count: c.products_count }}</a>{%- endif -%}
+    </div>
+    {%- if c != blank -%}
+      <div class="grid grid--products">
+        {%- for product in c.products limit: section.settings.limit -%}
+          {%- render 'product-card', product: product -%}
+        {%- endfor -%}
+      </div>
+    {%- else -%}
+      <p class="empty-state">{{ 'collections.choose_collection' | t }}</p>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured collection",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Featured range" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "text", "id": "text", "label": "Text" },
+    { "type": "collection", "id": "collection", "label": "Collection" },
+    { "type": "range", "id": "limit", "label": "Products to show", "min": 4, "max": 16, "step": 4, "default": 8 },
+    { "type": "checkbox", "id": "pale", "label": "Pale background", "default": false }
+  ],
+  "presets": [ { "name": "Featured collection" } ]
+}
+{% endschema %}

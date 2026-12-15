@@ -1,0 +1,152 @@
+[
+  {
+    "id": "p13_01",
+    "pdf_page": 13,
+    "printed_page": "11",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "INTERLOCKING NAIL CAP",
+    "name": "Interlocking Nail Cap",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.ILNCSS",
+    "codes_tit_printed": "S23.ILNCTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "Nail & Bone Fixation"
+      },
+      {
+        "label": "Length",
+        "value": "0.0mm, 5.0m, 10.0mm, 15.0mm, 20.0mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Shows 5 nail caps of increasing length; the printed size captions under the photo (0.0MM, 5.0MM, 10.0MM, 15.0MM, 20.0MM) are correctly excluded from the crop.",
+    "confidence": "high",
+    "notes": "Length value prints '5.0m' (apparent typo for 5.0mm; image captions read '5.0MM'); transcribed as printed. Group header reads 'NON-LOCKED SCREW' for a nail cap; 'Size' row value is 'Nail & Bone Fixation' (a use description rather than a size)."
+  },
+  {
+    "id": "p13_02",
+    "pdf_page": 13,
+    "printed_page": "11",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "LOCKING BOLT - 3.0MM",
+    "name": "Locking Bolt - 3.0mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.LB3SS",
+    "codes_tit_printed": "S23.LB3TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "3.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "10.0mm To 120.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p13_03",
+    "pdf_page": 13,
+    "printed_page": "11",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "LOCKING BOLT - 3.7MM",
+    "name": "Locking Bolt - 3.7mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.LB3.7SS",
+    "codes_tit_printed": "S23.LB3.7TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "3.7mm"
+      },
+      {
+        "label": "Length",
+        "value": "10.0mm To 120.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p13_04",
+    "pdf_page": 13,
+    "printed_page": "11",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "LOCKING BOLT - 3.9MM",
+    "name": "Locking Bolt - 3.9mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.LB3.9SS",
+    "codes_tit_printed": "S23.LB3.9TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "3.9mm"
+      },
+      {
+        "label": "Length",
+        "value": "10.0mm To 50.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p13_05",
+    "pdf_page": 13,
+    "printed_page": "11",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "LOCKING BOLT - 4.0MM",
+    "name": "Locking Bolt - 4.0mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.LB4SS",
+    "codes_tit_printed": "S23.LB4TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "4.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "20.0mm To 80.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  }
+]

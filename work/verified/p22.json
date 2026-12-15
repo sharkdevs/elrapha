@@ -1,0 +1,178 @@
+[
+  {
+    "id": "p22_01",
+    "pdf_page": 22,
+    "printed_page": "20",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "RADIAL HEAD RIM LOCKED PLATE",
+    "name": "Radial Head Rim Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.RHRLPSS",
+    "codes_tit_printed": "S23.RHRLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Radius Head Plate For A Mason Type Neck Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm & 2.7mm Cortex Locked Screw, 2.4mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 6 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p22_02",
+    "pdf_page": 22,
+    "printed_page": "20",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "DISTAL RADIUS LOCKED PLATE",
+    "name": "Distal Radius Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.DRLPSS",
+    "codes_tit_printed": "S23.DRLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Radius Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw (For S.S), 3.5mm Cortical Screw 3.0mm Cortex Locked Screw (For TIT)"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top edge of the plate head is clipped in the crop (whitened corner removes the upper rim of the top hole), leaving a small spike artefact at the top.",
+    "confidence": "high",
+    "notes": "Screw value printed on two lines with no comma between '3.5mm Cortical Screw' and '3.0mm Cortex Locked Screw (For TIT)'."
+  },
+  {
+    "id": "p22_03",
+    "pdf_page": 22,
+    "printed_page": "20",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "DISTAL RADIUS ANATOMICAL LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Distal Radius Anatomical Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.DRALPLSS/S23.DRALPRSS",
+    "codes_tit_printed": "S23.DRALPLTT /S23.DRALPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fractures And Osteotomies Of The Distal Part Of Radius"
+      },
+      {
+        "label": "Screw",
+        "value": "2.7mm Cortex Locked Screw, 2.7mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 6 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top corner of the plate head (around the uppermost hole) is clipped/whitened in the crop, leaving a sharp notch.",
+    "confidence": "high",
+    "notes": "Code pairs printed with irregular spacing: SS pair has no spaces around '/', TIT pair has a space before '/' only."
+  },
+  {
+    "id": "p22_04",
+    "pdf_page": 22,
+    "printed_page": "20",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "T - OBLIQUE LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "T-Oblique Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.TOLPLSS / S23.TOLPRSS",
+    "codes_tit_printed": "S23.TOLPLTT / S23.TOLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Radius Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw (For S.S), 3.5mm Cortical Screw 3.0mm Cortex Locked Screw (For TIT)"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop bbox starts below the top of the T-head: the upper part of the plate head is cut off in the crop.",
+    "confidence": "high",
+    "notes": "Screw value printed on two lines with no comma between '3.5mm Cortical Screw' and '3.0mm Cortex Locked Screw (For TIT)'."
+  },
+  {
+    "id": "p22_05",
+    "pdf_page": 22,
+    "printed_page": "20",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "DISTAL ULNA LOCKED PLATE",
+    "name": "Distal Ulna Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "ULNA BONE",
+    "codes_ss_printed": "S23.DULPSS",
+    "codes_tit_printed": "S23.DULPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fracture, Non Union And Osteotomy Of Small Bones Including Ulna."
+      },
+      {
+        "label": "Screw",
+        "value": "2.7mm Cortical Screw, 2.4mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 6 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-left (rounded) end of the plate is clipped/whitened in the crop, leaving a square notch.",
+    "confidence": "high",
+    "notes": ""
+  }
+]

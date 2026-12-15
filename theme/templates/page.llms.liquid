@@ -1,0 +1,76 @@
+{%- layout none -%}
+{%- comment -%}
+  Plain-text (Markdown-style) summary for AI assistants. Shopify serves page templates as text/html,
+  so the summary is wrapped in a minimal HTML document with a <pre> block to stay readable everywhere.
+{%- endcomment -%}
+<!doctype html>
+<html lang="{{ request.locale.iso_code | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }} | {{ shop.name | escape }}</title>
+<link rel="canonical" href="{{ canonical_url }}">
+<meta name="description" content="{{ page.content | strip_html | strip_newlines | truncate: 160 | escape }}">
+<style>body{margin:24px auto;max-width:980px;padding:0 16px;color:#1b0f45;background:#fff}pre{font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}a{color:#4e2f85}</style>
+</head>
+<body>
+<pre>
+# {{ shop.name | escape }}
+
+> {{ settings.seo_org_description | escape }}
+
+Tagline: {{ settings.brand_tagline | escape }}
+{%- if settings.contact_phone_display != blank %}
+Phone: {{ settings.contact_phone_display | escape }} ({{ settings.contact_phone_e164 | escape }})
+{%- endif %}
+{%- if settings.contact_email != blank %}
+Email: {{ settings.contact_email | escape }}
+{%- endif %}
+Website: {{ shop.url }}
+Quotation requests: {{ shop.url }}{{ settings.quote_page_url | default: '/pages/quote' }}
+
+Ordering: prices are given on quotation. Send a multi-item list with material, side, size and quantity from the quote page.
+
+Catalogue numbers: shown exactly as printed in the Elrapha Orthomed Supplies trauma product catalogue. Most end in SS (stainless steel) or TT (titanium). Exceptions exist: some numbers are printed for more than one product or option, some suffixes differ from the material listed beside them and some options have no printed number. Quote the material, side and version together with the number. The numbers are Elrapha catalogue numbers, not confirmed manufacturer part numbers.
+
+{{ page.content | strip_html | strip | escape }}
+
+## Product ranges
+{% for c in collections -%}
+{%- unless c.handle == 'all' or c.handle == 'frontpage' or c.handle contains '-implants' %}
+- [{{ c.title | escape }}]({{ shop.url }}{{ c.url }}): {{ c.products_count }} products. {{ c.description | split: '</p>' | first | strip_html | strip_newlines | replace: '&amp;', '&' | strip | escape }}
+{%- endunless -%}
+{%- endfor %}
+
+## Implants by anatomy
+Plates, nails and the femoral neck system are grouped by the bone named in the catalogue. Locked and non-locked screws, interlocking bolts and nail caps are listed by system only.
+{% for c in collections -%}
+{%- if c.handle contains '-implants' %}
+- [{{ c.title | escape }}]({{ shop.url }}{{ c.url }}): {{ c.products_count }} products
+{%- endif -%}
+{%- endfor %}
+
+## Catalogue
+{% paginate collections.all.products by 250 -%}
+{%- for product in collections.all.products %}
+- [{{ product.title | escape }}]({{ shop.url }}{{ product.url }}) – {{ product.type | escape }}
+  {%- assign parts = '' -%}
+  {%- for v in product.variants -%}
+    {%- if v.sku != blank -%}
+      {%- capture part -%}{{ v.sku }}{% unless product.has_only_default_variant %} ({{ v.title }}){% endunless %}{%- endcapture -%}
+      {%- assign parts = parts | append: part | append: '@@' -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if parts != blank %}; Cat. No. {{ parts | split: '@@' | join: ', ' | escape }}{% endif %}
+{%- endfor %}
+{%- endpaginate %}
+
+## Key pages
+- [Catalogue number index]({{ shop.url }}/pages/catalogue-index)
+- [Frequently asked questions]({{ shop.url }}/pages/faq)
+- [About us]({{ shop.url }}/pages/about-us)
+- [Contact]({{ shop.url }}/pages/contact)
+- [Request a quotation]({{ shop.url }}{{ settings.quote_page_url | default: '/pages/quote' }})
+</pre>
+</body>
+</html>

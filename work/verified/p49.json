@@ -1,0 +1,168 @@
+[
+  {
+    "id": "p49_01",
+    "pdf_page": 49,
+    "printed_page": "47",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "MOUNTING BLOCK",
+    "name": "Mounting Block",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.MBSS",
+    "codes_tit_printed": "S23.MBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Used To Adapt Plate With Cerclage Wire When Screws Cannot Be Applied"
+      },
+      {
+        "label": "Size",
+        "value": "3.0mm, 4.0mm, 5.0mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Photo shows three mounting blocks of different sizes. Single code per material for all sizes."
+  },
+  {
+    "id": "p49_02",
+    "pdf_page": 49,
+    "printed_page": "47",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CANCELLOUS LOCKED SCREW 6.5MM ( CANNULATED AND SOLID )",
+    "name": "Cancellous Locked Screw 6.5mm (Cannulated And Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.6.5CLS16THDSS",
+    "codes_tit_printed": "S23.6.5CLS16THDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Fibula Fracture"
+      },
+      {
+        "label": "Size",
+        "value": "6.5mm"
+      },
+      {
+        "label": "Length",
+        "value": "20.0mm To 120.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Photo shows three screw variants (two partially threaded, one fully threaded). 'Distal Fibula Fracture' as Suitable For for a 6.5mm cancellous screw printed as-is. Code contains '16T' (16mm thread) though title says cannulated and solid."
+  },
+  {
+    "id": "p49_03",
+    "pdf_page": 49,
+    "printed_page": "47",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CANCELLOUS LOCKED SCREW 5.0MM ( SOLID )",
+    "name": "Cancellous Locked Screw 5.0mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.5CLSHDSS",
+    "codes_tit_printed": "S23.5CLSHDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Length (Hex Drive)",
+        "value": "20.0mm To 120.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Length (Star Drive)",
+        "value": "20.0mm To 78.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Size",
+        "value": "5.0mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p49_04",
+    "pdf_page": 49,
+    "printed_page": "47",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CORTEX LOCKED PLATE 5.0MM ( SOLID )",
+    "name": "Cortex Locked Plate 5.0mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.5COLSSDSS",
+    "codes_tit_printed": "S23.5COLSSDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Length (Hex Drive)",
+        "value": "06.0mm To 120.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Length (Star Drive)",
+        "value": "06.0mm To 100.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Size",
+        "value": "5.0mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title printed 'CORTEX LOCKED PLATE' although the item is a screw (LOCKED SCREW section, screw photo, length rows) - likely typo for 'CORTEX LOCKED SCREW'; kept as printed. Code uses 'COLSSD' whereas sibling codes use 'COLSHD'."
+  },
+  {
+    "id": "p49_05",
+    "pdf_page": 49,
+    "printed_page": "47",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CORTEX LOCKED SCREW 4.0MM ( SOLID )",
+    "name": "Cortex Locked Screw 4.0mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.4COLSHDSS",
+    "codes_tit_printed": "S23.4COLSHDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Length (Hex Drive)",
+        "value": "06.0mm To 90.0mm (Diff. 2.0mm), 90.0mm To 120.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Length (Star Drive)",
+        "value": "10.0mm To 60.0mm (Diff. 2.0mm), To 100.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Size",
+        "value": "4.0mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Star Drive length second range printed without a start value ('To 100.0mm ( Diff. 2.0mm )'); kept as printed."
+  }
+]

@@ -1,0 +1,24 @@
+{%- render 'breadcrumbs' -%}
+<div class="page-hero"><div class="page-width"><h1>{{ blog.title }}</h1></div></div>
+<section class="section section--tight">
+  <div class="page-width">
+    {%- paginate blog.articles by 12 -%}
+      <div class="grid grid--products">
+        {%- for article in blog.articles -%}
+          <article class="card">
+            {%- if article.image -%}<div class="tile" style="aspect-ratio:16/10;">{{ article.image | image_url: width: 640 | image_tag: loading: 'lazy', alt: article.image.alt | default: '' , widths: '320, 480, 640', sizes: '(min-width: 990px) 25vw, 50vw' }}</div>{%- endif -%}
+            <div class="card__body">
+              <p class="card__meta">{{ article.published_at | time_tag: format: 'date' }}</p>
+              <h2 class="card__title"><a href="{{ article.url }}">{{ article.title }}</a></h2>
+              <p style="color:var(--muted);font-size:.9rem;">{{ article.excerpt_or_content | strip_html | truncatewords: 24 }}</p>
+            </div>
+          </article>
+        {%- endfor -%}
+      </div>
+      {%- render 'pagination', paginate: paginate -%}
+    {%- endpaginate -%}
+  </div>
+</section>
+{% schema %}
+{ "name": "Blog", "tag": "section", "settings": [] }
+{% endschema %}

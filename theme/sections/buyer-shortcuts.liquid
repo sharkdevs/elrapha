@@ -1,0 +1,50 @@
+<div class="page-width">
+  <div class="shortcuts">
+    {%- for block in section.blocks -%}
+      {%- liquid
+        assign url = block.settings.url
+        case block.settings.action
+          when 'call'
+            assign url = 'tel:' | append: settings.contact_phone_e164
+          when 'email'
+            assign url = 'mailto:' | append: settings.contact_email
+          when 'quote'
+            assign url = settings.quote_page_url | default: '/pages/quote'
+        endcase
+      -%}
+      <a class="shortcut" href="{{ url }}" {{ block.shopify_attributes }}>
+        <span class="shortcut__icon">{% render 'icon', name: block.settings.icon %}</span>
+        <span>
+          <strong>{{ block.settings.title }}</strong>
+          <span>{{ block.settings.text | replace: '[phone]', settings.contact_phone_display }}</span>
+        </span>
+      </a>
+    {%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Buyer shortcuts",
+  "tag": "section",
+  "class": "section-shortcuts",
+  "max_blocks": 4,
+  "blocks": [
+    {
+      "type": "shortcut",
+      "name": "Shortcut",
+      "settings": [
+        { "type": "select", "id": "icon", "label": "Icon", "default": "quote", "options": [
+          { "value": "quote", "label": "Quote" }, { "value": "hash", "label": "Catalogue number" }, { "value": "bone", "label": "Anatomy" },
+          { "value": "phone", "label": "Phone" }, { "value": "mail", "label": "Email" }, { "value": "file", "label": "Document" }, { "value": "grid", "label": "Grid" } ] },
+        { "type": "text", "id": "title", "label": "Title", "default": "Request a quotation" },
+        { "type": "text", "id": "text", "label": "Text", "default": "Build a multi-item list with sizes and quantities.", "info": "[phone] inserts the phone number." },
+        { "type": "select", "id": "action", "label": "Action", "default": "link", "options": [
+          { "value": "link", "label": "Link (URL below)" }, { "value": "quote", "label": "Quote page" }, { "value": "call", "label": "Call phone number" }, { "value": "email", "label": "Email" } ] },
+        { "type": "url", "id": "url", "label": "URL" }
+      ]
+    }
+  ],
+  "presets": [ { "name": "Buyer shortcuts" } ]
+}
+{% endschema %}

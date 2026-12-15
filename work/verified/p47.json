@@ -1,0 +1,141 @@
+[
+  {
+    "id": "p47_01",
+    "pdf_page": 47,
+    "printed_page": "45",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "ACETABULAR SURFACE PLATE",
+    "name": "Acetabular Surface Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.ASPSS",
+    "codes_tit_printed": "S23.ASPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Quadrilateral Surface Commination Associated With Acetabular Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Small, Medium & Large"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Photo shows three sizes labelled LARGE, MEDIUM, SMALL (labels are in the card below the photo, not part of the title; crop excludes them). Single code per material for all sizes. 'Commination' printed (likely typo of 'Comminution'). Hole row lists sizes rather than hole counts."
+  },
+  {
+    "id": "p47_02",
+    "pdf_page": 47,
+    "printed_page": "45",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "FIBULA LATERAL DISTAL PLATE ( LEFT & RIGHT )",
+    "name": "Fibula Lateral Distal Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FIBULA BONE",
+    "codes_ss_printed": "S23.FLDPLSS / S23.FLDPRSS",
+    "codes_tit_printed": "S23.FLDPLTT / S23.FLDPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Fibula Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 11 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p47_03",
+    "pdf_page": 47,
+    "printed_page": "45",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CALCANEUM PLATE",
+    "name": "Calcaneum Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.CPSS",
+    "codes_tit_printed": "S23.CPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Calcaneum Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Photo shows three calcaneum plate variants together."
+  },
+  {
+    "id": "p47_04",
+    "pdf_page": 47,
+    "printed_page": "45",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "WAVE PLATE",
+    "name": "Wave Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.WPSS",
+    "codes_tit_printed": "S23.WPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra- Articular Calcaneal Fracture Dislocated Calcaneal Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0 mm Cancellous Screw, 4.0 mm Cannulated Cancellous Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Small, Medium & Large"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Suitable For printed on two lines with no separating comma ('Intra- Articular Calcaneal Fracture' / 'Dislocated Calcaneal Fracture'). Screw sizes printed with a space ('4.0 mm'). Hole row lists sizes rather than hole counts."
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "p34_01",
+    "pdf_page": 34,
+    "printed_page": "32",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "T - LOCKED PLATE ( FOOT PLATE )",
+    "name": "T-Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TARSAL / METATARSAL BONE",
+    "codes_ss_printed": "OT-LPTT",
+    "codes_tit_printed": "OT-LPTT",
+    "code_label_anomaly": "SS code printed as \"OT-LPTT\" - ends in TT (titanium suffix) and is identical to the TIT code; also lacks the \"S23.\" prefix used elsewhere.",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Metatarsal Fractures lapidus Fusion"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Or 3.0mm Cortex Locked Screw, 2.7mm Or 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Both SS and TIT codes are printed identically as \"OT-LPTT\" (no S23. prefix; SS code ends in TT). Leading character verified as letter O (matches \"O\" in \"Or\", wider than digit 0). Likely a printed error - kept as printed. Suitable For printed with lowercase \"lapidus\"."
+  },
+  {
+    "id": "p34_02",
+    "pdf_page": 34,
+    "printed_page": "32",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "X - CURVE PLATE ( FOOT PLATE )",
+    "name": "X-Curve Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TARSAL / METATARSAL BONE",
+    "codes_ss_printed": "S23.XCPFPSS",
+    "codes_tit_printed": "S23.XCPFPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fracture OF Metatarsal"
+      },
+      {
+        "label": "Screw",
+        "value": "Small, Medium & large"
+      },
+      {
+        "label": "Hole",
+        "value": "4.0mm & 3.0mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Screw and Hole values appear swapped as printed: SCREW row reads \"Small, Medium & large\" and HOLE row reads \"4.0mm & 3.0mm\". Kept as printed. \"OF\" printed in capitals. Product photo shows three plates of different sizes."
+  },
+  {
+    "id": "p34_03",
+    "pdf_page": 34,
+    "printed_page": "32",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CALCANEUM LOCKED PLATE",
+    "name": "Calcaneum Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.CLPSS",
+    "codes_tit_printed": "S23.CLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Calcaneum Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Small, Medium, Large"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Codes S23.CLPSS / S23.CLPTT are also printed for \"CURVED LOCKED PLATE ( FOOT PLATE )\" (p33_02) and \"CLOVERLEAF PLATE\" (p36_04) - same catalogue codes on three different products as printed."
+  },
+  {
+    "id": "p34_04",
+    "pdf_page": 34,
+    "printed_page": "32",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CALCANEUS LOCKED PLATE ( FOOT PLATE )",
+    "name": "Calcaneus Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.CMLPSS",
+    "codes_tit_printed": "S23.CMLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Calcaneal Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p34_05",
+    "pdf_page": 34,
+    "printed_page": "32",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CALCANEUS STANDARD LOCKED PLATE ( FOOT PLATE )",
+    "name": "Calcaneus Standard Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.CSLPSS",
+    "codes_tit_printed": "S23.CSLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Calcaneam Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Suitable For printed as \"Calcaneam Fractures\" (likely typo for Calcaneum/Calcaneal) - kept as printed."
+  }
+]

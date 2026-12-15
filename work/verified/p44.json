@@ -1,0 +1,184 @@
+[
+  {
+    "id": "p44_01",
+    "pdf_page": 44,
+    "printed_page": "42",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "LOW CONTACT DYNAMIC COMPRESSION PLATE ( LC - DCP ) BROAD",
+    "name": "Low Contact Dynamic Compression Plate (LC-DCP) Broad",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.LCDCPBSS",
+    "codes_tit_printed": "S23.LCDCPBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Femur And Tibia Shaft Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Duplicate of p43_01 (identical name, codes S23.LCDCPBSS / S23.LCDCPBTT and specs), listed here under the TIBIA BONE header instead of FEMUR BONE."
+  },
+  {
+    "id": "p44_02",
+    "pdf_page": 44,
+    "printed_page": "42",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "ANATOMICAL PROXIMAL LATERAL TIBIAL PLATE ( LEFT & RIGHT )",
+    "name": "Anatomical Proximal Lateral Tibial Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.APLTPLSS / S23.APLTPRSS",
+    "codes_tit_printed": "S23.APLTPLTT / S23.APLTPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Suitable For Proximal Tibia Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Suitable For value redundantly begins with 'Suitable For' as printed."
+  },
+  {
+    "id": "p44_03",
+    "pdf_page": 44,
+    "printed_page": "42",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "T- PLATE ( LEFT & RIGHT )",
+    "name": "T-Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.TPLSS / S23.TPRSS",
+    "codes_tit_printed": "S23.TPLTT / S23.TPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "For The Treatment Of Physeal Fracture Of The Proximal Tibia In Foals"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole & 14 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title printed as 'T- PLATE' (space after hyphen). Suitable For text refers to foals (veterinary wording) as printed."
+  },
+  {
+    "id": "p44_04",
+    "pdf_page": 44,
+    "printed_page": "42",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "T-BUTTRESS PLATE ( LEFT & RIGHT )",
+    "name": "T-Buttress Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.TBPLSS / S23.TBPRSS",
+    "codes_tit_printed": "S23.TBPLTT / S23.TBPLiTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Metaphyseal Fracture Of Tibia Proximal Tibia"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "medium",
+    "notes": "Printed TIT code anomaly: second (Right) TIT code reads 'S23.TBPL' + a small half-height 'i'-like glyph + 'TT' (transcribed as S23.TBPLiTT); it repeats 'TBPL' (Left) instead of the expected Right code, by analogy with SS pair S23.TBPLSS / S23.TBPRSS likely intended S23.TBPRTT. The small glyph is not fully legible even at 10x zoom (could be a stray mark), hence medium confidence."
+  },
+  {
+    "id": "p44_05",
+    "pdf_page": 44,
+    "printed_page": "42",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "LATERAL TIBIA HEAD BUTTRESS PLATE ( LEFT & RIGHT )",
+    "name": "Lateral Tibia Head Buttress Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.LTHBPLSS / S23.LTHBPRSS",
+    "codes_tit_printed": "S23.LTHBPLTT / S23.LTHBPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra Articular Fracture, Fracture Of Tibial Plateau, MetaPhyseal Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw, 6.5mm Cancellous Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole & 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "'MetaPhyseal' printed with capital P."
+  }
+]

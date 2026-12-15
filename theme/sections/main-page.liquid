@@ -1,0 +1,15 @@
+{%- render 'breadcrumbs' -%}
+<div class="page-hero">
+  <div class="page-width">
+    <h1>{{ page.title }}</h1>
+  </div>
+</div>
+<section class="section section--tight">
+  <div class="page-width">
+    <div class="prose rte">{{ page.content }}</div>
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Page content", "tag": "section", "settings": [] }
+{% endschema %}

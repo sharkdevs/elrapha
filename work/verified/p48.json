@@ -1,0 +1,152 @@
+[
+  {
+    "id": "p48_01",
+    "pdf_page": 48,
+    "printed_page": "46",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "1",
+    "name_printed": "CANCELLOUS LOCKED SCREW 3.0MM ( SOLID )",
+    "name": "Cancellous Locked Screw 3.0mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.3.OCLSHDSS",
+    "codes_tit_printed": "S23.3.OCLSHDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "3.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "12.0mm To 32.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Both codes printed with the LETTER 'O' after 'S23.3.' (S23.3.OCLSHDSS / S23.3.OCLSHDTT), verified at pixel level: glyph has the wide round counter of letter O (as in 'COLSHD'), not the narrow digit 0 (as in 'S23.CS2.0SS'). Likely a typo for S23.3.0CLSHD.. (3.0mm), kept as printed."
+  },
+  {
+    "id": "p48_02",
+    "pdf_page": 48,
+    "printed_page": "46",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "2",
+    "name_printed": "CORTEX LOCKED SCREW 3.0MM ( SOLID )",
+    "name": "Cortex Locked Screw 3.0mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.3.COLSHDSS",
+    "codes_tit_printed": "S23.3.COLSHDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "3.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "12.0mm To 42.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Code omits the '0' of 3.0 (S23.3.COLSHD..), unlike S23.3.5COLSHD.. for 3.5mm; kept as printed."
+  },
+  {
+    "id": "p48_03",
+    "pdf_page": 48,
+    "printed_page": "46",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "3",
+    "name_printed": "CORTEX LOCKED SCREW 3.5MM ( SOLID )",
+    "name": "Cortex Locked Screw 3.5mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.3.5COLSHDSS",
+    "codes_tit_printed": "S23.3.5COLSHDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "3.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "12.0mm To 42.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Inconsistency: title and codes say 3.5MM but the SIZE row is printed '3.0mm' (verified by zoom). Size and length rows are identical to p48_02 (3.0mm cortex locked screw) - possible copy error in the catalogue; kept as printed."
+  },
+  {
+    "id": "p48_04",
+    "pdf_page": 48,
+    "printed_page": "46",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "4",
+    "name_printed": "CANCELLOUS LOCKED SCREW 2.7MM ( SOLID )",
+    "name": "Cancellous Locked Screw 2.7mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.2.7CLSHDSS",
+    "codes_tit_printed": "S23.2.7CLSHDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "2.7mm"
+      },
+      {
+        "label": "Length",
+        "value": "12.0mm To 36.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p48_05",
+    "pdf_page": 48,
+    "printed_page": "46",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "5",
+    "name_printed": "CORTEX LOCKED SCREW 2.7 MM ( SOLID )",
+    "name": "Cortex Locked Screw 2.7mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.2.7COLSHDSS",
+    "codes_tit_printed": "S23.2.7COLSHDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "2.7mm"
+      },
+      {
+        "label": "Length",
+        "value": "12.0mm To 36.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title printed with a space '2.7 MM'."
+  }
+]

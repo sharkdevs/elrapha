@@ -1,0 +1,35 @@
+{%- comment -%}
+  Option chooser used by product cards and the catalogue index. theme.js fills in the product,
+  its options (material, side, version) and the matching catalogue number. Nothing is pre-selected
+  when the catalogue lists more than one value.
+{%- endcomment -%}
+<dialog class="chooser" id="QuoteChooser" aria-labelledby="QuoteChooserTitle" data-chooser>
+  <form method="dialog" class="chooser__inner" novalidate data-chooser-form>
+    <div class="chooser__head">
+      <span class="tile" data-chooser-image></span>
+      <div>
+        <p class="card__meta" data-chooser-type></p>
+        <h2 id="QuoteChooserTitle" data-chooser-title></h2>
+      </div>
+      <button type="button" class="icon-btn" data-chooser-close aria-label="{{ 'general.close' | t }}">{% render 'icon', name: 'close' %}</button>
+    </div>
+    <p class="chooser__hint">{{ 'quote.chooser_hint' | t }}</p>
+    <div data-chooser-options></div>
+    <p class="chooser__code" aria-live="polite" data-chooser-code></p>
+    <div class="chooser__row">
+      <div class="field">
+        <label for="QuoteChooserSize">{{ 'quote.chooser_size' | t }}</label>
+        <input id="QuoteChooserSize" type="text" placeholder="{{ 'products.size_placeholder' | t }}" autocomplete="off" data-chooser-size>
+      </div>
+      <div class="field">
+        <label for="QuoteChooserQty">{{ 'products.quantity' | t }}</label>
+        <input id="QuoteChooserQty" type="number" min="1" value="1" inputmode="numeric" data-chooser-qty>
+      </div>
+    </div>
+    <p class="field-error" role="alert" hidden data-chooser-error></p>
+    <div class="chooser__actions">
+      <button type="submit" class="btn btn--grad">{% render 'icon', name: 'quote', class: 'icon--sm' %}{{ 'quote.add' | t }}</button>
+      <a class="btn btn--ghost" href="{{ routes.all_products_collection_url }}" data-chooser-link>{{ 'quote.chooser_details' | t }}</a>
+    </div>
+  </form>
+</dialog>

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "p11_01",
+    "pdf_page": 11,
+    "printed_page": "09",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "NEW ANTIGRADE FEMUR NAIL (LEFT & RIGHT )(CANNULATED / SOLID )",
+    "name": "New Antigrade Femur Nail (Left & Right) (Cannulated / Solid)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.NAFNURL9SS / S23.NAFNURR9SS",
+    "codes_tit_printed": "S23.NAFNURL9TT / S23.NAFNURR9TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal & Shaft Femur Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "7.0mm & 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "9.0mm To 13.0mm (Diff. 1.0mm)"
+      },
+      {
+        "label": "Nail Length",
+        "value": "28.0cm To 44.0cm (Diff. 2.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Product complete (two nails), but crop contains a stray blue dot from the dotted background pattern at the far left (~x5,y92) and a faint lavender card-border fragment at the bottom edge (~x260-272).",
+    "confidence": "high",
+    "notes": "Codes are an L/R pair (NAFNURL9 / NAFNURR9). 'ANTIGRADE' as printed (commonly 'Antegrade'). Locking Bolt 7.0mm & 5.0mm differs from the nail-page version (p06: 5.0mm & 6.3mm) - as printed."
+  },
+  {
+    "id": "p11_02",
+    "pdf_page": 11,
+    "printed_page": "09",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "RECONSTRUCTION NAIL (CANNULATED / SOLID )( LEFT & RIGHT )",
+    "name": "Reconstruction Nail (Cannulated / Solid) (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.RNSLC9SS",
+    "codes_tit_printed": "S23.RNSLC9TT",
+    "code_label_anomaly": "Right-hand code cell is labelled 'Cat No. SS :-' instead of 'Cat No. TIT :-' although its code S23.RNSLC9TT ends in TT (titanium).",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Neck Fracture And Shaft Femoral Fractures, Subtrochanteric & intertrochanteric Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "6.0mm & 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "28.0cm To 44.0cm (Diff. 2.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title says LEFT & RIGHT but only a single code per material is printed (no separate R code). 'intertrochanteric' printed lowercase. Nail Diameter printed with misplaced comma '12.0mm ,13.0mm' (spacing normalised)."
+  },
+  {
+    "id": "p11_03",
+    "pdf_page": 11,
+    "printed_page": "09",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "UNIVERSAL FEMUR NAIL ( CANNULATED / SOLID )",
+    "name": "Universal Femur Nail (Cannulated / Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.UFN8SS",
+    "codes_tit_printed": "S23.UFN8TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Shaft Femoral Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "28.0cm To 44.0cm (Diff. 2.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Same product name as p05_02 'Universal Femur Nail' (nail page) but with different specs (e.g. Nail Dia 8.0-12.0mm and length 26-40cm on p05) - possibly a different variant."
+  },
+  {
+    "id": "p11_04",
+    "pdf_page": 11,
+    "printed_page": "09",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "K - NAIL",
+    "name": "K-Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.KN6SS",
+    "codes_tit_printed": "S23.KN6TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Tibia Femur & Humerus Shaft Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "6.0mm, 7.0mm, 8.0mm, 9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "26.0cm To 44.0cm (Diff. 2.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Row labelled 'LOCKING BOLT' lists 6.0mm-13.0mm, which look like nail diameters (K-nail has no locking bolts and there is no Nail Diameter row) - kept as printed. Value printed '8.0mm,9.0mm' without space (normalised). Only 3 spec rows."
+  },
+  {
+    "id": "p11_05",
+    "pdf_page": 11,
+    "printed_page": "09",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "RETROGRADE FEMUR NAIL (CANNULATED / SOLID )",
+    "name": "Retrograde Femur Nail (Cannulated / Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.RGFN8SS",
+    "codes_tit_printed": "S23.RGFN8TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Femoral Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "6.0mm & 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "8.0mm, 9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "26.0cm To 44.0cm (Diff. 2.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Product complete, but a faint lavender card-border fragment remains at the bottom-right edge of the crop (~x273-285, last rows). Source artwork also shows odd fork-like rendering artefacts at the lower tips of the two vertical proximal bolts (present on the page itself).",
+    "confidence": "high",
+    "notes": ""
+  }
+]

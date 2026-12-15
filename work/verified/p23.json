@@ -1,0 +1,172 @@
+[
+  {
+    "id": "p23_01",
+    "pdf_page": 23,
+    "printed_page": "21",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "2.4MM VARIABLE ANGLE PLATE",
+    "name": "2.4mm Variable Angle Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.VAPSS",
+    "codes_tit_printed": "S23.VAPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Indicated For Fixation Of Complex Intra And Extra Articular Fractures And Osteotomies Of The Distal Radius And Other Small Bones"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Cortex Locked Screw 2.7mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 6 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Minor: a small sliver of the plate's top-left edge is shaved off in the crop (visible step on the upper edge near the hole row).",
+    "confidence": "high",
+    "notes": "Screw value printed without a comma between the two screw types."
+  },
+  {
+    "id": "p23_02",
+    "pdf_page": 23,
+    "printed_page": "21",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "VARIABLE ANGLE VOLAR ARTICULAR DISTAL RADIUS LOCKED PLATE",
+    "name": "Variable Angle Volar Articular Distal Radius Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.VAVADRLPSS",
+    "codes_tit_printed": "S23.VAVADRLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Volar Plates Are For Fracture And Osteotomies Of The Distal Radius."
+      },
+      {
+        "label": "Screw",
+        "value": "2.7mm & 2.4mm Cortex Locked Screw 2.7mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 12 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-right corner of the plate head (around the uppermost hole) is clipped/whitened in the crop, leaving a notch.",
+    "confidence": "high",
+    "notes": "Screw value printed without a comma between the two screw types."
+  },
+  {
+    "id": "p23_03",
+    "pdf_page": 23,
+    "printed_page": "21",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "VARIABLE ANGLE CONNECTING DISTAL RADIUS LOCKED PLATE",
+    "name": "Variable Angle Connecting Distal Radius Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.CDRLVASS",
+    "codes_tit_printed": "S23.CDRLVATT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fracture Reduction When Applying The Distal Radius Plate"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Cortex Locked Screw, 2.7mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 12 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top corner of the plate head (around the uppermost hole) is clipped/whitened in the crop, leaving a notch and spike.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p23_04",
+    "pdf_page": 23,
+    "printed_page": "21",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "DORSAL DISTAL RADIUS T- LOCKED PLATE",
+    "name": "Dorsal Distal Radius T-Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.DDRTLPSS",
+    "codes_tit_printed": "S23.DDRTLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Dorsal Radius Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Cortex Locked Screw 2.7mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 x 4 Hole To 3 x 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top of the T-head is clipped in the crop (upper hole area whitened, leaving a spike artefact).",
+    "confidence": "high",
+    "notes": "Screw value printed without a comma between the two screw types."
+  },
+  {
+    "id": "p23_05",
+    "pdf_page": 23,
+    "printed_page": "21",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "DORSAL DISTAL RADIUS STRAIGHT LOCKED PLATE",
+    "name": "Dorsal Distal Radius Straight Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.DDRSLPSS",
+    "codes_tit_printed": "S23.DDRSLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra And Extra Articular Fractures And Osteotomies Of Distal Radius"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Cortex Locked Screw, 2.7mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-left end of the plate is clipped/whitened in the crop, leaving a square notch.",
+    "confidence": "high",
+    "notes": ""
+  }
+]

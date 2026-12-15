@@ -1,0 +1,29 @@
+{%- if predictive_search.performed -%}
+  <div data-predictive-content>
+    {%- if predictive_search.resources.products.size > 0 -%}
+      <p class="predictive__group-title">{{ 'search.products' | t }}</p>
+      {%- for product in predictive_search.resources.products -%}
+        <a class="predictive__item" href="{{ product.url }}" role="option" aria-selected="false">
+          {%- if product.featured_media -%}
+            {{ product.featured_media | image_url: width: 104 | image_tag: loading: 'lazy', alt: '' }}
+          {%- else -%}<span class="tile" style="width:52px;height:52px;"></span>{%- endif -%}
+          <span>
+            <strong>{{ product.title }}</strong>
+            <small>{%- for v in product.variants limit: 2 -%}{{ v.sku }}{% unless forloop.last %} · {% endunless %}{%- endfor -%}</small>
+          </span>
+        </a>
+      {%- endfor -%}
+    {%- endif -%}
+    {%- if predictive_search.resources.collections.size > 0 -%}
+      <p class="predictive__group-title">{{ 'search.collections' | t }}</p>
+      {%- for c in predictive_search.resources.collections -%}
+        <a class="predictive__item" href="{{ c.url }}" role="option" aria-selected="false" style="grid-template-columns:1fr;">
+          <span><strong>{{ c.title }}</strong><small>{{ 'collections.products_count' | t: count: c.products_count }}</small></span>
+        </a>
+      {%- endfor -%}
+    {%- endif -%}
+    {%- if predictive_search.resources.products.size == 0 and predictive_search.resources.collections.size == 0 -%}
+      <p class="predictive__empty">{{ 'search.no_results' | t: terms: predictive_search.terms }}</p>
+    {%- endif -%}
+  </div>
+{%- endif -%}

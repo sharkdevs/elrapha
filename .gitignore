@@ -1,0 +1,26 @@
+# Allow-list: only the storefront source is version-controlled.
+/*
+!/.gitignore
+!/README.md
+!/brand/
+!/docs/
+!/evidence/
+!/import/
+!/theme/
+!/tools/
+!/work/
+/work/*
+!/work/verified/
+!/work/products_built.json
+!/work/preview-products.csv
+!/work/preview-only-price-demo.csv
+
+# Never commit dependencies, build output, runtime submissions or store state.
+node_modules/
+__pycache__/
+*.pyc
+*.jsonl
+contact-submissions*
+.shopify/
+.DS_Store
+Thumbs.db

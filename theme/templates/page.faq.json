@@ -1,0 +1,24 @@
+{
+  "sections": {
+    "main": { "type": "main-page", "settings": {} },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "q-quote": { "type": "question", "settings": { "question": "How do I request a quotation for several implants?", "answer": "<p>Add items to your quotation list from any product page, product card or the <a href=\"/pages/catalogue-index\">catalogue index</a>. Where the catalogue lists more than one material, side or version you choose it before the item is added. On the <a href=\"/pages/quote\">quote page</a> set quantities and size notes, then send the whole list through the form, email it to [email] or download it as CSV for your procurement system. Please don't include patient names or other patient details.</p>" } },
+        "q-codes": { "type": "question", "settings": { "question": "How do I read Elrapha catalogue numbers?", "answer": "<p>Catalogue numbers are shown exactly as printed in the Elrapha Orthomed trauma catalogue. Most end in <strong>SS</strong> (stainless steel) or <strong>TT</strong> (titanium), and on many left and right plates an L or R comes just before that suffix – for example S23.CLPLSS (left) and S23.CLPRSS (right). The catalogue has exceptions: a few numbers are printed for more than one product or option, a few suffixes do not match the material listed beside them, and some options have no printed number. Always check the material, side and version shown next to a number and state them on your quotation. Search any number to jump to the product.</p>" } },
+        "q-material": { "type": "question", "settings": { "question": "Are implants available in stainless steel and titanium?", "answer": "<p>Most products in the catalogue list a stainless steel and a titanium option, and the nail specifications list Stainless Steel 316L / 316LVM and titanium. Each product page shows the materials printed for that item; if a material is not listed there, ask our team before ordering.</p>" } },
+        "q-prices": { "type": "question", "settings": { "question": "Why are prices not shown?", "answer": "<p>Prices are provided on quotation. Send your list with sizes and quantities and our team will reply with availability and pricing.</p>" } },
+        "q-sizes": { "type": "question", "settings": { "question": "How do I specify hole counts and lengths?", "answer": "<p>Each product page lists the hole options or length ranges printed in the catalogue. Pick a size in the configurator or type it into the size field before adding the item to your quotation list.</p>" } },
+        "q-anatomy": { "type": "question", "settings": { "question": "Can I browse implants by bone?", "answer": "<p>Yes. Plates, nails and the femoral neck system are grouped by the bone named in the catalogue – clavicle, humerus, radius and ulna, wrist and carpal bones, pelvis and acetabulum, femur, tibia, fibula, foot (tarsal and metatarsal) and calcaneum. Locked and non-locked screws, interlocking bolts and nail caps are listed by system instead. See <a href=\"/collections\">all collections</a>.</p>" } },
+        "q-locked": { "type": "question", "settings": { "question": "What is the difference between locked and non-locked plates?", "answer": "<p>Locked plates have threaded holes: locking screws thread into the plate and form a fixed-angle construct. Non-locked (conventional) plates are pressed against the bone by standard cortical or cancellous screws. The catalogue lists the screws for each plate on its product page.</p>" } },
+        "q-cannulated": { "type": "question", "settings": { "question": "What do cannulated and solid mean?", "answer": "<p>Cannulated nails, bolts and screws have a hollow centre so they can be inserted over a guide wire; solid versions have no central channel. Where the catalogue offers both, the product title says (Cannulated / Solid) – note the version you need on your quotation.</p>" } },
+        "q-who": { "type": "question", "settings": { "question": "Who can order?", "answer": "<p>Our implants and instruments are intended for surgeons, hospitals and healthcare providers. They must be used by qualified healthcare professionals.</p>" } },
+        "q-where": { "type": "question", "settings": { "question": "Which hospitals do you supply?", "answer": "<p>Our mission is to import and distribute safe, affordable and world class medical devices to all hospitals across Kenya, and we work to strengthen healthcare delivery across Kenya and the East African region. Call [phone] or email [email] to discuss your facility's needs.</p>" } }
+      },
+      "block_order": ["q-quote", "q-codes", "q-material", "q-prices", "q-sizes", "q-anatomy", "q-locked", "q-cannulated", "q-who", "q-where"],
+      "settings": { "eyebrow": "FAQ", "heading": "Ordering orthopaedic implants from Elrapha", "open_first": true, "schema": true }
+    },
+    "cta": { "type": "contact-cta", "settings": {} }
+  },
+  "order": ["main", "faq", "cta"]
+}

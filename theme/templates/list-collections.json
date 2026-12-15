@@ -1,0 +1,1 @@
+{ "sections": { "main": { "type": "main-list-collections", "settings": {} }, "cta": { "type": "contact-cta", "settings": {} } }, "order": ["main", "cta"] }

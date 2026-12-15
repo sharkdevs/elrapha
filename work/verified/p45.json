@@ -1,0 +1,177 @@
+[
+  {
+    "id": "p45_01",
+    "pdf_page": 45,
+    "printed_page": "43",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "L-PLATE ( LEFT & RIGHT )",
+    "name": "L-Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.LPLSS / S23.LPRSS",
+    "codes_tit_printed": "S23.LPLTT / S23.LPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Lateral Tibia Fracture, Lateral Condylar Tibia Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 15 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Product photo is visually near-identical to p45_02 (L-Buttress Plate)."
+  },
+  {
+    "id": "p45_02",
+    "pdf_page": 45,
+    "printed_page": "43",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "L- BUTTRESS PLATE ( LEFT & RIGHT )",
+    "name": "L-Buttress Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.LBPLSS / S23.LBPRSS",
+    "codes_tit_printed": "S23.LBPLTT / S23.LBPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Lateral Tibia Fracture, Lateral Condylar Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title printed as 'L- BUTTRESS PLATE' (space after hyphen). Product photo is visually near-identical to p45_01 (L-Plate)."
+  },
+  {
+    "id": "p45_03",
+    "pdf_page": 45,
+    "printed_page": "43",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "PILON PLATE",
+    "name": "Pilon Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.PPSS",
+    "codes_tit_printed": "S23.PPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Tibia Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Photo shows an X/cross-shaped multi-hole plate."
+  },
+  {
+    "id": "p45_04",
+    "pdf_page": 45,
+    "printed_page": "43",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DISTAL TIBIA ANATOMICAL PLATE ( LEFT & RIGHT )",
+    "name": "Distal Tibia Anatomical Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.DTAPLSS / S23.DTAPRSS",
+    "codes_tit_printed": "S23.DTAPLTT / S23.DTAPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Extra Articular And Intra Articular Distal Tibial Fracture, Distal Tibia Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortex Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole & 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p45_05",
+    "pdf_page": 45,
+    "printed_page": "43",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "EIGHT PLATE",
+    "name": "Eight Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.EPSS",
+    "codes_tit_printed": "S23.EPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Control And Correction Of Angular Deformities Like Genu Valgum Or Varus At The Area Of The Knee, Hip, ankle ,elbow And Wrist Joints."
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 3.5mm Cortex Screw"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "No Hole row printed for this product. Suitable For text printed with irregular punctuation/case 'Hip, ankle ,elbow And Wrist Joints.' (kept as printed)."
+  }
+]

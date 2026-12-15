@@ -1,0 +1,114 @@
+[
+  {
+    "id": "p03_01",
+    "pdf_page": 3,
+    "printed_page": "01",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "HUMERUS NAIL HELICAL BLADE (LONG)",
+    "name": "Humerus Nail Helical Blade (Long)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "3.4mm & 3.9mm (Self-Tapping), 10.5mm Helical Blade"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "7.0mm, 8.0mm, 9.0mm, 10.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "190, 205, 220, 230, 240, 250, 260, 270, 280, 295, 310, & 325mm"
+      },
+      {
+        "label": "Proximal Helical Blade (10.5mm Head Dia 13mm)",
+        "value": "30mm to 130mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Proximal & Distal Bolt Dia 3.4mm (For 6.7mm Nail)",
+        "value": "16mm to 36mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Proximal & Distal Bolt Dia 3.9mm (For 7.5mm & 9.5mm Nail)",
+        "value": "10mm to 50mm (Diff. 2.0mm) 50mm to 120mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel 316L / 316LVM / Titanium"
+      }
+    ],
+    "indications": [
+      "Stable or Unstable Fresh Fracture",
+      "Pathologic Fractures",
+      "Refractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '01.'. Bolt sub-labels reference 6.7mm, 7.5mm & 9.5mm nails although Nail Dia lists 7.0mm, 8.0mm, 9.0mm, 10.0mm (as printed). Bolt sub-label prints lowercase 'for' ('3.4mm (for 6.7mm Nail)'). Spec table identical to p03_02 (Short)."
+  },
+  {
+    "id": "p03_02",
+    "pdf_page": 3,
+    "printed_page": "01",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "HUMERUS NAIL HELICAL BLADE (SHORT)",
+    "name": "Humerus Nail Helical Blade (Short)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "3.4mm & 3.9mm (Self-Tapping), 10.5mm Helical Blade"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "7.0mm, 8.0mm, 9.0mm, 10.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "190, 205, 220, 230, 240, 250, 260, 270, 280, 295, 310, & 325mm"
+      },
+      {
+        "label": "Proximal Helical Blade (10.5mm Head Dia 13mm)",
+        "value": "30mm to 130mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Proximal & Distal Bolt Dia 3.4mm (For 6.7mm Nail)",
+        "value": "16mm to 36mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Proximal & Distal Bolt Dia 3.9mm (For 7.5mm & 9.5mm Nail)",
+        "value": "10mm to 50mm (Diff. 2.0mm) 50mm to 120mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel 316L / 316LVM / Titanium"
+      }
+    ],
+    "indications": [
+      "Stable or Unstable Fresh Fracture",
+      "Pathologic Fractures",
+      "Refractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '01.'. Bolt sub-labels reference 6.7mm, 7.5mm & 9.5mm nails although Nail Dia lists 7.0mm, 8.0mm, 9.0mm, 10.0mm (as printed). Bolt sub-label prints lowercase 'for' ('3.4mm (for 6.7mm Nail)'). Spec table (incl. Nail Length 190-325mm) is identical to the LONG version p03_01, which looks inconsistent for a SHORT nail; transcribed as printed."
+  }
+]

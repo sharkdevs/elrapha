@@ -1,0 +1,22 @@
+{%- comment -%} Human label for a prefixed product tag, e.g. bone-radius-ulna → Radius & Ulna. Accepts: tag {%- endcomment -%}
+{%- liquid
+  assign t = tag | remove_first: 'bone-' | remove_first: 'material-'
+  case t
+    when 'radius-ulna'
+      echo 'Radius & Ulna'
+    when 'pelvis-acetabulum'
+      echo 'Pelvis & Acetabulum'
+    when 'foot'
+      echo 'Foot (Tarsal & Metatarsal)'
+    when 'wrist-carpal'
+      echo 'Wrist & Carpal'
+    when 'stainless-steel'
+      echo 'Stainless Steel'
+    when 'left-right'
+      echo 'Left & Right'
+    when 'quote-only'
+      echo 'Quotation'
+    else
+      echo t | replace: '-', ' ' | capitalize
+  endcase
+-%}

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "p29_01",
+    "pdf_page": 29,
+    "printed_page": "27",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "LATERAL TIBIA HEAD BUTTRESS LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Lateral Tibia Head Buttress Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.LTHBLPLSS / S23.LTHBLPRSS",
+    "codes_tit_printed": "S23.LTHBLPLTT / S23.LTHBLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Lateral Tibia Fractures, Articular And Intra Articular Fracture Of Tibia"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortical Screw 5.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Screw value has no comma between \"4.5mm Cortical Screw\" and \"5.0mm Cortex Locked Screw\" as printed."
+  },
+  {
+    "id": "p29_02",
+    "pdf_page": 29,
+    "printed_page": "27",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "PROXIMAL MEDIAL TIBIA LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Proximal Medial Tibia Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.PMTBLPLSS / S23.PMTBLPRSS",
+    "codes_tit_printed": "S23.PMTBLPLTT / S23.PMTBLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra And Extra Articular Fracture Of The Proximal Tibia"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 4.0mm Cortex Locked Screw 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Screw value has no comma between \"4.0mm Cortex Locked Screw\" and \"3.5mm Cortical Screw\" as printed."
+  },
+  {
+    "id": "p29_03",
+    "pdf_page": 29,
+    "printed_page": "27",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "POSTERIOR MEDIAL PROXIMAL TIBIA LOCKED PLATE",
+    "name": "Posterior Medial Proximal Tibia Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.PMPTLPLSS",
+    "codes_tit_printed": "S23.PMPTLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "For internal fixation of postero medial proximal tibia fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw, 4.0mm Cancellous Screw 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 13 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "SS and TIT codes are inconsistent as printed: SS \"S23.PMPTLPLSS\" has an extra \"L\" (…PTLPL…) compared with TIT \"S23.PMPTLPTT\" (…PTLP…). Verified at 3x zoom; kept as printed. Suitable For printed in sentence/lower case. No comma between \"4.0mm Cancellous Screw\" and \"3.5mm Cortical Screw\"."
+  },
+  {
+    "id": "p29_04",
+    "pdf_page": 29,
+    "printed_page": "27",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "T - LOCKED PLATE",
+    "name": "T-Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.TLPSS",
+    "codes_tit_printed": "S23.TLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Tibia Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cancellous Screw, 5.0mm Cortex Locked Screw 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "No comma between \"5.0mm Cortex Locked Screw\" and \"4.5mm Cortical Screw\" as printed."
+  },
+  {
+    "id": "p29_05",
+    "pdf_page": 29,
+    "printed_page": "27",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "T - BUTTRESS LOCKED PLATE",
+    "name": "T-Buttress Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.TBLPSS",
+    "codes_tit_printed": "S23.TBLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Metaphyseal Fracture Of Proximal Femur"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cancellous Screw, 5.0mm Cortex Locked Screw 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Suitable For reads \"Metaphyseal Fracture Of Proximal Femur\" although the product is listed under TIBIA BONE - possibly a printed error (Tibia expected); kept as printed. No comma between \"5.0mm Cortex Locked Screw\" and \"4.5mm Cortical Screw\"."
+  }
+]

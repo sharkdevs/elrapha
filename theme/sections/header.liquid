@@ -1,0 +1,213 @@
+{%- liquid
+  assign placeholder = section.settings.search_placeholder | replace: '[count]', collections.all.products_count
+  assign placeholder_short = section.settings.search_placeholder_mobile | replace: '[count]', collections.all.products_count | default: placeholder
+-%}
+<header class="site-header" data-header>
+  <div class="page-width header__main">
+    <button type="button" class="icon-btn menu-toggle" aria-controls="MenuDrawer" aria-expanded="false" data-drawer-open="MenuDrawer" aria-label="{{ 'general.menu' | t }}">
+      {%- render 'icon', name: 'menu' -%}
+    </button>
+
+    <a class="header__logo" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }} – {{ 'general.home' | t }}">
+      {%- if section.settings.logo != blank -%}
+        {%- capture logo_style -%}height:auto;width:{{ section.settings.logo_width }}px{%- endcapture -%}
+        {{- section.settings.logo | image_url: width: 640 | image_tag: widths: '200, 320, 480, 640', sizes: '200px', alt: shop.name, loading: 'eager', fetchpriority: 'high', style: logo_style -}}
+      {%- else -%}
+        <img src="{{ 'elrapha-logo-320.webp' | asset_url }}" srcset="{{ 'elrapha-logo-320.webp' | asset_url }} 320w, {{ 'elrapha-logo-640.webp' | asset_url }} 640w" sizes="{{ section.settings.logo_width }}px" width="320" height="190" alt="{{ shop.name | escape }}" fetchpriority="high" style="width: {{ section.settings.logo_width }}px; height: auto;">
+      {%- endif -%}
+    </a>
+
+    <div class="search-box" data-predictive-search>
+      <form action="{{ routes.search_url }}" method="get" role="search">
+        <label class="visually-hidden" for="HeaderSearch">{{ 'search.label' | t }}</label>
+        <input id="HeaderSearch" type="search" name="q" value="{{ search.terms | escape }}" placeholder="{{ placeholder | escape }}" data-placeholder-short="{{ placeholder_short | escape }}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="HeaderSearchResults" aria-autocomplete="list" data-predictive-input>
+        <input type="hidden" name="options[unavailable_products]" value="show">
+        <input type="hidden" name="options[prefix]" value="last">
+        <button type="submit" aria-label="{{ 'search.submit' | t }}">{% render 'icon', name: 'search', class: 'icon--sm' %}</button>
+      </form>
+      <div class="predictive" id="HeaderSearchResults" role="listbox" hidden data-predictive-results></div>
+    </div>
+
+    <div class="header__actions">
+      {%- if section.settings.show_phone and settings.contact_phone_display != blank -%}
+        <a class="icon-btn header__phone" href="tel:{{ settings.contact_phone_e164 }}">{% render 'icon', name: 'phone', class: 'icon--sm' %}{{ settings.contact_phone_display }}</a>
+      {%- endif -%}
+      {%- if settings.enable_checkout -%}
+        <a class="icon-btn" href="{{ routes.cart_url }}" aria-label="{{ 'cart.title' | t }} ({{ cart.item_count }})">
+          {%- render 'icon', name: 'cart' -%}
+          {%- if cart.item_count > 0 -%}<span class="badge-count badge-count--float">{{ cart.item_count }}</span>{%- endif -%}
+        </a>
+      {%- endif -%}
+      <a class="icon-btn icon-btn--quote" href="{{ settings.quote_page_url | default: '/pages/quote' }}" data-drawer-open="QuoteDrawer" aria-controls="QuoteDrawer">
+        {%- render 'icon', name: 'quote', class: 'icon--sm' -%}
+        <span class="label">{{ 'quote.title_short' | t }}</span>
+        <span class="badge-count" data-quote-count data-count="0">0</span>
+      </a>
+    </div>
+  </div>
+
+  {%- if section.blocks.size > 0 -%}
+    <nav class="catnav" aria-label="{{ 'general.categories' | t }}">
+      <div class="page-width">
+        <ul class="catnav__list" role="list">
+          {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              {%- when 'category' -%}
+                {%- assign c = block.settings.collection -%}
+                {%- if c != blank -%}
+                  {%- assign label = block.settings.label | default: c.title -%}
+                  <li class="catnav__item" {{ block.shopify_attributes }}>
+                    <a class="catnav__link" href="{{ c.url }}" {% if collection.handle == c.handle %}aria-current="page"{% endif %}{% if block.settings.mega %} data-mega-trigger aria-expanded="false" aria-controls="Mega-{{ block.id }}"{% endif %}>{{ label }}</a>
+                    {%- if block.settings.mega -%}
+                      <div class="mega" id="Mega-{{ block.id }}" hidden data-mega>
+                        <div class="page-width mega__grid">
+                          <div>
+                            <p class="mega__title">{{ 'general.by_anatomy' | t }}</p>
+                            {%- assign has_bone = false -%}
+                            {%- for tag in c.all_tags -%}
+                              {%- if tag contains 'bone-' -%}
+                                {%- assign has_bone = true -%}
+                                <a href="{{ c.url }}/{{ tag | handle }}">{% render 'tag-label', tag: tag %}</a>
+                              {%- endif -%}
+                            {%- endfor -%}
+                            {%- unless has_bone -%}<a href="{{ c.url }}">{{ 'collections.view_range' | t }}</a>{%- endunless -%}
+                          </div>
+                          <div style="grid-column: span 2;">
+                            <p class="mega__title">{{ 'general.in_this_range' | t }}</p>
+                            <div class="mega__grid" style="gap: 0 28px;">
+                              {%- for p in c.products limit: 10 -%}
+                                <a href="{{ p.url }}">{{ p.title }}</a>
+                              {%- endfor -%}
+                            </div>
+                          </div>
+                          <div>
+                            <p class="mega__title">{{ c.title }}</p>
+                            <a class="link-arrow" href="{{ c.url }}">{{ 'collections.view_all_count' | t: count: c.products_count }}</a>
+                          </div>
+                        </div>
+                      </div>
+                    {%- endif -%}
+                  </li>
+                {%- endif -%}
+              {%- when 'anatomy' -%}
+                <li class="catnav__item" {{ block.shopify_attributes }}>
+                  <a class="catnav__link" href="{{ routes.all_products_collection_url }}" data-mega-trigger aria-expanded="false" aria-controls="Mega-{{ block.id }}">{{ block.settings.label }}</a>
+                  <div class="mega" id="Mega-{{ block.id }}" hidden data-mega>
+                    <div class="page-width">
+                      <p class="mega__title">{{ 'general.by_anatomy' | t }}</p>
+                      <div class="mega__grid">
+                        {%- for tag in collections.all.all_tags -%}
+                          {%- if tag contains 'bone-' -%}
+                            {%- assign anat_handle = tag | remove_first: 'bone-' | append: '-implants' -%}
+                            {%- if collections[anat_handle].id != blank -%}
+                              <a href="{{ collections[anat_handle].url }}">{% render 'tag-label', tag: tag %}</a>
+                            {%- else -%}
+                              <a href="{{ routes.all_products_collection_url }}/{{ tag | handle }}">{% render 'tag-label', tag: tag %}</a>
+                            {%- endif -%}
+                          {%- endif -%}
+                        {%- endfor -%}
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              {%- when 'link' -%}
+                <li class="catnav__item" {{ block.shopify_attributes }}>
+                  <a class="catnav__link" href="{{ block.settings.url }}">{{ block.settings.label }}</a>
+                </li>
+            {%- endcase -%}
+          {%- endfor -%}
+        </ul>
+      </div>
+    </nav>
+  {%- endif -%}
+</header>
+
+<div class="drawer drawer--left" id="MenuDrawer" hidden data-drawer>
+  <div class="drawer__overlay" data-drawer-close></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="{{ 'general.menu' | t }}">
+    <div class="drawer__head">
+      <img src="{{ 'elrapha-logo-320.webp' | asset_url }}" alt="{{ shop.name | escape }}" width="320" height="190" style="width: 130px; height: auto;" loading="lazy">
+      <button type="button" class="icon-btn" data-drawer-close aria-label="{{ 'general.close' | t }}">{% render 'icon', name: 'close' %}</button>
+    </div>
+    <div class="drawer__body">
+      <ul class="mobile-nav" role="list">
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'category' -%}
+              {%- assign c = block.settings.collection -%}
+              {%- if c != blank -%}
+                <li>
+                  <details>
+                    <summary>{{ block.settings.label | default: c.title }} <span aria-hidden="true">＋</span></summary>
+                    <ul role="list">
+                      <li><a href="{{ c.url }}">{{ 'collections.view_all_count' | t: count: c.products_count }}</a></li>
+                      {%- for tag in c.all_tags -%}
+                        {%- if tag contains 'bone-' -%}
+                          <li><a href="{{ c.url }}/{{ tag | handle }}">{% render 'tag-label', tag: tag %}</a></li>
+                        {%- endif -%}
+                      {%- endfor -%}
+                    </ul>
+                  </details>
+                </li>
+              {%- endif -%}
+            {%- when 'link' -%}
+              <li><a href="{{ block.settings.url }}">{{ block.settings.label }}</a></li>
+            {%- else -%}
+          {%- endcase -%}
+        {%- endfor -%}
+        {%- for link in linklists[section.settings.drawer_menu].links -%}
+          <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </div>
+    <div class="drawer__foot">
+      {%- if settings.contact_phone_display != blank -%}
+        <a class="btn btn--ghost btn--block" href="tel:{{ settings.contact_phone_e164 }}">{% render 'icon', name: 'phone', class: 'icon--sm' %}{{ settings.contact_phone_display }}</a>
+      {%- endif -%}
+      <a class="btn btn--grad btn--block" href="{{ settings.quote_page_url | default: '/pages/quote' }}">{% render 'icon', name: 'quote', class: 'icon--sm' %}{{ 'quote.title' | t }}</a>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Header",
+  "class": "section-header",
+  "enabled_on": { "groups": ["header"] },
+  "settings": [
+    { "type": "image_picker", "id": "logo", "label": "Logo", "info": "Leave empty to use the bundled Elrapha Orthomed Supplies logo." },
+    { "type": "range", "id": "logo_width", "label": "Logo width", "min": 120, "max": 260, "step": 5, "unit": "px", "default": 170 },
+    { "type": "text", "id": "search_placeholder", "label": "Search placeholder", "info": "[count] is replaced with the number of products.", "default": "Search [count] implants by name, size or catalogue no. (e.g. S23.LB5SS)" },
+    { "type": "text", "id": "search_placeholder_mobile", "label": "Search placeholder on phones", "info": "Keep under about 28 characters so it is not cut off.", "default": "Name or catalogue no." },
+    { "type": "checkbox", "id": "show_phone", "label": "Show phone number", "default": true },
+    { "type": "link_list", "id": "drawer_menu", "label": "Extra links in mobile menu", "default": "footer" }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Product range",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "label", "label": "Label override" },
+        { "type": "checkbox", "id": "mega", "label": "Show dropdown with anatomy and products", "default": true }
+      ]
+    },
+    {
+      "type": "anatomy",
+      "name": "Shop by anatomy",
+      "limit": 1,
+      "settings": [
+        { "type": "text", "id": "label", "label": "Label", "default": "By anatomy" }
+      ]
+    },
+    {
+      "type": "link",
+      "name": "Link",
+      "settings": [
+        { "type": "text", "id": "label", "label": "Label", "default": "Catalogue index" },
+        { "type": "url", "id": "url", "label": "URL" }
+      ]
+    }
+  ]
+}
+{% endschema %}

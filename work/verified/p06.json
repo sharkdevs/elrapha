@@ -1,0 +1,106 @@
+[
+  {
+    "id": "p06_01",
+    "pdf_page": 6,
+    "printed_page": "04",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "NEW ANTIGRADE FEMUR NAIL (LONG)",
+    "name": "New Antigrade Femur Nail (Long)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm & 6.3mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "280.0mm to 440.0mm (Diff. 20.0mm)"
+      },
+      {
+        "label": "Proximal Bolt Dia 6.3mm",
+        "value": "50.0mm to 130.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Proximal & Distal Bolt Dia 5.0mm",
+        "value": "20.0mm to 90.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel 316L / Titanium"
+      }
+    ],
+    "indications": [
+      "Proximal & Shaft Femur Fracture",
+      "Pathologic Fractures",
+      "Refractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '04.'. 'ANTIGRADE' as printed (commonly spelled 'Antegrade'). Bolt-row labels printed in caps ('PROXIMAL BOLT DIA 6.3MM', 'PROXIMAL & DISTAL BOLT DIA 5.0MM')."
+  },
+  {
+    "id": "p06_02",
+    "pdf_page": 6,
+    "printed_page": "04",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "NEW ANTIGRADE FEMUR NAIL (SHORT)",
+    "name": "New Antigrade Femur Nail (Short)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm & 6.3mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "180.0mm, 200.0mm, 240mm (Short)"
+      },
+      {
+        "label": "Proximal Bolt Dia 6.3mm",
+        "value": "50.0mm to 130.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Distal Bolt Dia 5.0mm",
+        "value": "20.0mm to 90.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel 316L / Titanium"
+      }
+    ],
+    "indications": [
+      "Proximal Femur Fracture",
+      "Pathologic Fractures",
+      "Refractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '04.'. 'ANTIGRADE' as printed (commonly spelled 'Antegrade'). Nail Length mixes '180.0mm, 200.0mm' with '240mm' (no decimal) as printed."
+  }
+]

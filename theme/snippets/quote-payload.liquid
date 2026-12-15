@@ -1,0 +1,12 @@
+{%- comment -%}
+  JSON payload used by the quote list (stored client-side). Accepts: product
+  "options" are the product's option names; each variant lists its option values in the same order.
+  "buy" is true only for variants that may go through native checkout (priced > 0, available, not quote-only).
+{%- endcomment -%}
+{%- liquid
+  capture product_buyable
+    render 'is-buyable', product: product
+  endcapture
+-%}
+{%- capture img -%}{%- if product.featured_media -%}{{ product.featured_media | image_url: width: 240 }}{%- endif -%}{%- endcapture -%}
+{"handle":{{ product.handle | json }},"title":{{ product.title | json }},"url":{{ product.url | json }},"type":{{ product.type | json }},"image":{{ img | json }},"options":{% if product.has_only_default_variant %}[]{% else %}{{ product.options | json }}{% endif %},"variants":[{%- for v in product.variants -%}{%- assign vb = false -%}{%- if product_buyable == 'true' and v.available and v.price > 0 -%}{%- assign vb = true -%}{%- endif -%}{"id":{{ v.id | json }},"title":{{ v.title | json }},"sku":{{ v.sku | json }},"options":{{ v.options | json }},"buy":{{ vb | json }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]}

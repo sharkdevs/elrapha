@@ -1,0 +1,188 @@
+[
+  {
+    "id": "p09_01",
+    "pdf_page": 9,
+    "printed_page": "07",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "PROXIMAL HUMERUS NAIL",
+    "name": "Proximal Humerus Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.PHNSS",
+    "codes_tit_printed": "S23.PHNTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Humerus Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm, 4.0mm & 3.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "6.0mm, 7.0mm, 8.0mm, 9.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "16.0cm Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title printed on two lines 'PROXIMAL' / 'HUMERUS NAIL' (draft OCR only captured 'HUMERUS NAIL')."
+  },
+  {
+    "id": "p09_02",
+    "pdf_page": 9,
+    "printed_page": "07",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "ELASTIC NAIL ( FLEXIBLE NAIL )",
+    "name": "Elastic Nail (Flexible Nail)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS, TIBIA, FEMUR BONE",
+    "codes_ss_printed": "S23.FNSS",
+    "codes_tit_printed": "S23.FNTT",
+    "code_label_anomaly": "Right-hand code cell is labelled 'Cat No. SS :-' instead of 'Cat No. TIT :-' although its code S23.FNTT ends in TT (titanium).",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Humerus, Tibia, Femur Fracture Use Pediatric Patient"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "1.5mm, 2.0mm, 2.5mm, 3.0mm, 3.5mm, 4.0mm, 4.5mm, 5.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "44.0cm Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Page image has a blue magnifier circle around an enlarged nail-tip inset; the crop removed the circle but the inset tip floats as a detached piece and a small blue fringe (circle remnant, ~26px at x73-82,y119-133) remains at its cut end.",
+    "confidence": "high",
+    "notes": "No Locking Bolt row (only 3 spec rows). Suitable For printed on two lines: 'Humerus, Tibia, Femur Fracture' / 'Use Pediatric Patient'."
+  },
+  {
+    "id": "p09_03",
+    "pdf_page": 9,
+    "printed_page": "07",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "COMPRESSION HUMERUS NAIL ( CANNULATED / SOLID )",
+    "name": "Compression Humerus Nail (Cannulated / Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.CHNSSS",
+    "codes_tit_printed": "S23.CHN5TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Humerus Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm, 4.0mm & 3.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "5.0mm, 6.0mm, 7.0mm, 8.0mm, 9.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "15.0cm Standard ( Cannulated ), 15.0cm To 30.0cm ( Diff. 1.0cm ) ( Cannulated & Solid )"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "SS code printed 'S23.CHNSSS' (all letters S, verified at 8x) while the TIT code is 'S23.CHN5TT' with digit 5; SS code is likely a typo for S23.CHN5SS - kept as printed. Nail Length printed on three lines; joined with spaces."
+  },
+  {
+    "id": "p09_04",
+    "pdf_page": 9,
+    "printed_page": "07",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "HUMERUS NAIL ( CANNULATED / SOLID )",
+    "name": "Humerus Nail (Cannulated / Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.HN5SSS",
+    "codes_tit_printed": "S23.HN5STT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Humerus Shaft Fracture, Proximal & Distal Humerus Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm, 3.7mm & 3.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "5.0mm, 6.0mm, 7.0mm, 8.0mm, 9.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "15.0cm To 30.0cm ( Diff. 1.0cm )"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Codes verified at 8x: SS 'S23.HN5SSS', TIT 'S23.HN5STT' (digit 5 after HN, then S)."
+  },
+  {
+    "id": "p09_05",
+    "pdf_page": 9,
+    "printed_page": "07",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "HUMERUS LOCKED NAIL ( REAMED / UNREAMED )",
+    "name": "Humerus Locked Nail (Reamed / Unreamed)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.HLN5SS",
+    "codes_tit_printed": "S23.HLN5TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Humerus Shaft Fracture, Proximal & Distal Humerus Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "6.0mm, 3.7mm & 3.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "5.0mm, 6.0mm, 7.0mm, 8.0mm, 9.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "15.0cm To 30.0cm ( Diff. 1.0cm )"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Locking Bolt starts with 6.0mm here vs 5.0mm on sibling humerus nails (as printed)."
+  }
+]

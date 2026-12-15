@@ -1,0 +1,107 @@
+[
+  {
+    "id": "p08_01",
+    "pdf_page": 8,
+    "printed_page": "06",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "XPERT TIBIA NAIL",
+    "name": "Xpert Tibia Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm, 4.0mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "8.0mm to 12.0mm (Diff. 1.0mm)"
+      },
+      {
+        "label": "Nail Length",
+        "value": "27.0cm to 36.0cm (Diff. 1.5cm)"
+      },
+      {
+        "label": "Proximal Bolt Dia 4.0mm",
+        "value": "20.0mm to 46.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Distal Bolt Dia 5.0mm",
+        "value": "20.0mm to 76.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel 316L / 316LVM / Titanium"
+      }
+    ],
+    "indications": [
+      "Proximal & Shaft Tibia Fracture",
+      "Distal Tibia Fracture",
+      "Pathologic Fractures",
+      "Refractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '06.'. Bolt-row labels printed in caps ('PROXIMAL BOLT DIA 4.0MM', 'DISTAL BOLT DIA 5.0MM'). Nail Length increment 'Diff. 1.5cm' as printed."
+  },
+  {
+    "id": "p08_02",
+    "pdf_page": 8,
+    "printed_page": "06",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "HUMERUS MULTIPLE LOCKING NAIL",
+    "name": "Humerus Multiple Locking Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "3.7mm & 4.0mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "6.0mm, 7.0mm, 8.0mm, 9.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "18.0cm to 30.0cm (Diff. 2.0cm)"
+      },
+      {
+        "label": "Proximal Bolt Dia 4.0mm",
+        "value": "10.0mm to 50.0mm (Diff. 2.0mm) 50.0mm to 120.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Distal Bolt Dia 3.7mm",
+        "value": "20.0mm to 40.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Titanium"
+      }
+    ],
+    "indications": [
+      "Humerus Proximal & Shaft Fractures",
+      "Pathologic Fractures",
+      "Refractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '06.'. Bolt-row labels printed in caps ('PROXIMAL BOLT DIA 4.0MM', 'DISTAL BOLT DIA 3.7MM'). Proximal bolt value printed on two lines; joined with a space."
+  }
+]

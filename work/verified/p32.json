@@ -1,0 +1,181 @@
+[
+  {
+    "id": "p32_01",
+    "pdf_page": 32,
+    "printed_page": "30",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "FIBULA LATERAL DISTAL LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Fibula Lateral Distal Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FIBULA BONE",
+    "codes_ss_printed": "S23.FLDPLSS / S23.FLDPLPRSS",
+    "codes_tit_printed": "S23.FLDPLTT / S23.FLDPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Fibula Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw, 3.0mm Cortex Locked Screw 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Right-side codes are inconsistent as printed: SS right code is \"S23.FLDPLPRSS\" (contains both \"PL\" and \"PR\") while TIT right code is \"S23.FLDPRTT\". Likely a printed typo in the SS right code (expected S23.FLDPRSS by analogy) - kept as printed. Screw value has no comma between \"3.0mm Cortex Locked Screw\" and \"3.5mm Cortical Screw\" as printed."
+  },
+  {
+    "id": "p32_02",
+    "pdf_page": 32,
+    "printed_page": "30",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DISTAL LATERAL FIBULA MULTIPLE LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Distal Lateral Fibula Multiple Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FIBULA BONE",
+    "codes_ss_printed": "S23.DLFMLPLSS",
+    "codes_tit_printed": "S23.DLFMLPLTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Fibula Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "3.0mm Cortex Locked Screw, 3.5mm Cortical Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 12 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title says LEFT & RIGHT but only a single code per material is printed (no separate L/R codes)."
+  },
+  {
+    "id": "p32_03",
+    "pdf_page": 32,
+    "printed_page": "30",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "FIBULA POSTEROLATERAL LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Fibula Posterolateral Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FIBULA BONE",
+    "codes_ss_printed": "S23.FPLPLSS / S23.FPLPRSS",
+    "codes_tit_printed": "S23.FPLPLTT / S23.FPLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Fibula Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw, 3.0mm Cortex Locked Screw 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Screw value has no comma between \"3.0mm Cortex Locked Screw\" and \"3.5mm Cortical Screw\" as printed."
+  },
+  {
+    "id": "p32_04",
+    "pdf_page": 32,
+    "printed_page": "30",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "3D LOCKED PLATE ( FOOT PLATE )",
+    "name": "3D Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TARSAL / METATARSAL BONE",
+    "codes_ss_printed": "S23.3DLPSS",
+    "codes_tit_printed": "S23.3DLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "1st MP J Arthrodesis With Or Without Interpositional Bone Comfort Lapidus Fusion / Metatarsal Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Or 3.0mm Cortex Locked Screw, 2.7mm Or 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p32_05",
+    "pdf_page": 32,
+    "printed_page": "30",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "BROAD STRAIGHT LOCKED PLATE ( FOOT PLATE )",
+    "name": "Broad Straight Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TARSAL / METATARSAL BONE",
+    "codes_ss_printed": "S23.BSLPSS",
+    "codes_tit_printed": "S23.BSLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "1st MP J Arthrodesis With Or Without Interpositional Bone Comfort Lapidus Fusion / Metatarsal Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Or 3.0mm Cortex Locked Screw, 2.7mm Or 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Short, Medium & Large"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  }
+]

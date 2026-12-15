@@ -1,0 +1,75 @@
+<section class="section" aria-labelledby="Spreads-{{ section.id }}">
+  <div class="page-width">
+    <div class="section-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 id="Spreads-{{ section.id }}">{{ section.settings.heading }}</h2>
+        {%- if section.settings.text != blank -%}<p>{{ section.settings.text }}</p>{%- endif -%}
+      </div>
+      <a class="link-arrow" href="{{ routes.collections_url }}">{{ 'collections.all_ranges' | t }}</a>
+    </div>
+    <div class="spreads">
+      {%- for block in section.blocks -%}
+        {%- assign c = block.settings.collection -%}
+        {%- if c != blank -%}
+          {%- liquid
+            assign img = block.settings.image
+            if img == blank
+              assign hero_product = block.settings.product | default: c.products.first
+              assign img = hero_product.featured_media
+            endif
+            assign blurb = block.settings.text
+            if blurb == blank
+              assign blurb = c.description | split: '</p>' | first | strip_html | strip | split: '. ' | first
+              assign last_char = blurb | slice: -1
+              if blurb != blank and last_char != '.'
+                assign blurb = blurb | append: '.'
+              endif
+            endif
+          -%}
+          <a class="spread reveal" href="{{ c.url }}" {{ block.shopify_attributes }}>
+            <span class="spread__text">
+              <span>
+                <span class="spread__num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+                <h3>{{ block.settings.title | default: c.title }}</h3>
+                {%- if blurb != blank -%}<p>{{ blurb }}</p>{%- endif -%}
+              </span>
+              <span class="spread__count">{{ 'collections.products_count' | t: count: c.products_count }} {% render 'icon', name: 'arrow', class: 'icon--sm' %}</span>
+            </span>
+            <span class="spread__media">
+              {%- if img != blank -%}
+                {{- img | image_url: width: 700 | image_tag: widths: '320, 480, 700', sizes: '(min-width: 860px) 25vw, 45vw', loading: 'lazy', alt: '' -}}
+              {%- endif -%}
+            </span>
+          </a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Category spreads",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Product systems" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Every system in the trauma catalogue" },
+    { "type": "text", "id": "text", "label": "Text", "default": "Browse complete ranges side by side, then refine by anatomy, material and size." }
+  ],
+  "blocks": [
+    {
+      "type": "range",
+      "name": "Range",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "title", "label": "Title override" },
+        { "type": "textarea", "id": "text", "label": "Short description", "info": "One short sentence. If empty, the first sentence of the collection description is used." },
+        { "type": "product", "id": "product", "label": "Hero product image (optional)" },
+        { "type": "image_picker", "id": "image", "label": "Image override" }
+      ]
+    }
+  ],
+  "presets": [ { "name": "Category spreads" } ]
+}
+{% endschema %}

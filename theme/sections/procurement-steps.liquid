@@ -1,0 +1,37 @@
+<section class="section section--ink" aria-labelledby="Steps-{{ section.id }}">
+  <div class="page-width">
+    <div class="section-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="eyebrow" style="color:#d8cff5;">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 id="Steps-{{ section.id }}">{{ section.settings.heading }}</h2>
+        {%- if section.settings.text != blank -%}<p style="color:#c9c3e6;">{{ section.settings.text }}</p>{%- endif -%}
+      </div>
+      <a class="btn btn--light" href="{{ settings.quote_page_url | default: '/pages/quote' }}">{% render 'icon', name: 'quote', class: 'icon--sm' %}{{ 'quote.open' | t }}</a>
+    </div>
+    <ol class="steps" role="list" style="list-style:none;margin:0;padding:0;">
+      {%- for block in section.blocks -%}
+        <li class="step" {{ block.shopify_attributes }}>
+          <h3>{{ block.settings.title }}</h3>
+          <p>{{ block.settings.text }}</p>
+        </li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Procurement steps",
+  "tag": "div",
+  "max_blocks": 4,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "How ordering works" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "From catalogue number to quotation in four steps" },
+    { "type": "text", "id": "text", "label": "Text", "default": "Designed for theatre managers, procurement officers and surgeons." }
+  ],
+  "blocks": [
+    { "type": "step", "name": "Step", "settings": [ { "type": "text", "id": "title", "label": "Title", "default": "Search" }, { "type": "textarea", "id": "text", "label": "Text", "default": "Find an implant by name, anatomy or catalogue number." } ] }
+  ],
+  "presets": [ { "name": "Procurement steps" } ]
+}
+{% endschema %}

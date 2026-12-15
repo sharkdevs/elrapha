@@ -1,0 +1,132 @@
+[
+  {
+    "id": "p04_01",
+    "pdf_page": 4,
+    "printed_page": "02",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "NEW GAM NAIL (PFNA) (SHORT)",
+    "name": "New GAM Nail (PFNA) (Short)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "12.2mm & 5.0mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "17.0cm to 24.0cm"
+      },
+      {
+        "label": "Degree",
+        "value": "125°, 130° & 135°"
+      },
+      {
+        "label": "Proximal Bolt Dia",
+        "value": "12.2mm"
+      },
+      {
+        "label": "Distal Bolt Dia",
+        "value": "5.0mm"
+      },
+      {
+        "label": "Proximal Bolt Length",
+        "value": "75.0mm to 130.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Distal Bolt Length",
+        "value": "20.0mm to 90.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Titanium / S.S"
+      }
+    ],
+    "indications": [
+      "Subtrochanteric Femur Fracture",
+      "Femur Neck Fracture",
+      "Stable or Unstable Fractures",
+      "Pathologic Fractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '02.'. Degree printed with a stray space before the comma ('125° , 130° & 135°'); spacing normalised."
+  },
+  {
+    "id": "p04_02",
+    "pdf_page": 4,
+    "printed_page": "02",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "NEW GAM NAIL (PFNA) (LONG)",
+    "name": "New GAM Nail (PFNA) (Long)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "12.2mm & 5.0mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm, 14.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "20.0cm to 44.0cm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Degree",
+        "value": "125° & 130°"
+      },
+      {
+        "label": "Proximal Bolt Dia",
+        "value": "12.2mm"
+      },
+      {
+        "label": "Distal Bolt Dia",
+        "value": "5.0mm"
+      },
+      {
+        "label": "Proximal Bolt Length",
+        "value": "75.0mm to 130.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Distal Bolt Length",
+        "value": "20.0mm to 76.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Titanium / S.S"
+      }
+    ],
+    "indications": [
+      "Subtrochanteric Femur Fracture",
+      "Shaft Femur Fracture",
+      "Stable or Unstable Fractures",
+      "Pathologic Fractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '02.'. Nail Length printed as '20.0cm to 44.0cm (Diff. 2.0mm)' - increment unit 'mm' looks like a typo for 'cm'; kept as printed."
+  }
+]

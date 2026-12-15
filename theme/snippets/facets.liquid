@@ -1,0 +1,43 @@
+{%- comment -%}
+  Storefront filters (Shopify Search & Discovery) shared by collection and search. Accepts: results, results_url
+  Price and availability filters are hidden unless "Show price and stock filters" is on: while products are
+  priced on quotation (price 0, stock 0) they would mislead buyers.
+{%- endcomment -%}
+<form class="facets" id="FacetsForm" data-collapsed="true" data-facets-form action="{{ results_url }}" method="get">
+  {%- if results.terms -%}<input type="hidden" name="q" value="{{ results.terms | escape }}">{%- for t in results.types -%}<input type="hidden" name="type" value="{{ t | escape }}">{%- endfor -%}<input type="hidden" name="options[prefix]" value="last"><input type="hidden" name="options[unavailable_products]" value="show">{%- endif -%}
+  {%- for filter in results.filters -%}
+    {%- if settings.show_price_filters == false -%}
+      {%- if filter.type == 'price_range' or filter.param_name == 'filter.v.availability' -%}{%- continue -%}{%- endif -%}
+    {%- endif -%}
+    {%- case filter.type -%}
+      {%- when 'list', 'boolean' -%}
+        <details{% if forloop.index <= 3 or filter.active_values.size > 0 %} open{% endif %}>
+          <summary>{{ filter.label }}{% if filter.active_values.size > 0 %} ({{ filter.active_values.size }}){% endif %}</summary>
+          <div class="facets__body">
+            {%- for value in filter.values -%}
+              {%- capture value_label -%}{%- if filter.param_name contains 'tag' -%}{%- render 'tag-label', tag: value.label -%}{%- else -%}{{ value.label }}{%- endif -%}{%- endcapture -%}
+              <label>
+                <input type="checkbox" name="{{ value.param_name }}" value="{{ value.value }}"{% if value.active %} checked{% endif %}{% if value.count == 0 and value.active == false %} disabled{% endif %} data-facet-input>
+                <span>{{ value_label }}</span>
+                <span class="count">{{ value.count }}</span>
+              </label>
+            {%- endfor -%}
+          </div>
+        </details>
+      {%- when 'price_range' -%}
+        <details{% if filter.min_value.value or filter.max_value.value %} open{% endif %}>
+          <summary>{{ filter.label }}</summary>
+          <div class="facets__body">
+            <div class="facets__price">
+              <label class="visually-hidden" for="PriceMin">{{ 'collections.from' | t }}</label>
+              <input id="PriceMin" type="number" inputmode="decimal" name="{{ filter.min_value.param_name }}" value="{{ filter.min_value.value | money_without_currency | remove: ',' }}" placeholder="0" min="0" data-facet-input>
+              <span>–</span>
+              <label class="visually-hidden" for="PriceMax">{{ 'collections.to' | t }}</label>
+              <input id="PriceMax" type="number" inputmode="decimal" name="{{ filter.max_value.param_name }}" value="{{ filter.max_value.value | money_without_currency | remove: ',' }}" placeholder="{{ filter.range_max | money_without_currency | remove: ',' }}" min="0" data-facet-input>
+            </div>
+          </div>
+        </details>
+    {%- endcase -%}
+  {%- endfor -%}
+  <noscript><button type="submit" class="btn btn--sm">{{ 'collections.apply' | t }}</button></noscript>
+</form>

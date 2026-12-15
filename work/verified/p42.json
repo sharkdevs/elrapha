@@ -1,0 +1,176 @@
+[
+  {
+    "id": "p42_01",
+    "pdf_page": 42,
+    "printed_page": "40",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DHS PLATE ( S/B , D.C/H & R/H )",
+    "name": "DHS Plate (S/B, D.C/H & R/H)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.SSDHSPBSS",
+    "codes_tit_printed": "S23.SSDHSPBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Trochanteric Fracture Of Femur"
+      },
+      {
+        "label": "Degree",
+        "value": "125°, 130°, 135°, 140°, 145°"
+      },
+      {
+        "label": "Screw",
+        "value": "12.5mm Lag Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title lists D.C/H & R/H (DC hole & round hole) but a single code pair is printed."
+  },
+  {
+    "id": "p42_02",
+    "pdf_page": 42,
+    "printed_page": "40",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CONDYLAR PLATE ( 95° ) WITH BLADE",
+    "name": "Condylar Plate (95°) With Blade",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.CPSS",
+    "codes_tit_printed": "S23.CPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Femoral Condylar Fracture, Greater Trochanter Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p42_03",
+    "pdf_page": 42,
+    "printed_page": "40",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "3.5MM ANGLE BLADE",
+    "name": "3.5mm Angle Blade",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.ABP3.5SS",
+    "codes_tit_printed": "S23.ABP3.5SS",
+    "code_label_anomaly": "TIT code printed as \"S23.ABP3.5SS\" - ends in SS and is identical to the SS code.",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Petrochanteric Fracture, Intertrochanteric Fracture, Trochanteric Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole & 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "TIT code ends in SS (identical to SS code) as printed; likely intended S23.ABP3.5TT. The same SS code S23.ABP3.5SS (and TIT S23.ABP3.5TT) is printed for \"ANGLED BLADE PLATE ( ANY SIZE ) D.C. HOLE\" (p41_03). \"Petrochanteric\" printed as-is (likely Pertrochanteric)."
+  },
+  {
+    "id": "p42_04",
+    "pdf_page": 42,
+    "printed_page": "40",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DHS PLATE 95° ( R/H , D.C/H )",
+    "name": "DHS Plate 95° (R/H, D.C/H)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.DHSSS",
+    "codes_tit_printed": "S23.DHSTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Femur Fracture / Supracondylar Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "12.5mm Lag Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title lists R/H, D.C/H (round hole, DC hole) but a single code pair is printed."
+  },
+  {
+    "id": "p42_05",
+    "pdf_page": 42,
+    "printed_page": "40",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DYNAMIC COMPRESSION PLATE ( DCP ) BROAD",
+    "name": "Dynamic Compression Plate (DCP) Broad",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.DCPBSS",
+    "codes_tit_printed": "S23.DCPBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Femur And Tibia Shaft Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole & 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  }
+]

@@ -1,0 +1,36 @@
+<section class="section" aria-labelledby="Cta-{{ section.id }}">
+  <div class="page-width">
+    <div class="cta-band">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="eyebrow" style="color:#e3dcfb;">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 id="Cta-{{ section.id }}">{{ section.settings.heading }}</h2>
+        <div style="color:#d6cff2;">{{ section.settings.text }}</div>
+      </div>
+      <div class="cta-band__actions">
+        {%- if settings.contact_phone_display != blank -%}
+          <a class="contact-line" href="tel:{{ settings.contact_phone_e164 }}">{% render 'icon', name: 'phone' %}<span><small>{{ 'contact.phone' | t }}</small>{{ settings.contact_phone_display }}</span></a>
+        {%- endif -%}
+        {%- if settings.contact_email != blank -%}
+          <a class="contact-line" href="mailto:{{ settings.contact_email }}?subject={{ 'contact.email_subject' | t | url_encode }}">{% render 'icon', name: 'mail' %}<span><small>{{ 'contact.email' | t }}</small>{{ settings.contact_email }}</span></a>
+        {%- endif -%}
+        {%- if settings.whatsapp_number != blank -%}
+          <a class="contact-line" href="https://wa.me/{{ settings.whatsapp_number | remove: '+' | remove: ' ' }}" target="_blank" rel="noopener">{% render 'icon', name: 'chat' %}<span><small>WhatsApp</small>{{ 'contact.whatsapp_cta' | t }}</span></a>
+        {%- endif -%}
+        <a class="btn btn--grad" href="{{ settings.quote_page_url | default: '/pages/quote' }}">{% render 'icon', name: 'quote', class: 'icon--sm' %}{{ 'quote.request' | t }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Contact CTA",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Contact us" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "We are here to assist you." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Get in touch with us for any inquiries, support or business collaboration.</p>" }
+  ],
+  "presets": [ { "name": "Contact CTA" } ]
+}
+{% endschema %}

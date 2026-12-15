@@ -1,0 +1,184 @@
+[
+  {
+    "id": "p43_01",
+    "pdf_page": 43,
+    "printed_page": "41",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "LOW CONTACT DYNAMIC COMPRESSION PLATE ( LC - DCP ) BROAD",
+    "name": "Low Contact Dynamic Compression Plate (LC-DCP) Broad",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.LCDCPBSS",
+    "codes_tit_printed": "S23.LCDCPBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Femur And Tibia Shaft Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Same product name and catalogue codes (S23.LCDCPBSS / S23.LCDCPBTT) are printed again on p44_01 under the TIBIA BONE header (duplicate listing)."
+  },
+  {
+    "id": "p43_02",
+    "pdf_page": 43,
+    "printed_page": "41",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "FEMORAL CONDYLAR BUTTRESS PLATE ( LEFT & RIGHT )",
+    "name": "Femoral Condylar Buttress Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.FCBPLSS / S23.FCBPRSS",
+    "codes_tit_printed": "S23.FCBPLTT / S23.FCBPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Supracondylar Fracture, Distal Shaft Fracture, Intra Articular & Extra Articular Fracture Of Femur Bone"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p43_03",
+    "pdf_page": 43,
+    "printed_page": "41",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "ANATOMICAL DISTAL FEMUR PLATE ( LEFT & RIGHT )",
+    "name": "Anatomical Distal Femur Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.ADFPLSS / S23.ADFPRSS",
+    "codes_tit_printed": "S23.ADFPLTT / S23.ADFPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Femur Fracture, Intra & Extra Articular Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p43_04",
+    "pdf_page": 43,
+    "printed_page": "41",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DISTAL FEMUR PLATE ( LEFT & RIGHT )",
+    "name": "Distal Femur Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.DFPLSS / S23.DFPRSS",
+    "codes_tit_printed": "S23.DFPLTT / S23.DFPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Shaft Fracture, Supracondylar Fracture, Intra articular Fracture, Extra - Articular Fracture Of Femur Bone"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "6 Hole To 14 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p43_05",
+    "pdf_page": 43,
+    "printed_page": "41",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "ANATOMICAL PROXIMAL MEDIAL PLATE ( LEFT & RIGHT )",
+    "name": "Anatomical Proximal Medial Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.APMTPRSS",
+    "codes_tit_printed": "S23.APMTPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Tibia Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title offers LEFT & RIGHT but only a single code is printed per material (S23.APMTPRSS / S23.APMTPRTT, the 'R' suggesting Right only); no Left code printed. Group header printed 'TIBIA  BONE' (extra space normalised)."
+  }
+]

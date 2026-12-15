@@ -1,0 +1,103 @@
+{%- liquid
+  assign fp = section.settings.featured_product
+  assign count = collections.all.products_count
+  assign quote_url = section.settings.secondary_url | default: settings.quote_page_url | default: '/pages/quote'
+  assign browse_url = section.settings.primary_url | default: routes.collections_url
+  assign art_alt = section.settings.image.alt | default: section.settings.caption
+-%}
+<section class="hero" aria-labelledby="HeroTitle-{{ section.id }}">
+  <div class="page-width hero__grid">
+    <div class="hero__copy">
+      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h1 id="HeroTitle-{{ section.id }}">{{ section.settings.heading }}</h1>
+      {%- if section.settings.text != blank -%}<div class="lead">{{ section.settings.text | replace: '[count]', count }}</div>{%- endif -%}
+      <div class="hero__actions">
+        {%- if section.settings.primary_label != blank -%}
+          <a class="btn btn--grad" href="{{ browse_url }}">{% render 'icon', name: 'grid', class: 'icon--sm' %}{{ section.settings.primary_label }}</a>
+        {%- endif -%}
+        {%- if section.settings.secondary_label != blank -%}
+          <a class="btn btn--ghost" href="{{ quote_url }}">{% render 'icon', name: 'quote', class: 'icon--sm' %}{{ section.settings.secondary_label }}</a>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero__art">
+        {%- if section.settings.image != blank -%}
+          {{- section.settings.image | image_url: width: 1000 | image_tag: widths: '420, 640, 840, 1000', sizes: '(min-width: 990px) 40vw, 92vw', loading: 'eager', fetchpriority: 'high', alt: art_alt -}}
+        {%- else -%}
+          <img src="{{ 'catalogue-xray-shoulder.jpg' | asset_url }}" width="421" height="472" alt="{{ 'general.xray_alt' | t | escape }}" fetchpriority="high">
+        {%- endif -%}
+        {%- if section.settings.caption != blank -%}<p class="hero__caption">{{ section.settings.caption }}</p>{%- endif -%}
+      </div>
+      {%- if section.settings.pill != blank -%}
+        <p class="hero__pill"><span class="dot" aria-hidden="true"></span>{{ section.settings.pill }}</p>
+      {%- endif -%}
+      {%- if fp != blank -%}
+        <a class="hero__float" href="{{ fp.url }}">
+          <span class="tile">
+            {%- if fp.featured_media -%}{{ fp.featured_media | image_url: width: 500 | image_tag: widths: '160, 250, 500', sizes: '(min-width: 861px) 250px, 72px', loading: 'eager', alt: '' }}{%- endif -%}
+          </span>
+          <span class="hero__float-text">
+            <strong>{{ fp.title }}</strong>
+            {%- assign fp_sku = fp.variants.first.sku -%}
+            {%- if fp_sku != blank -%}<small>{{ 'products.cat_no' | t }} <span class="nowrap">{{ fp_sku }}</span></small>{%- endif -%}
+          </span>
+        </a>
+      {%- endif -%}
+    </div>
+
+    {%- assign chips = section.settings.chips | split: ',' -%}
+    {%- if chips.size > 0 or section.blocks.size > 0 -%}
+      <div class="hero__meta">
+        {%- if chips.size > 0 -%}
+          <div class="hero__chips">
+            <span>{{ 'search.popular' | t }}</span>
+            {%- for chip in chips -%}
+              {%- assign q = chip | strip -%}
+              <a class="chip" href="{{ routes.search_url }}?q={{ q | url_encode }}&amp;type=product&amp;options%5Bunavailable_products%5D=show&amp;options%5Bprefix%5D=last">{{ q }}</a>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+        {%- if section.blocks.size > 0 -%}
+          <div class="hero__stats">
+            {%- for block in section.blocks -%}
+              <div class="stat" {{ block.shopify_attributes }}>
+                <strong>{{ block.settings.value | replace: '[count]', count }}</strong>
+                <span>{{ block.settings.label }}</span>
+              </div>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Orthopaedic implants · Kenya" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Supporting mobility, <em>enhancing care.</em>" },
+    { "type": "richtext", "id": "text", "label": "Text", "info": "Keep to one or two short sentences. [count] = number of products.", "default": "<p>[count] trauma implants – nails, plates, the femoral neck system and screws. Build one quotation list for your hospital.</p>" },
+    { "type": "header", "content": "Buttons" },
+    { "type": "text", "id": "primary_label", "label": "Primary button label", "default": "Browse catalogue" },
+    { "type": "url", "id": "primary_url", "label": "Primary button link", "info": "Defaults to the list of all product ranges." },
+    { "type": "text", "id": "secondary_label", "label": "Secondary button label", "default": "Request a quote" },
+    { "type": "url", "id": "secondary_url", "label": "Secondary button link", "info": "Defaults to the quote page." },
+    { "type": "header", "content": "Shortcuts" },
+    { "type": "text", "id": "chips", "label": "Popular searches (comma separated)", "default": "Locking bolt, Proximal humerus, DHS, Cortical screw, Calcaneum, Clavicle" },
+    { "type": "header", "content": "Image" },
+    { "type": "image_picker", "id": "image", "label": "Image", "info": "Leave empty to use the catalogue's shoulder plating artwork." },
+    { "type": "text", "id": "caption", "label": "Image caption", "default": "Improving mobility and quality of life for patients." },
+    { "type": "text", "id": "pill", "label": "Floating label", "default": "Precision. Innovation. Quality." },
+    { "type": "product", "id": "featured_product", "label": "Featured product card" }
+  ],
+  "blocks": [
+    { "type": "stat", "name": "Statistic", "limit": 4, "settings": [ { "type": "text", "id": "value", "label": "Value", "default": "[count]", "info": "[count] = number of products" }, { "type": "text", "id": "label", "label": "Label", "default": "Catalogue items" } ] }
+  ],
+  "presets": [ { "name": "Hero" } ]
+}
+{% endschema %}

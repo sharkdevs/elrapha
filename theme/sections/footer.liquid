@@ -1,0 +1,61 @@
+<footer class="site-footer">
+  <div class="page-width">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="{{ 'elrapha-logo-640.webp' | asset_url }}" alt="{{ shop.name | escape }}" width="640" height="380" loading="lazy">
+        {%- if section.settings.about != blank -%}<p>{{ section.settings.about }}</p>{%- endif -%}
+        {%- if settings.brand_promise != blank -%}<p><strong>{{ settings.brand_promise }}</strong></p>{%- endif -%}
+      </div>
+      {%- for block in section.blocks -%}
+        <div {{ block.shopify_attributes }}>
+          {%- case block.type -%}
+            {%- when 'menu' -%}
+              <h2>{{ block.settings.heading }}</h2>
+              <ul role="list">
+                {%- for link in block.settings.menu.links -%}
+                  <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+                {%- endfor -%}
+              </ul>
+            {%- when 'collections' -%}
+              <h2>{{ block.settings.heading }}</h2>
+              <ul role="list">
+                {%- for c in block.settings.collections -%}
+                  <li><a href="{{ c.url }}">{{ c.title }}</a></li>
+                {%- endfor -%}
+              </ul>
+            {%- when 'contact' -%}
+              <h2>{{ block.settings.heading }}</h2>
+              <ul role="list">
+                {%- if settings.contact_phone_display != blank -%}<li><a href="tel:{{ settings.contact_phone_e164 }}">{{ settings.contact_phone_display }}</a></li>{%- endif -%}
+                {%- if settings.contact_email != blank -%}<li><a href="mailto:{{ settings.contact_email }}">{{ settings.contact_email }}</a></li>{%- endif -%}
+                {%- if settings.whatsapp_number != blank -%}<li><a href="https://wa.me/{{ settings.whatsapp_number | remove: '+' | remove: ' ' }}" rel="noopener" target="_blank">WhatsApp</a></li>{%- endif -%}
+                {%- if settings.business_address != blank -%}<li>{{ settings.business_address }}</li>{%- endif -%}
+                {%- if settings.website_display != blank -%}<li>{{ settings.website_display }}</li>{%- endif -%}
+                <li><a href="{{ settings.quote_page_url | default: '/pages/quote' }}">{{ 'quote.request' | t }}</a></li>
+              </ul>
+          {%- endcase -%}
+        </div>
+      {%- endfor -%}
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; {{ 'now' | date: '%Y' }} {{ shop.name }}. {{ section.settings.legal }}</span>
+      <span>{{ settings.brand_tagline }}</span>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "enabled_on": { "groups": ["footer"] },
+  "settings": [
+    { "type": "textarea", "id": "about", "label": "About text", "default": "Elrapha Orthomed Supplies is committed to providing high-quality orthopaedic implants and medical devices that meet international standards of safety, reliability, and performance." },
+    { "type": "text", "id": "legal", "label": "Legal note", "default": "Product information for healthcare professionals and institutions." }
+  ],
+  "blocks": [
+    { "type": "menu", "name": "Menu", "settings": [ { "type": "text", "id": "heading", "label": "Heading", "default": "Company" }, { "type": "link_list", "id": "menu", "label": "Menu", "default": "footer" } ] },
+    { "type": "collections", "name": "Collections", "settings": [ { "type": "text", "id": "heading", "label": "Heading", "default": "Product ranges" }, { "type": "collection_list", "id": "collections", "label": "Collections", "limit": 10 } ] },
+    { "type": "contact", "name": "Contact details", "limit": 1, "settings": [ { "type": "text", "id": "heading", "label": "Heading", "default": "Contact" } ] }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,122 @@
+{%- liquid
+  assign hero_img = collection.image
+  if hero_img == blank
+    assign hero_img = collection.products.first.featured_media
+  endif
+  assign sort_by = collection.sort_by | default: collection.default_sort_by
+-%}
+{%- render 'breadcrumbs' -%}
+
+<div class="collection-hero">
+  <div class="page-width collection-hero__grid">
+    <div>
+      <p class="eyebrow">{{ 'collections.range' | t }} · {{ 'collections.products_count' | t: count: collection.products_count }}</p>
+      <h1>{{ collection.title }}{% if current_tags %}: {% for t in current_tags %}{% render 'tag-label', tag: t %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}</h1>
+      {%- if collection.description != blank and current_page == 1 -%}
+        <div class="rte">{{ collection.description }}</div>
+      {%- endif -%}
+      {%- assign bone_tags = '' -%}
+      {%- for tag in collection.all_tags -%}{%- if tag contains 'bone-' -%}{%- assign bone_tags = bone_tags | append: tag | append: ',' -%}{%- endif -%}{%- endfor -%}
+      {%- assign bone_tags = bone_tags | split: ',' -%}
+      {%- if bone_tags.size > 1 -%}
+        <nav class="chips-row" style="margin-top:18px;" aria-label="{{ 'general.by_anatomy' | t }}">
+          <a class="chip" href="{{ collection.url }}"{% unless current_tags %} aria-current="true"{% endunless %}>{{ 'collections.all' | t }}</a>
+          {%- for tag in bone_tags -%}
+            <a class="chip" href="{{ collection.url }}/{{ tag | handle }}"{% if current_tags contains tag %} aria-current="true"{% endif %}>{% render 'tag-label', tag: tag %}</a>
+          {%- endfor -%}
+        </nav>
+      {%- endif -%}
+    </div>
+    {%- if hero_img != blank -%}
+      <div class="tile collection-hero__img">{{ hero_img | image_url: width: 600 | image_tag: widths: '300, 450, 600', sizes: '30vw', loading: 'eager', alt: '' }}</div>
+    {%- endif -%}
+  </div>
+</div>
+
+<div class="page-width layout-facets" data-results-root>
+  {%- if section.settings.enable_filters -%}
+    <aside aria-label="{{ 'collections.filters' | t }}">
+      {%- render 'facets', results: collection, results_url: collection.url -%}
+    </aside>
+  {%- endif -%}
+  <div id="ProductGridContainer" data-results>
+    {%- paginate collection.products by section.settings.per_page -%}
+      <div class="toolbar">
+        <button type="button" class="btn btn--sm btn--ghost facets-toggle" aria-controls="FacetsForm" aria-expanded="false" data-facets-toggle>{% render 'icon', name: 'filter', class: 'icon--sm' %}{{ 'collections.filters' | t }}</button>
+        <p class="toolbar__count" role="status">{{ 'collections.showing' | t: count: collection.products_count }}</p>
+        <div>
+          <label class="visually-hidden" for="SortBy">{{ 'collections.sort_by' | t }}</label>
+          <select id="SortBy" class="select" name="sort_by" form="FacetsForm" data-sort>
+            {%- for option in collection.sort_options -%}
+              {%- if settings.show_price_filters == false and option.value contains 'price' -%}{%- continue -%}{%- endif -%}
+              <option value="{{ option.value }}"{% if option.value == sort_by %} selected{% endif %}>{{ option.name }}</option>
+            {%- endfor -%}
+          </select>
+        </div>
+      </div>
+      {%- assign active_count = 0 -%}
+      {%- capture active_html -%}
+        {%- for filter in collection.filters -%}
+          {%- for value in filter.active_values -%}
+            {%- assign active_count = active_count | plus: 1 -%}
+            <a class="chip" href="{{ value.url_to_remove }}">{% if filter.param_name contains 'tag' %}{% render 'tag-label', tag: value.label %}{% else %}{{ value.label }}{% endif %} ✕</a>
+          {%- endfor -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+      {%- if active_count > 0 -%}
+        <div class="active-filters">{{ active_html }}<a class="chip" href="{{ collection.url }}?sort_by={{ sort_by }}">{{ 'collections.clear_all' | t }}</a></div>
+      {%- endif -%}
+      {%- if collection.products.size > 0 -%}
+        <div class="grid grid--products">
+          {%- for product in collection.products -%}
+            {%- if forloop.index <= 4 -%}{%- assign lazy = false -%}{%- else -%}{%- assign lazy = true -%}{%- endif -%}
+            {%- render 'product-card', product: product, lazy: lazy, heading: 'h2' -%}
+          {%- endfor -%}
+        </div>
+      {%- else -%}
+        <div class="empty-state">
+          <h2>{{ 'collections.empty' | t }}</h2>
+          <p><a href="{{ collection.url }}">{{ 'collections.clear_all' | t }}</a></p>
+        </div>
+      {%- endif -%}
+      {%- render 'pagination', paginate: paginate -%}
+
+      <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": {{ collection.title | json }},
+          "url": {{ shop.url | append: collection.url | json }},
+          {%- if collection.description != blank %}"description": {{ collection.description | replace: '</', ' </' | strip_html | strip_newlines | replace: '  ', ' ' | replace: '&amp;', '&' | strip | truncate: 500 | json }},{% endif %}
+          "isPartOf": { "@id": {{ shop.url | append: '/#website' | json }} },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": {{ collection.products_count }},
+            "itemListElement": [
+              {%- for product in collection.products -%}
+                { "@type": "ListItem", "position": {{ paginate.current_offset | plus: forloop.index }}, "url": {{ shop.url | append: product.url | json }}, "name": {{ product.title | json }} }{% unless forloop.last %},{% endunless %}
+              {%- endfor -%}
+            ]
+          }
+        }
+      </script>
+    {%- endpaginate -%}
+  </div>
+</div>
+
+{%- if collection.metafields.custom.guide != blank and current_page == 1 -%}
+  <section class="section section--pale">
+    <div class="page-width prose rte">{{ collection.metafields.custom.guide | metafield_tag }}</div>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Collection products",
+  "tag": "section",
+  "settings": [
+    { "type": "range", "id": "per_page", "label": "Products per page", "min": 12, "max": 48, "step": 4, "default": 24 },
+    { "type": "checkbox", "id": "enable_filters", "label": "Enable filters", "default": true, "info": "Configure filters in the Shopify Search & Discovery app." }
+  ]
+}
+{% endschema %}

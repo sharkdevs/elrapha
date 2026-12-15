@@ -1,0 +1,184 @@
+[
+  {
+    "id": "p30_01",
+    "pdf_page": 30,
+    "printed_page": "28",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "L - LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "L-Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.LLPLSS / S23.LLPRSS",
+    "codes_tit_printed": "S23.LLPLTT / S23.LLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Tibia Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cancellous Screw, 5.0mm Cortex Locked Screw 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "No comma between \"5.0mm Cortex Locked Screw\" and \"4.5mm Cortical Screw\" as printed."
+  },
+  {
+    "id": "p30_02",
+    "pdf_page": 30,
+    "printed_page": "28",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "L - BUTTRESS LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "L-Buttress Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.LBLPLSS / S23.LBLPRSS",
+    "codes_tit_printed": "S23.LBLPLTT / S23.LBLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Tibia Fracture & Lateral condylar Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cancellous Screw, 5.0mm Cortex Locked Screw 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "\"condylar\" printed in lower case. No comma between \"5.0mm Cortex Locked Screw\" and \"4.5mm Cortical Screw\"."
+  },
+  {
+    "id": "p30_03",
+    "pdf_page": 30,
+    "printed_page": "28",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DISTAL TIBIA ANATOMICAL LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Distal Tibia Anatomical Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.DTALPLSS / S23.DTALPRSS",
+    "codes_tit_printed": "S23.DTALPLTT / S23.DTALPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Simple Intra Articular Distal Tibia Fracture Distal Tibia Fracture, Extending Into The Diaphyseal Area"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cortex Locked Screw & 4.0mm Cancellous Locked Screw 4.5mm Cortical Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Same codes (S23.DTALPLSS / S23.DTALPRSS, S23.DTALPLTT / S23.DTALPRTT) are also printed for p30_05 Antero Lateral Distal Tibia Locked Plate - duplicated codes in the catalogue. Suitable For repeats \"Distal Tibia Fracture\" as printed."
+  },
+  {
+    "id": "p30_04",
+    "pdf_page": 30,
+    "printed_page": "28",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DISTAL MEDIAL TIBIA LOCKED PLATE",
+    "name": "Distal Medial Tibia Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.DMTLPLSS",
+    "codes_tit_printed": "S23.DMTLPLTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Extra Articular Fracture, Simple Intra Articular Distal Tibia Fracture Distal Tibia Fracture, Extending Into The Diaphyseal Area"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cortex Locked Screw & 4.0mm Cancellous Locked Screw 4.5mm Cortical Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "5+2 Hole To 5+20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Single code per material ending in \"PL\" (S23.DMTLPLSS / S23.DMTLPLTT), which by catalogue convention may denote a left-side plate; no right-side code printed and title has no LEFT & RIGHT. Suitable For printed with a stray space before the first comma ('Fracture , Simple'; spacing normalised) and repeats \"Distal Tibia Fracture\"."
+  },
+  {
+    "id": "p30_05",
+    "pdf_page": 30,
+    "printed_page": "28",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "ANTERO LATERAL DISTAL TIBIA LOCKED PLATE",
+    "name": "Antero Lateral Distal Tibia Locked Plate",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.DTALPLSS / S23.DTALPRSS",
+    "codes_tit_printed": "S23.DTALPLTT / S23.DTALPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Tibia Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Or 3.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 21 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Codes are identical to p30_03 Distal Tibia Anatomical Locked Plate (S23.DTAL… = Distal Tibia Anatomical Locked) - likely a copy/paste error in the catalogue; kept as printed. Title does not say LEFT & RIGHT, but printed codes are an L/R pair (...PL.. / ...PR..), so side options Left/Right were set."
+  }
+]

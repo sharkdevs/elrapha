@@ -1,0 +1,111 @@
+[
+  {
+    "id": "p05_01",
+    "pdf_page": 5,
+    "printed_page": "03",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "GAM NAIL",
+    "name": "GAM Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "6.3mm, 10.5mm & 5.0mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "9.0mm to 12.0mm (Diff 1.0mm)"
+      },
+      {
+        "label": "Nail Length",
+        "value": "180.0mm"
+      },
+      {
+        "label": "Proximal Bolt Dia 6.4mm",
+        "value": "35.0mm to 140.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Proximal Bolt Dia 10.7mm",
+        "value": "20.0mm"
+      },
+      {
+        "label": "Distal Bolt Dia 5.0mm",
+        "value": "20.0mm to 90.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel / Titanium"
+      }
+    ],
+    "indications": [
+      "Subtrochanteric Fracture",
+      "Pathologic Fractures",
+      "Refractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": false,
+    "image_notes": "Crop (re-generated, bbox x from 160) clips the left ends/heads of the two proximal bolts (helical blade/screw) by ~12px; on the page they extend to x~148.",
+    "confidence": "high",
+    "notes": "Printed page number shows '03.'. Row labels printed in caps as 'PROXIMAL BOLT DIA 6.4MM', 'PROXIMAL BOLT DIA 10.7MM', 'DISTAL BOLT DIA 5.0MM'. Locking Bolt lists 6.3mm & 10.5mm while bolt-row labels say 6.4MM and 10.7MM (inconsistent as printed). 'Diff 1.0mm' printed without a period."
+  },
+  {
+    "id": "p05_02",
+    "pdf_page": 5,
+    "printed_page": "03",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "UNIVERSAL FEMUR NAIL",
+    "name": "Universal Femur Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "8.0mm, 9.0mm, 10.mm 11.0mm, 12.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "26.0cm to 40.0cm (Diff. 2.0cm)"
+      },
+      {
+        "label": "Proximal Screw",
+        "value": "5.0mm"
+      },
+      {
+        "label": "Distal Screw",
+        "value": "5.0mm"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel 316L / 316LVM / Titanium"
+      }
+    ],
+    "indications": [
+      "Femoral Neck Fractures",
+      "Shaft & Distal Fracture of Femur",
+      "Pathologic Fractures",
+      "Refractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '03.'. Nail Dia printed as '8.0mm, 9.0mm, 10.mm' / '11.0mm, 12.0mm' - '10.mm' is a printed typo (likely 10.0mm) and there is no comma before 11.0mm; kept as printed."
+  }
+]

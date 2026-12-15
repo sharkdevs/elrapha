@@ -1,0 +1,178 @@
+[
+  {
+    "id": "p20_01",
+    "pdf_page": 20,
+    "printed_page": "18",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": "01",
+    "name_printed": "3.5MM Y LOCKED PLATE",
+    "name": "3.5mm Y Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.YLPSS",
+    "codes_tit_printed": "S23.YLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Humerus Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Page banner on this page is printed in title case ('Trauma Product Catalogue'), unlike the all-caps banner on neighbouring pages."
+  },
+  {
+    "id": "p20_02",
+    "pdf_page": 20,
+    "printed_page": "18",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": "02",
+    "name_printed": "RECONSTRUCTION LOCKED PLATE 3.5MM ( DC & ROUND HOLE )",
+    "name": "Reconstruction Locked Plate 3.5mm (DC & Round Hole)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.RLPSDCHSS",
+    "codes_tit_printed": "S23.RLPSDCHTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Humerus Fracture, Clavicle Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Page banner on this page is printed in title case ('Trauma Product Catalogue'), unlike the all-caps banner on neighbouring pages."
+  },
+  {
+    "id": "p20_03",
+    "pdf_page": 20,
+    "printed_page": "18",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": "03",
+    "name_printed": "RECONSTRUCTION LOCKED PLATE 4.5MM ( DC & ROUND HOLE )",
+    "name": "Reconstruction Locked Plate 4.5mm (DC & Round Hole)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.RLPLDCHSS",
+    "codes_tit_printed": "S23.RLPLDCHTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Humerus Fracture, Clavicle Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cortex Locked Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Page banner on this page is printed in title case ('Trauma Product Catalogue'), unlike the all-caps banner on neighbouring pages."
+  },
+  {
+    "id": "p20_04",
+    "pdf_page": 20,
+    "printed_page": "18",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": "04",
+    "name_printed": "OLECRANON ANATOMICAL LOCKED PLATE",
+    "name": "Olecranon Anatomical Locked Plate",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "ULNA BONE",
+    "codes_ss_printed": "S23.OALPLSS / S23.OALPRSS",
+    "codes_tit_printed": "S23.OALPLTT / S23.OALPRTT",
+    "code_label_anomaly": "Right-hand (titanium) column label is printed 'Cat No. SS :-' instead of 'Cat No. TIT :-'; its codes end in TT (S23.OALPLTT / S23.OALPRTT).",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fracture & Osteotomies Of Olecranon"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title has no LEFT & RIGHT but codes are an L/R pair, so side_options set to Left/Right. Page banner on this page is printed in title case ('Trauma Product Catalogue'), unlike the all-caps banner on neighbouring pages."
+  },
+  {
+    "id": "p20_05",
+    "pdf_page": 20,
+    "printed_page": "18",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": "05",
+    "name_printed": "OLECRANON LOCKED PLATE",
+    "name": "Olecranon Locked Plate",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "ULNA BONE",
+    "codes_ss_printed": "S23.OLPLSS / S23.OLPRSS",
+    "codes_tit_printed": "S23.OLPLTT / S23.OLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Complex And Simple Olecranon Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 4.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Very faint short lavender line (card border remnant, ~13px) along the bottom edge under the plate's distal tip at bottom-right; product itself is complete.",
+    "confidence": "high",
+    "notes": "Title has no LEFT & RIGHT but codes are an L/R pair, so side_options set to Left/Right. Page banner on this page is printed in title case ('Trauma Product Catalogue'), unlike the all-caps banner on neighbouring pages."
+  }
+]

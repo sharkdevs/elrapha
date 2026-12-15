@@ -1,0 +1,81 @@
+{%- comment -%}
+  Site-wide Organization + WebSite structured data. Only uses details configured in theme settings
+  (sourced from the Elrapha Orthomed Supplies catalogue). Empty settings are omitted.
+{%- endcomment -%}
+{%- liquid
+  assign site_url = shop.url
+  if settings.logo != blank
+    assign logo_url = settings.logo | image_url: width: 600 | prepend: 'https:'
+  else
+    assign logo_url = 'elrapha-logo-640.png' | asset_url | prepend: 'https:'
+  endif
+  assign same_as = ''
+  assign social_keys = 'social_facebook,social_instagram,social_linkedin,social_x,social_youtube,social_tiktok' | split: ','
+  for key in social_keys
+    if settings[key] != blank
+      assign same_as = same_as | append: settings[key] | append: '|'
+    endif
+  endfor
+  assign same_as = same_as | split: '|'
+  # Built here: a literal "}" inside {{ }} ends the output tag in Shopify's Liquid parser.
+  assign search_url_template = site_url | append: routes.search_url | append: '?q={search_term_string}'
+-%}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": {{ site_url | append: '/#organization' | json }},
+        "name": {{ shop.name | json }},
+        "url": {{ site_url | json }},
+        "logo": { "@type": "ImageObject", "url": {{ logo_url | json }} },
+        {%- if settings.brand_tagline != blank %}"slogan": {{ settings.brand_tagline | json }},{% endif %}
+        {%- if settings.seo_org_description != blank %}"description": {{ settings.seo_org_description | json }},{% endif %}
+        {%- if settings.contact_email != blank %}"email": {{ settings.contact_email | json }},{% endif %}
+        {%- if settings.contact_phone_e164 != blank %}"telephone": {{ settings.contact_phone_e164 | json }},{% endif %}
+        {%- if settings.business_address != blank %}
+        "address": { "@type": "PostalAddress", "streetAddress": {{ settings.business_address | json }}, "addressCountry": "KE" },
+        {%- endif %}
+        "areaServed": [
+          { "@type": "Country", "name": "Kenya" },
+          { "@type": "Place", "name": "East Africa" }
+        ],
+        "knowsAbout": [
+          "Orthopaedic trauma implants",
+          "Intramedullary interlocking nails",
+          "Locked plating systems",
+          "Non-locked plating systems",
+          "Femoral neck systems",
+          "Locked and non-locked orthopaedic screws"
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            {%- if settings.contact_phone_e164 != blank %}"telephone": {{ settings.contact_phone_e164 | json }},{% endif %}
+            {%- if settings.contact_email != blank %}"email": {{ settings.contact_email | json }},{% endif %}
+            "areaServed": "KE",
+            "availableLanguage": ["en"]
+          }
+        ]
+        {%- if same_as.size > 0 %},
+        "sameAs": {{ same_as | json }}
+        {%- endif %}
+      },
+      {
+        "@type": "WebSite",
+        "@id": {{ site_url | append: '/#website' | json }},
+        "url": {{ site_url | json }},
+        "name": {{ shop.name | json }},
+        "inLanguage": "en",
+        "publisher": { "@id": {{ site_url | append: '/#organization' | json }} },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": { "@type": "EntryPoint", "urlTemplate": {{ search_url_template | json }} },
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+</script>

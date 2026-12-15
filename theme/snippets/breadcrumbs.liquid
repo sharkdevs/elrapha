@@ -1,0 +1,74 @@
+{%- comment -%}
+  Visible breadcrumbs + BreadcrumbList structured data.
+  Accepts: crumb_collection (optional collection for product pages)
+{%- endcomment -%}
+{%- liquid
+  assign base = shop.url
+  assign parent = crumb_collection
+  if parent == blank and product
+    for c in product.collections
+      if c.handle != 'all' and c.handle != 'frontpage'
+        assign parent = c
+        break
+      endif
+    endfor
+  endif
+-%}
+<nav class="breadcrumbs page-width" aria-label="{{ 'general.breadcrumbs' | t }}">
+  <ol>
+    <li><a href="{{ routes.root_url }}">{{ 'general.home' | t }}</a></li>
+    {%- case request.page_type -%}
+      {%- when 'product' -%}
+        {%- if parent -%}<li><a href="{{ parent.url }}">{{ parent.title }}</a></li>{%- endif -%}
+        <li><span aria-current="page">{{ product.title }}</span></li>
+      {%- when 'collection' -%}
+        <li><a href="{{ routes.collections_url }}">{{ 'collections.all_ranges' | t }}</a></li>
+        {%- if current_tags -%}
+          <li><a href="{{ collection.url }}">{{ collection.title }}</a></li>
+          <li><span aria-current="page">{% for t in current_tags %}{% render 'tag-label', tag: t %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span></li>
+        {%- else -%}
+          <li><span aria-current="page">{{ collection.title }}</span></li>
+        {%- endif -%}
+      {%- when 'list-collections' -%}
+        <li><span aria-current="page">{{ 'collections.all_ranges' | t }}</span></li>
+      {%- when 'page' -%}
+        <li><span aria-current="page">{{ page.title }}</span></li>
+      {%- when 'search' -%}
+        <li><span aria-current="page">{{ 'search.title' | t }}</span></li>
+      {%- when 'blog' -%}
+        <li><span aria-current="page">{{ blog.title }}</span></li>
+      {%- when 'article' -%}
+        <li><a href="{{ blog.url }}">{{ blog.title }}</a></li>
+        <li><span aria-current="page">{{ article.title }}</span></li>
+      {%- else -%}
+        <li><span aria-current="page">{{ page_title }}</span></li>
+    {%- endcase -%}
+  </ol>
+</nav>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": {{ 'general.home' | t | json }}, "item": {{ base | append: '/' | json }} }
+      {%- case request.page_type -%}
+        {%- when 'product' -%}
+          {%- if parent -%},
+          { "@type": "ListItem", "position": 2, "name": {{ parent.title | json }}, "item": {{ base | append: parent.url | json }} },
+          { "@type": "ListItem", "position": 3, "name": {{ product.title | json }}, "item": {{ base | append: product.url | json }} }
+          {%- else -%},
+          { "@type": "ListItem", "position": 2, "name": {{ product.title | json }}, "item": {{ base | append: product.url | json }} }
+          {%- endif -%}
+        {%- when 'collection' -%},
+          { "@type": "ListItem", "position": 2, "name": {{ 'collections.all_ranges' | t | json }}, "item": {{ base | append: routes.collections_url | json }} },
+          { "@type": "ListItem", "position": 3, "name": {{ collection.title | json }}, "item": {{ base | append: collection.url | json }} }
+        {%- when 'page' -%},
+          { "@type": "ListItem", "position": 2, "name": {{ page.title | json }}, "item": {{ base | append: page.url | json }} }
+        {%- when 'article' -%},
+          { "@type": "ListItem", "position": 2, "name": {{ blog.title | json }}, "item": {{ base | append: blog.url | json }} },
+          { "@type": "ListItem", "position": 3, "name": {{ article.title | json }}, "item": {{ base | append: article.url | json }} }
+        {%- else -%}
+      {%- endcase %}
+    ]
+  }
+</script>

@@ -1,0 +1,123 @@
+{%- comment -%} Classic customer account templates. Accepts nothing; switches on template name. {%- endcomment -%}
+<section class="section section--tight">
+  <div class="page-width" style="max-width:720px;">
+    {%- case template.name -%}
+      {%- when 'login' -%}
+        <h1>{{ 'customer.login' | t }}</h1>
+        <div class="panel">
+          {%- form 'customer_login' -%}
+            {%- if form.errors -%}<div class="form-status form-status--err" role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+            <div class="field"><label for="LEmail">{{ 'quote.email' | t }}</label><input id="LEmail" type="email" name="customer[email]" autocomplete="email" required></div>
+            <div class="field"><label for="LPass">{{ 'general.password' | t }}</label><input id="LPass" type="password" name="customer[password]" autocomplete="current-password" required></div>
+            <button class="btn btn--grad" style="margin-top:14px;">{{ 'customer.sign_in' | t }}</button>
+            <p style="margin-top:14px;"><a href="{{ routes.account_register_url }}">{{ 'customer.create' | t }}</a></p>
+          {%- endform -%}
+          {%- form 'recover_customer_password' -%}
+            <details style="margin-top:14px;"><summary>{{ 'customer.forgot' | t }}</summary>
+              {%- if form.posted_successfully? -%}<p class="form-status form-status--ok">{{ 'customer.recover_sent' | t }}</p>{%- endif -%}
+              <div class="field"><label for="REmail">{{ 'quote.email' | t }}</label><input id="REmail" type="email" name="email" autocomplete="email" required></div>
+              <button class="btn btn--sm" style="margin-top:10px;">{{ 'customer.reset' | t }}</button>
+            </details>
+          {%- endform -%}
+        </div>
+      {%- when 'register' -%}
+        <h1>{{ 'customer.create' | t }}</h1>
+        <div class="panel">
+          {%- form 'create_customer' -%}
+            {%- if form.errors -%}<div class="form-status form-status--err" role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+            <div class="form-grid">
+              <div class="field"><label for="RFirst">{{ 'customer.first_name' | t }}</label><input id="RFirst" name="customer[first_name]" autocomplete="given-name"></div>
+              <div class="field"><label for="RLast">{{ 'customer.last_name' | t }}</label><input id="RLast" name="customer[last_name]" autocomplete="family-name"></div>
+              <div class="field full"><label for="RMail">{{ 'quote.email' | t }}</label><input id="RMail" type="email" name="customer[email]" autocomplete="email" required></div>
+              <div class="field full"><label for="RPw">{{ 'general.password' | t }}</label><input id="RPw" type="password" name="customer[password]" autocomplete="new-password" required></div>
+            </div>
+            <button class="btn btn--grad" style="margin-top:14px;">{{ 'customer.create' | t }}</button>
+          {%- endform -%}
+        </div>
+      {%- when 'activate_account' -%}
+        <h1>{{ 'customer.activate' | t }}</h1>
+        <div class="panel">
+          {%- form 'activate_customer_password' -%}
+            {%- if form.errors -%}<div class="form-status form-status--err" role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+            <div class="field"><label for="APw">{{ 'general.password' | t }}</label><input id="APw" type="password" name="customer[password]" autocomplete="new-password" required></div>
+            <div class="field"><label for="APw2">{{ 'customer.confirm_password' | t }}</label><input id="APw2" type="password" name="customer[password_confirmation]" autocomplete="new-password" required></div>
+            <button class="btn btn--grad" style="margin-top:14px;">{{ 'customer.activate' | t }}</button>
+          {%- endform -%}
+        </div>
+      {%- when 'reset_password' -%}
+        <h1>{{ 'customer.reset' | t }}</h1>
+        <div class="panel">
+          {%- form 'reset_customer_password' -%}
+            {%- if form.errors -%}<div class="form-status form-status--err" role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+            <div class="field"><label for="NPw">{{ 'general.password' | t }}</label><input id="NPw" type="password" name="customer[password]" autocomplete="new-password" required></div>
+            <div class="field"><label for="NPw2">{{ 'customer.confirm_password' | t }}</label><input id="NPw2" type="password" name="customer[password_confirmation]" autocomplete="new-password" required></div>
+            <button class="btn btn--grad" style="margin-top:14px;">{{ 'customer.reset' | t }}</button>
+          {%- endform -%}
+        </div>
+      {%- when 'account' -%}
+        <h1>{{ 'customer.account' | t }}</h1>
+        <p>{{ customer.name }} · {{ customer.email }} · <a href="{{ routes.account_logout_url }}">{{ 'customer.log_out' | t }}</a></p>
+        <h2>{{ 'customer.orders' | t }}</h2>
+        {%- paginate customer.orders by 20 -%}
+          {%- if customer.orders.size > 0 -%}
+            <div class="table-wrap"><table class="index-table">
+              <thead><tr><th scope="col">{{ 'customer.order' | t }}</th><th scope="col">{{ 'customer.date' | t }}</th><th scope="col">{{ 'customer.status' | t }}</th><th scope="col">{{ 'cart.subtotal' | t }}</th></tr></thead>
+              <tbody>
+                {%- for order in customer.orders -%}
+                  <tr><td><a href="{{ order.customer_url }}">{{ order.name }}</a></td><td>{{ order.created_at | time_tag: format: 'date' }}</td><td>{{ order.fulfillment_status_label }}</td><td>{{ order.total_price | money }}</td></tr>
+                {%- endfor -%}
+              </tbody>
+            </table></div>
+          {%- else -%}
+            <p>{{ 'customer.no_orders' | t }}</p>
+          {%- endif -%}
+          {%- render 'pagination', paginate: paginate -%}
+        {%- endpaginate -%}
+        <p><a href="{{ routes.account_addresses_url }}">{{ 'customer.addresses' | t }} ({{ customer.addresses_count }})</a></p>
+      {%- when 'order' -%}
+        <h1>{{ 'customer.order' | t }} {{ order.name }}</h1>
+        <p><a href="{{ routes.account_url }}">← {{ 'customer.account' | t }}</a></p>
+        <div class="table-wrap"><table class="index-table">
+          <thead><tr><th scope="col">{{ 'catalogue.product' | t }}</th><th scope="col">{{ 'products.cat_no' | t }}</th><th scope="col">{{ 'quote.qty' | t }}</th><th scope="col">{{ 'cart.subtotal' | t }}</th></tr></thead>
+          <tbody>
+            {%- for line in order.line_items -%}
+              <tr><td>{{ line.title }}</td><td>{{ line.sku }}</td><td>{{ line.quantity }}</td><td>{{ line.final_line_price | money }}</td></tr>
+            {%- endfor -%}
+          </tbody>
+        </table></div>
+        <p style="margin-top:14px;"><strong>{{ order.total_price | money_with_currency }}</strong></p>
+      {%- when 'addresses' -%}
+        <h1>{{ 'customer.addresses' | t }}</h1>
+        <p><a href="{{ routes.account_url }}">← {{ 'customer.account' | t }}</a></p>
+        {%- paginate customer.addresses by 10 -%}
+          {%- for address in customer.addresses -%}
+            <div class="panel" style="margin-bottom:12px;">
+              {{ address | format_address }}
+              {%- form 'customer_address', address -%}
+                <input type="hidden" name="_method" value="delete">
+                <button class="remove" type="submit">{{ 'quote.remove' | t }}</button>
+              {%- endform -%}
+            </div>
+          {%- endfor -%}
+        {%- endpaginate -%}
+        <div class="panel">
+          <h2 style="font-size:1.2rem;">{{ 'customer.add_address' | t }}</h2>
+          {%- form 'customer_address', customer.new_address -%}
+            <div class="form-grid">
+              <div class="field"><label for="AFirst">{{ 'customer.first_name' | t }}</label><input id="AFirst" name="address[first_name]" autocomplete="given-name"></div>
+              <div class="field"><label for="ALast">{{ 'customer.last_name' | t }}</label><input id="ALast" name="address[last_name]" autocomplete="family-name"></div>
+              <div class="field full"><label for="ACompany">{{ 'quote.organisation' | t }}</label><input id="ACompany" name="address[company]" autocomplete="organization"></div>
+              <div class="field full"><label for="A1">{{ 'customer.address1' | t }}</label><input id="A1" name="address[address1]" autocomplete="address-line1"></div>
+              <div class="field"><label for="ACity">{{ 'quote.town' | t }}</label><input id="ACity" name="address[city]" autocomplete="address-level2"></div>
+              <div class="field"><label for="ACountry">{{ 'customer.country' | t }}</label><select id="ACountry" name="address[country]" autocomplete="country">{{ all_country_option_tags }}</select></div>
+              <div class="field"><label for="APhone">{{ 'quote.phone' | t }}</label><input id="APhone" type="tel" name="address[phone]" autocomplete="tel"></div>
+            </div>
+            <button class="btn btn--grad" style="margin-top:14px;">{{ 'customer.add_address' | t }}</button>
+          {%- endform -%}
+        </div>
+    {%- endcase -%}
+  </div>
+</section>
+{% schema %}
+{ "name": "Customer account", "tag": "section", "settings": [] }
+{% endschema %}

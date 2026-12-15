@@ -1,0 +1,164 @@
+[
+  {
+    "id": "p50_01",
+    "pdf_page": 50,
+    "printed_page": "48",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CANCELLOUS LOCKED SCREW 4.0MM ( SOLID )",
+    "name": "Cancellous Locked Screw 4.0mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.4CLSHDSS",
+    "codes_tit_printed": "S23.4CLSHDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Length (Hex Drive)",
+        "value": "12.0mm To 50.0mm (Diff. 2.0mm), 50.0mm To 120.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Length (Star Drive)",
+        "value": "12.0mm To 70.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Size",
+        "value": "4.0mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop contains white blotch artefacts (holes) inside the product where overlapping text/graphics were erased: white L-shaped notch on the screw head/neck.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p50_02",
+    "pdf_page": 50,
+    "printed_page": "48",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CANCELLOUS LOCKED SCREW 3.5MM ( SOLID )",
+    "name": "Cancellous Locked Screw 3.5mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.3.5CLSHDSS",
+    "codes_tit_printed": "S23.3.5CLSHDTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Length (Hex Drive)",
+        "value": "12.0mm To 120.0mm (Diff. 2.0mm), 55.0mm To 75.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Length (Star Drive)",
+        "value": "12.0mm To 60.0mm (Diff. 2.0mm), 60.0mm To 75.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Size",
+        "value": "3.5mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop contains white blotch artefacts (holes) inside the product where overlapping text/graphics were erased: large white band across the underside of the screw head/neck.",
+    "confidence": "high",
+    "notes": "Hex Drive ranges printed as '12.0mm To 120.0mm (Diff. 2.0mm)' then '55.0mm To 75.0mm (Diff. 5.0mm)' - overlapping ranges, looks inconsistent (first range possibly meant to end lower); kept as printed."
+  },
+  {
+    "id": "p50_03",
+    "pdf_page": 50,
+    "printed_page": "48",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "SPACER LOCKED SCREW",
+    "name": "Spacer Locked Screw",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "LOCKED SCREW",
+    "codes_ss_printed": "S23.6.5SLSSS",
+    "codes_tit_printed": "S23.6.5SLSTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Used In The Diaphysis To Avoid The Contact Of The Plate With Bone Surface Reducing The Risk Of Periosteal Blood Supply Impairment"
+      },
+      {
+        "label": "Length",
+        "value": "3.0mm, 4.0mm, 5.0mm & 6.5mm"
+      },
+      {
+        "label": "Size",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop contains white blotch artefacts (holes) inside the product where overlapping text/graphics were erased: white blotches on the upper-right spacer (head and thread side). Photo shows four spacer screws.",
+    "confidence": "high",
+    "notes": "Length/Size rows look swapped (Length lists diameters '3.0mm, 4.0mm, 5.0mm & 6.5mm', Size reads 'Standard'); code contains '6.5' though four sizes are listed. Kept as printed."
+  },
+  {
+    "id": "p50_04",
+    "pdf_page": 50,
+    "printed_page": "48",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CORTICAL SCREW 2.0MM",
+    "name": "Cortical Screw 2.0mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.CS2.0SS",
+    "codes_tit_printed": "S23.CS2.0TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "2.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "12.0mm To 80.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop contains white blotch artefacts (holes) inside the product where overlapping text/graphics were erased: white patch on the slotted screw head.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p50_05",
+    "pdf_page": 50,
+    "printed_page": "48",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CORTICAL SCREW 2.7MM ( NON SELF TAPPING ) ( SELF TAPPING )",
+    "name": "Cortical Screw 2.7mm (Non Self Tapping) (Self Tapping)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.CS2.7NSTSS",
+    "codes_tit_printed": "S23.CS2.7NSTTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "2.7mm"
+      },
+      {
+        "label": "Length",
+        "value": "12.0mm To 80.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop contains white blotch artefacts (holes) inside the product where overlapping text/graphics were erased: white patch near the tip of the left screw and a small white spot on the right screw head. Photo shows two screws (non self tapping and self tapping).",
+    "confidence": "high",
+    "notes": "Title offers both non self tapping and self tapping, but only one code per material is printed (contains 'NST' = non self tapping)."
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "announcement": {
+      "type": "announcement-bar",
+      "settings": {
+        "text": "Orthopaedic trauma implants for hospitals across Kenya and East Africa",
+        "show_contacts": true
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "nav-nails": { "type": "category", "settings": { "collection": "intramedullary-interlocking-nails", "label": "Interlocking nails", "mega": true } },
+        "nav-locked": { "type": "category", "settings": { "collection": "locked-plating-system", "label": "Locked plates", "mega": true } },
+        "nav-nonlocked": { "type": "category", "settings": { "collection": "non-locked-plating-system", "label": "Non-locked plates", "mega": true } },
+        "nav-neck": { "type": "category", "settings": { "collection": "femoral-neck-system", "label": "Femoral neck", "mega": true } },
+        "nav-screws": { "type": "category", "settings": { "collection": "orthopaedic-screws", "label": "Screws & bolts", "mega": true } },
+        "nav-anatomy": { "type": "anatomy", "settings": { "label": "By anatomy" } },
+        "nav-index": { "type": "link", "settings": { "label": "Catalogue index", "url": "/pages/catalogue-index" } },
+        "nav-about": { "type": "link", "settings": { "label": "About", "url": "/pages/about-us" } },
+        "nav-contact": { "type": "link", "settings": { "label": "Contact", "url": "/pages/contact" } }
+      },
+      "block_order": ["nav-nails", "nav-locked", "nav-nonlocked", "nav-neck", "nav-screws", "nav-anatomy", "nav-index", "nav-about", "nav-contact"],
+      "settings": {
+        "logo_width": 170,
+        "show_phone": true,
+        "search_placeholder": "Search [count] implants by name, size or catalogue no. (e.g. S23.LB5SS)",
+        "search_placeholder_mobile": "Name or catalogue no.",
+        "drawer_menu": "footer"
+      }
+    }
+  },
+  "order": ["announcement", "header"]
+}

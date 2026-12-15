@@ -1,0 +1,95 @@
+[
+  {
+    "id": "p07_01",
+    "pdf_page": 7,
+    "printed_page": "05",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "SUPRACONDYLAR NAIL",
+    "name": "Supracondylar Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm, 6.0mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "160.0mm to 420.0mm (Diff. 20.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel 316L / Titanium"
+      }
+    ],
+    "indications": [
+      "Distal Femoral Fracture",
+      "Supracondylar Fracture with Shaft Fracture"
+    ],
+    "image_ok": true,
+    "image_notes": "Crop shows both the LONG and SHORT nails complete; the vertical 'LONG'/'SHORT' labels from the page are not included.",
+    "confidence": "high",
+    "notes": "Printed page number shows '05.'. Image shows LONG and SHORT versions (labelled on the image), but the title does not say SHORT & LONG, so length_options left empty."
+  },
+  {
+    "id": "p07_02",
+    "pdf_page": 7,
+    "printed_page": "05",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "UNIVERSAL TIBIA NAIL",
+    "name": "Universal Tibia Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "KEY SPECIFICATIONS",
+    "codes_ss_printed": null,
+    "codes_tit_printed": null,
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm & 4.0mm"
+      },
+      {
+        "label": "Nail Dia",
+        "value": "8.0mm to 12.0mm (Diff. 1.0mm)"
+      },
+      {
+        "label": "Nail Length",
+        "value": "26.0cm to 40.0cm (Diff. 2.0cm)"
+      },
+      {
+        "label": "Proximal Screw",
+        "value": "5.0mm"
+      },
+      {
+        "label": "Proximal Screw",
+        "value": "5.0mm & 4.0mm"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel 316L / Titanium"
+      }
+    ],
+    "indications": [
+      "Shaft Tibia Fracture",
+      "Pathologic Fractures",
+      "Refractures",
+      "Delayed Unions",
+      "Pseudarthrosis"
+    ],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed page number shows '05.'. Table has two rows both labelled 'PROXIMAL SCREW' (5.0mm and 5.0mm & 4.0mm); the second is likely meant to be 'DISTAL SCREW' - kept as printed."
+  }
+]

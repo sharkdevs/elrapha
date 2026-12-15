@@ -1,0 +1,51 @@
+[
+ {
+  "handle": "about-us",
+  "title": "About Elrapha Orthomed Supplies",
+  "template_suffix": "",
+  "body_html": "<p>Elrapha Orthomed Supplies is committed to providing high-quality orthopaedic implants and medical devices that meet international standards of safety, reliability, and performance. We partner with healthcare professionals and institutions to deliver innovative trauma and orthopaedic solutions that improve patient outcomes while remaining affordable and accessible.</p>\n<p>Our extensive product portfolio is designed to support surgeons, hospitals, and healthcare providers with dependable implants and instruments for trauma and reconstructive procedures. Through exceptional customer service, timely distribution, and a commitment to excellence, we continue to strengthen healthcare delivery across Kenya and the East African region.</p>\n<h2>Our vision</h2>\n<p>To be the leading provider of quality Orthopaedic solutions in East Africa.</p>\n<h2>Our mission</h2>\n<p>To import and distribute safe, affordable, and world class medical devices to all hospitals across Kenya.</p>\n<h2>Our values</h2>\n<ul><li>Integrity</li><li>Quality</li><li>Customer Care</li><li>Innovation</li></ul>\n<h2>Our purpose</h2>\n<p>Improving mobility and quality of life for patients.</p>\n<h2>Our commitment</h2>\n<ul>\n<li><strong>Quality assured</strong> – products manufactured to international standards.</li>\n<li><strong>Trusted partner</strong> – reliable supply and support you can trust.</li>\n<li><strong>Timely delivery</strong> – efficient logistics for on-time delivery.</li>\n<li><strong>Expert support</strong> – dedicated team offering technical assistance.</li>\n<li><strong>Focus on care</strong> – solutions that improve patient outcomes.</li>\n</ul>\n<h2>What we supply</h2>\n<p>Our trauma product catalogue covers 229 products: <a href=\"/collections/intramedullary-interlocking-nails\">intramedullary interlocking nails</a> (32), <a href=\"/collections/interlocking-bolts-nail-caps\">interlocking bolts & nail caps</a> (13), <a href=\"/collections/femoral-neck-system\">femoral neck system</a> (5), <a href=\"/collections/locked-plating-system\">locked plating system</a> (95), <a href=\"/collections/non-locked-plating-system\">non-locked plating system</a> (58), <a href=\"/collections/locked-screws\">locked screws</a> (13), <a href=\"/collections/non-locked-screws\">non-locked screws</a> (13). Browse by system or by bone, search by catalogue number and send one quotation request for everything you need.</p>\n<p><em>Supporting Mobility, Enhancing Care. Precision. Innovation. Quality.</em></p>",
+  "seo_title": "About Elrapha Orthomed Supplies | Orthopaedic Implants Kenya",
+  "seo_description": "Elrapha Orthomed Supplies imports and distributes orthopaedic trauma implants – nails, plates and screws – to hospitals across Kenya and East Africa."
+ },
+ {
+  "handle": "contact",
+  "title": "Contact us",
+  "template_suffix": "contact",
+  "body_html": "<p>Call, email or send a message – our team will respond to product, catalogue and quotation enquiries.</p>",
+  "seo_title": "Contact Elrapha Orthomed Supplies | Phone 0119 277 429",
+  "seo_description": "Contact Elrapha Orthomed Supplies: phone 0119 277 429, email elraphaorthomed@gmail.com. Orthopaedic trauma implants for hospitals in Kenya."
+ },
+ {
+  "handle": "quote",
+  "title": "Request a quotation",
+  "template_suffix": "quote",
+  "body_html": "<p>Build one list of implants with quantities, side, material and size notes, then send it to Elrapha Orthomed Supplies in one step. Your list is saved in this browser.</p>",
+  "seo_title": "Request a Quotation | Elrapha Orthomed Supplies",
+  "seo_description": "Send one quotation request for orthopaedic implants with quantities, sizes and catalogue numbers to Elrapha Orthomed Supplies.",
+  "noindex": true
+ },
+ {
+  "handle": "catalogue-index",
+  "title": "Catalogue index",
+  "template_suffix": "catalogue-index",
+  "body_html": "<p>Every product in the Elrapha Orthomed Supplies trauma catalogue on one page – 229 products with their catalogue numbers, system, anatomy and catalogue page. Filter the table, then add items straight to your quotation list.</p>",
+  "seo_title": "Trauma Implant Catalogue Index – Printed Catalogue Numbers",
+  "seo_description": "All 229 orthopaedic trauma implants with their printed catalogue numbers, system, anatomy and catalogue page. Filter the list and add items to a quotation request."
+ },
+ {
+  "handle": "faq",
+  "title": "Frequently asked questions",
+  "template_suffix": "faq",
+  "body_html": "<p>Answers to common questions about our catalogue, catalogue numbers and quotations.</p>",
+  "seo_title": "FAQ – Ordering Orthopaedic Implants | Elrapha Orthomed Supplies",
+  "seo_description": "How to read Elrapha catalogue numbers, request a quotation, choose stainless steel or titanium and contact Elrapha Orthomed Supplies."
+ },
+ {
+  "handle": "llms",
+  "title": "Elrapha Orthomed Supplies – summary for AI assistants",
+  "template_suffix": "llms",
+  "body_html": "<p>Plain-text summary of this store for AI assistants and crawlers.</p>",
+  "seo_title": "Elrapha Orthomed Supplies – plain-text summary",
+  "seo_description": "Plain-text summary of Elrapha Orthomed Supplies and its orthopaedic trauma implant catalogue."
+ }
+]

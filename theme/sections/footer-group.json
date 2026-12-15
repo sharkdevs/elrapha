@@ -1,0 +1,26 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "ranges": {
+          "type": "collections",
+          "settings": {
+            "heading": "Product ranges",
+            "collections": ["intramedullary-interlocking-nails", "locked-plating-system", "non-locked-plating-system", "femoral-neck-system", "orthopaedic-screws"]
+          }
+        },
+        "company": { "type": "menu", "settings": { "heading": "Company", "menu": "footer" } },
+        "contact": { "type": "contact", "settings": { "heading": "Contact" } }
+      },
+      "block_order": ["ranges", "company", "contact"],
+      "settings": {
+        "about": "Elrapha Orthomed Supplies is committed to providing high-quality orthopaedic implants and medical devices that meet international standards of safety, reliability, and performance.",
+        "legal": "Product information for healthcare professionals and institutions."
+      }
+    }
+  },
+  "order": ["footer"]
+}

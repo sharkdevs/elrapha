@@ -1,0 +1,16 @@
+{%- comment -%}
+  Outputs "true" only when a product may be bought through native checkout:
+  checkout enabled in theme settings, in stock, every variant priced above zero and not tagged quote-only.
+  Unpriced / quote-only products are never sold through the cart (prevents free orders).
+  Accepts: product
+{%- endcomment -%}
+{%- liquid
+  assign ok = false
+  if settings.enable_checkout and product.available and product.price_min > 0
+    assign ok = true
+    if product.tags contains settings.quote_only_tag
+      assign ok = false
+    endif
+  endif
+  echo ok
+-%}

@@ -1,0 +1,152 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero-search",
+      "blocks": {
+        "stat-items": { "type": "stat", "settings": { "value": "[count]", "label": "Catalogue items" } },
+        "stat-systems": { "type": "stat", "settings": { "value": "7", "label": "Product systems" } },
+        "stat-anatomy": { "type": "stat", "settings": { "value": "10", "label": "Anatomy groups" } },
+        "stat-materials": { "type": "stat", "settings": { "value": "SS & Ti", "label": "Stainless steel & titanium" } }
+      },
+      "block_order": ["stat-items", "stat-systems", "stat-anatomy", "stat-materials"],
+      "settings": {
+        "eyebrow": "Orthopaedic implants · Kenya",
+        "heading": "Supporting mobility, <em>enhancing care.</em>",
+        "text": "<p>[count] trauma implants – nails, plates, the femoral neck system and screws. Build one quotation list for your hospital.</p>",
+        "primary_label": "Browse catalogue",
+        "primary_url": "/collections",
+        "secondary_label": "Request a quote",
+        "secondary_url": "/pages/quote",
+        "chips": "Locking bolt, Proximal humerus, Distal radius, DHS, Cortical screw, Calcaneum, Clavicle",
+        "caption": "Improving mobility and quality of life for patients.",
+        "pill": "Precision. Innovation. Quality.",
+        "featured_product": "proximal-humerus-locked-plate"
+      }
+    },
+    "shortcuts": {
+      "type": "buyer-shortcuts",
+      "blocks": {
+        "s-quote": { "type": "shortcut", "settings": { "icon": "quote", "title": "Request a quotation", "text": "One list for every implant, with quantities, side, material and size.", "action": "quote" } },
+        "s-code": { "type": "shortcut", "settings": { "icon": "hash", "title": "Find by catalogue no.", "text": "Every printed catalogue number on one page, with a quote button.", "action": "link", "url": "/pages/catalogue-index" } },
+        "s-bone": { "type": "shortcut", "settings": { "icon": "bone", "title": "Shop by bone", "text": "Clavicle to calcaneum – implants grouped by anatomy.", "action": "link", "url": "/collections" } },
+        "s-call": { "type": "shortcut", "settings": { "icon": "phone", "title": "Talk to our team", "text": "Call [phone] for product and quotation enquiries.", "action": "call" } }
+      },
+      "block_order": ["s-quote", "s-code", "s-bone", "s-call"],
+      "settings": {}
+    },
+    "spreads": {
+      "type": "category-spreads",
+      "blocks": {
+        "r-locked": { "type": "range", "settings": { "collection": "locked-plating-system", "product": "distal-radius-anatomical-locked-plate-left-and-right", "text": "Anatomical locked plates from clavicle to calcaneum." } },
+        "r-nails": { "type": "range", "settings": { "collection": "intramedullary-interlocking-nails", "product": "proximal-femur-nail",         "text": "Humerus, forearm, femur and tibia nails, including GAM / PFNA." } },
+                "r-nonlocked": { "type": "range", "settings": { "collection": "non-locked-plating-system", "product": "anatomical-proximal-humerus-plate-left-and-right", "text": "DCP, LC-DCP, reconstruction, DHS, pelvic and anatomical plates." } },
+        "r-screws": { "type": "range", "settings": { "collection": "orthopaedic-screws", "product": "cortical-screw-2-7mm-non-self-tapping-self-tapping", "text": "Locked and non-locked screws, interlocking bolts and nail caps." } },
+        "r-neck": { "type": "range", "settings": { "collection": "femoral-neck-system", "text": "Femoral neck locked plate, bolts, locking and antirotational screws." } },
+        "r-bolts": { "type": "range", "settings": { "collection": "interlocking-bolts-nail-caps", "product": "nail-cap-for-gam-nail", "text": "Locking bolts from 3.0mm to 7.0mm, GAM nail bolts and nail caps." } }
+      },
+      "block_order": ["r-locked", "r-nails", "r-nonlocked", "r-screws", "r-neck", "r-bolts"],
+      "settings": {
+        "eyebrow": "Product systems",
+        "heading": "Every system in the trauma catalogue",
+        "text": "Browse complete ranges side by side, then refine by anatomy, material and side."
+      }
+    },
+    "anatomy": {
+      "type": "anatomy-grid",
+      "settings": {
+        "eyebrow": "Shop by anatomy",
+        "heading": "Find implants by bone",
+        "text": "Plates, nails and the femoral neck system are grouped by the bone named in the catalogue, from clavicle and humerus to tibia, foot and calcaneum. Locked and non-locked screws, interlocking bolts and nail caps are listed by system instead."
+      }
+    },
+    "featured-locked": {
+      "type": "featured-collection",
+      "settings": {
+        "eyebrow": "Locked plating system",
+        "heading": "Anatomical locked plates",
+        "text": "Catalogue numbers, materials, sides, screw sizes and hole options as printed for each plate.",
+        "collection": "locked-plating-system",
+        "limit": 8,
+        "pale": false
+      }
+    },
+    "steps": {
+      "type": "procurement-steps",
+      "blocks": {
+        "st-1": { "type": "step", "settings": { "title": "Search", "text": "Find an implant by name, bone or catalogue number – or browse a system." } },
+        "st-2": { "type": "step", "settings": { "title": "Specify", "text": "Choose material and side, note the hole count or length and set the quantity." } },
+        "st-3": { "type": "step", "settings": { "title": "Send one list", "text": "Send your whole quotation list through the form or by email, or download it as CSV." } },
+        "st-4": { "type": "step", "settings": { "title": "Receive your quotation", "text": "Our team replies with availability and pricing for your list." } }
+      },
+      "block_order": ["st-1", "st-2", "st-3", "st-4"],
+      "settings": {
+        "eyebrow": "How ordering works",
+        "heading": "From catalogue number to quotation in four steps",
+        "text": "Designed for theatre managers, procurement officers and surgeons."
+      }
+    },
+    "featured-nails": {
+      "type": "featured-collection",
+      "settings": {
+        "eyebrow": "Intramedullary interlocking nails",
+        "heading": "Nails for humerus, femur and tibia",
+        "text": "Helical-blade humerus nails, GAM / PFNA, antegrade, retrograde and supracondylar femur nails, reconstruction nails and tibia nails.",
+        "collection": "intramedullary-interlocking-nails",
+        "limit": 8,
+        "pale": true
+      }
+    },
+    "about": {
+      "type": "mission-values",
+      "blocks": {
+        "p-vision": { "type": "pillar", "settings": { "title": "Vision", "text": "<p>To be the leading provider of quality Orthopaedic solutions in East Africa.</p>" } },
+        "p-mission": { "type": "pillar", "settings": { "title": "Mission", "text": "<p>To import and distribute safe, affordable, and world class medical devices to all hospitals across Kenya.</p>" } },
+        "p-values": { "type": "pillar", "settings": { "title": "Values", "text": "<p>Integrity · Quality · Customer Care · Innovation</p>" } },
+        "p-purpose": { "type": "pillar", "settings": { "title": "Purpose", "text": "<p>Improving mobility and quality of life for patients.</p>" } }
+      },
+      "block_order": ["p-vision", "p-mission", "p-values", "p-purpose"],
+      "settings": {
+        "eyebrow": "About us · Quality · Innovation · Care",
+        "heading": "Dependable implants for surgeons, hospitals and patients",
+        "text": "<p>Elrapha Orthomed Supplies is committed to providing high-quality orthopaedic implants and medical devices that meet international standards of safety, reliability, and performance. We partner with healthcare professionals and institutions to deliver innovative trauma and orthopaedic solutions that improve patient outcomes while remaining affordable and accessible.</p>",
+        "link_label": "About Elrapha",
+        "link_url": "/pages/about-us",
+        "pale": false
+      }
+    },
+    "trust": {
+      "type": "trust-strip",
+      "blocks": {
+        "t-1": { "type": "item", "settings": { "icon": "shield", "title": "Quality assured", "text": "Products manufactured to international standards." } },
+        "t-2": { "type": "item", "settings": { "icon": "users", "title": "Trusted partner", "text": "Reliable supply and support you can trust." } },
+        "t-3": { "type": "item", "settings": { "icon": "truck", "title": "Timely delivery", "text": "Efficient logistics for on-time delivery." } },
+        "t-4": { "type": "item", "settings": { "icon": "chat", "title": "Expert support", "text": "Dedicated team offering technical assistance." } },
+        "t-5": { "type": "item", "settings": { "icon": "heart", "title": "Focus on care", "text": "Solutions that improve patient outcomes." } }
+      },
+      "block_order": ["t-1", "t-2", "t-3", "t-4", "t-5"],
+      "settings": { "label": "Why Elrapha" }
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "q-quote": { "type": "question", "settings": { "question": "How do I request a quotation for several implants?", "answer": "<p>Add items to your quotation list from any product page, product card or the <a href=\"/pages/catalogue-index\">catalogue index</a>. Where the catalogue lists more than one material, side or version you choose it before the item is added. On the <a href=\"/pages/quote\">quote page</a> set quantities and size notes, then send the whole list through the form, email it to [email] or download it as CSV for your procurement system. Please don't include patient names or other patient details.</p>" } },
+        "q-codes": { "type": "question", "settings": { "question": "How do I read Elrapha catalogue numbers?", "answer": "<p>Catalogue numbers are shown exactly as printed in the Elrapha Orthomed trauma catalogue. Most end in <strong>SS</strong> (stainless steel) or <strong>TT</strong> (titanium), and on many left and right plates an L or R comes just before that suffix – for example S23.CLPLSS (left) and S23.CLPRSS (right). The catalogue has exceptions: a few numbers are printed for more than one product or option, a few suffixes do not match the material listed beside them, and some options have no printed number. Always check the material, side and version shown next to a number and state them on your quotation. Search any number to jump to the product.</p>" } },
+        "q-material": { "type": "question", "settings": { "question": "Are implants available in stainless steel and titanium?", "answer": "<p>Most products in the catalogue list a stainless steel and a titanium option, and the nail specifications list Stainless Steel 316L / 316LVM and titanium. Each product page shows the materials printed for that item; if a material is not listed there, ask our team before ordering.</p>" } },
+        "q-prices": { "type": "question", "settings": { "question": "Why are prices not shown?", "answer": "<p>Prices are provided on quotation. Send your list with sizes and quantities and our team will reply with availability and pricing.</p>" } },
+        "q-sizes": { "type": "question", "settings": { "question": "How do I specify hole counts and lengths?", "answer": "<p>Each product page lists the hole options or length ranges printed in the catalogue. Pick a size in the configurator or type it into the size field before adding the item to your quotation list.</p>" } },
+        "q-where": { "type": "question", "settings": { "question": "Which hospitals do you supply?", "answer": "<p>Our mission is to import and distribute safe, affordable and world class medical devices to all hospitals across Kenya, and we work to strengthen healthcare delivery across Kenya and the East African region. Call [phone] or email [email] to discuss your facility's needs.</p>" } }
+      },
+      "block_order": ["q-quote", "q-codes", "q-material", "q-prices", "q-sizes", "q-where"],
+      "settings": { "eyebrow": "FAQ", "heading": "Questions buyers ask", "open_first": true, "schema": true }
+    },
+    "contact": {
+      "type": "contact-cta",
+      "settings": {
+        "eyebrow": "Contact us",
+        "heading": "We are here to assist you.",
+        "text": "<p>Get in touch with us for any inquiries, support or business collaboration.</p>"
+      }
+    }
+  },
+  "order": ["hero", "shortcuts", "spreads", "anatomy", "featured-locked", "steps", "featured-nails", "about", "trust", "faq", "contact"]
+}

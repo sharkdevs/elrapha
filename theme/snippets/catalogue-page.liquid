@@ -1,0 +1,12 @@
+{%- comment -%}
+  Outputs the printed catalogue page for a product: the custom.catalogue_page metafield when defined,
+  otherwise the data-catalogue-page attribute written into the description by tools/build_data.py.
+  Accepts: product
+{%- endcomment -%}
+{%- liquid
+  assign cp = product.metafields.custom.catalogue_page.value
+  if cp == blank and product.description contains 'data-catalogue-page="'
+    assign cp = product.description | split: 'data-catalogue-page="' | last | split: '"' | first
+  endif
+  echo cp
+-%}

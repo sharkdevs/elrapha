@@ -1,0 +1,354 @@
+[
+ {
+  "handle": "intramedullary-interlocking-nails",
+  "title": "Intramedullary Interlocking Nails",
+  "kind": "system",
+  "body_html": "<p>Intramedullary interlocking nails from the Elrapha Orthomed Supplies trauma catalogue, for the humerus, radius and ulna, femur and tibia – including helical-blade humerus nails, GAM / PFNA proximal femur nails, antegrade, retrograde and supracondylar femur nails, reconstruction nails, K-nails, elastic nails and tibia nails.</p><p>Each product page lists the printed catalogue numbers (stainless steel and titanium where printed), nail diameters, nail lengths, locking bolt sizes and the catalogue indications.</p>",
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Intramedullary Interlocking Nail"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Intramedullary Interlocking Nails | Orthopaedic Implants Kenya",
+  "seo_description": "32 intramedullary interlocking nails from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers, sizes and specifications. Request a quote.",
+  "products_count": 32,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "interlocking-bolts-nail-caps",
+  "title": "Interlocking Bolts & Nail Caps",
+  "kind": "system",
+  "body_html": "<p>Interlocking (locking) bolts and nail caps listed with the intramedullary nail range: locking bolts from 3.0mm to 7.0mm (cannulated and solid where printed), GAM nail bolts, helical blade locking bolts and nail caps.</p><p>Use the catalogue number and the printed length ranges to build your quotation.</p>",
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Interlocking Bolt & Nail Cap"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Interlocking Bolts & Nail Caps | Orthopaedic Implants Kenya",
+  "seo_description": "13 interlocking bolts & nail caps from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers, sizes and specifications. Request a quote.",
+  "products_count": 13,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "femoral-neck-system",
+  "title": "Femoral Neck System",
+  "kind": "system",
+  "body_html": "<p>Femoral neck system components listed in the Elrapha Orthomed Supplies catalogue: bolts, locking and antirotational screws and the femoral neck locked plate.</p>",
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Femoral Neck System"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Femoral Neck System | Orthopaedic Implants Kenya",
+  "seo_description": "5 femoral neck system from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers, sizes and specifications. Request a quote.",
+  "products_count": 5,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "locked-plating-system",
+  "title": "Locked Plating System",
+  "kind": "system",
+  "body_html": "<p>Anatomical and straight locked plates for the clavicle, humerus, radius and ulna, carpal bones, pelvis and acetabulum, femur, tibia, fibula, tarsal and metatarsal bones and the calcaneum.</p><p>Each plate is offered in stainless steel and titanium. Left / right versions, catalogue numbers, the screws listed for the plate and hole options are shown where the catalogue prints them.</p>",
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Locked Plate"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Locked Plating System | Orthopaedic Implants Kenya",
+  "seo_description": "95 locked plating system from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers, sizes and specifications. Request a quote.",
+  "products_count": 95,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "non-locked-plating-system",
+  "title": "Non-Locked Plating System",
+  "kind": "system",
+  "body_html": "<p>Conventional (non-locked) plates for the clavicle, humerus, radius and ulna, femur, tibia, fibula, pelvis and acetabulum and the calcaneum – including DCP, LC-DCP, reconstruction, tubular, T, L, buttress, condylar, DHS and angled blade plates.</p><p>Each product page lists the printed catalogue numbers, compatible screw sizes and hole options.</p>",
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Non-Locked Plate"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Non-Locked Plating System | Orthopaedic Implants Kenya",
+  "seo_description": "58 non-locked plating system from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers, sizes and specifications. Request a quote.",
+  "products_count": 58,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "locked-screws",
+  "title": "Locked Screws",
+  "kind": "system",
+  "body_html": "<p>Locked screws listed in the catalogue: cortex and cancellous locked screws from 2.7mm to 6.5mm with hex-drive and star-drive length ranges, spacer locked screws and the mounting block.</p>",
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Locked Screw"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Locked Screws | Orthopaedic Implants Kenya",
+  "seo_description": "13 locked screws from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers, sizes and specifications. Request a quote.",
+  "products_count": 13,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "non-locked-screws",
+  "title": "Non-Locked Screws",
+  "kind": "system",
+  "body_html": "<p>Non-locked screws listed in the catalogue: cortical screws (2.0mm to 4.5mm), cancellous screws (4.0mm and 6.5mm), cannulated cancellous screws, malleolar screws, dynamic compression (DHS) screws, lag screws and washers.</p>",
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Non-Locked Screw"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Non-Locked Screws | Orthopaedic Implants Kenya",
+  "seo_description": "13 non-locked screws from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers, sizes and specifications. Request a quote.",
+  "products_count": 13,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "orthopaedic-screws",
+  "title": "Screws, Bolts & Nail Caps",
+  "kind": "system",
+  "body_html": "<p>All screws, interlocking bolts, nail caps and washers from the Elrapha Orthomed Supplies trauma catalogue in one place – locked and non-locked screws, cannulated and solid locking bolts and accessories.</p><p>Search by diameter (e.g. 3.5mm) or catalogue number to find the exact item and add quantities to your quotation.</p>",
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Locked Screw"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Non-Locked Screw"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Interlocking Bolt & Nail Cap"
+   }
+  ],
+  "disjunctive": true,
+  "sort_order": "manual",
+  "seo_title": "Orthopaedic Screws, Locking Bolts & Nail Caps",
+  "seo_description": "39 orthopaedic screws, interlocking bolts and nail caps with catalogue numbers and length ranges. Request a quote from Elrapha Orthomed Supplies.",
+  "products_count": 39,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "clavicle-implants",
+  "title": "Clavicle Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the clavicle in the Elrapha Orthomed Supplies catalogue: locked plating system, non-locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-clavicle"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Clavicle Implants – Plates, Nails & Screws",
+  "seo_description": "7 clavicle implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 7,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "humerus-implants",
+  "title": "Humerus Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the humerus in the Elrapha Orthomed Supplies catalogue: intramedullary interlocking nails, locked plating system, non-locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-humerus"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Humerus Implants – Plates, Nails & Screws",
+  "seo_description": "35 humerus implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 35,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "radius-ulna-implants",
+  "title": "Radius & Ulna Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the radius & ulna in the Elrapha Orthomed Supplies catalogue: intramedullary interlocking nails, locked plating system, non-locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-radius-ulna"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Radius & Ulna Implants – Plates, Nails & Screws",
+  "seo_description": "33 radius & ulna implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 33,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "wrist-carpal-implants",
+  "title": "Wrist & Carpal Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the wrist & carpal in the Elrapha Orthomed Supplies catalogue: locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-wrist-carpal"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Wrist & Carpal Implants – Plates, Nails & Screws",
+  "seo_description": "4 wrist & carpal implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 4,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "pelvis-acetabulum-implants",
+  "title": "Pelvis & Acetabulum Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the pelvis & acetabulum in the Elrapha Orthomed Supplies catalogue: locked plating system, non-locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-pelvis-acetabulum"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Pelvis & Acetabulum Implants – Plates, Nails & Screws",
+  "seo_description": "11 pelvis & acetabulum implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 11,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "femur-implants",
+  "title": "Femur Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the femur in the Elrapha Orthomed Supplies catalogue: intramedullary interlocking nails, femoral neck system, locked plating system, non-locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-femur"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Femur Implants – Plates, Nails & Screws",
+  "seo_description": "48 femur implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 48,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "tibia-implants",
+  "title": "Tibia Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the tibia in the Elrapha Orthomed Supplies catalogue: intramedullary interlocking nails, locked plating system, non-locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-tibia"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Tibia Implants – Plates, Nails & Screws",
+  "seo_description": "32 tibia implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 32,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "fibula-implants",
+  "title": "Fibula Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the fibula in the Elrapha Orthomed Supplies catalogue: locked plating system, non-locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-fibula"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Fibula Implants – Plates, Nails & Screws",
+  "seo_description": "4 fibula implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 4,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "foot-implants",
+  "title": "Foot (Tarsal & Metatarsal) Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the foot (tarsal & metatarsal) in the Elrapha Orthomed Supplies catalogue: locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-foot"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Foot (Tarsal & Metatarsal) Implants – Plates, Nails & Screws",
+  "seo_description": "9 foot (tarsal & metatarsal) implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 9,
+  "product_order": "catalogue (CSV) order"
+ },
+ {
+  "handle": "calcaneum-implants",
+  "title": "Calcaneum Implants",
+  "kind": "anatomy",
+  "body_html": "<p>Orthopaedic trauma implants listed for the calcaneum in the Elrapha Orthomed Supplies catalogue: locked plating system, non-locked plating system.</p><p>Compare the implants listed, check the printed catalogue numbers and request one quotation for everything you need.</p>",
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "bone-calcaneum"
+   }
+  ],
+  "disjunctive": false,
+  "sort_order": "manual",
+  "seo_title": "Calcaneum Implants – Plates, Nails & Screws",
+  "seo_description": "10 calcaneum implants from the Elrapha Orthomed Supplies trauma catalogue with catalogue numbers and specifications. Request a quote.",
+  "products_count": 10,
+  "product_order": "catalogue (CSV) order"
+ }
+]

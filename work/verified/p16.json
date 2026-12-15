@@ -1,0 +1,172 @@
+[
+  {
+    "id": "p16_01",
+    "pdf_page": 16,
+    "printed_page": "14",
+    "page_banner": "FEMORAL NECK SYSTEM",
+    "index_on_page": "01",
+    "name_printed": "GAM NAIL BOLT",
+    "name": "GAM Nail Bolt",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.GNBSS",
+    "codes_tit_printed": "S23.GNBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Neck Fracture"
+      },
+      {
+        "label": "Size",
+        "value": "10.5mm"
+      },
+      {
+        "label": "Length",
+        "value": "75mm To 120mm (Diff. 5mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Image is a coloured assembly (gold sleeve, blue element, two green screws). The upper (right) end of the gold sleeve extends ~11px beyond the crop's right edge and the pixels along that edge were erased, so the sleeve tip is cut off. Title text that overlapped the bbox was correctly removed.",
+    "confidence": "high",
+    "notes": "Same title and codes (S23.GNBSS / S23.GNBTT) as p15 card 01 GAM NAIL BOLT (group INTERLOCKING BOLT), but this card adds 'Suitable For: Neck Fracture', uses group FEMUR BONE and shows a different (coloured assembly) image. Length printed without decimals; transcribed as printed."
+  },
+  {
+    "id": "p16_02",
+    "pdf_page": 16,
+    "printed_page": "14",
+    "page_banner": "FEMORAL NECK SYSTEM",
+    "index_on_page": "02",
+    "name_printed": "LOCKING SCREW ( FEMORAL NECK SYSTEM)",
+    "name": "Locking Screw (Femoral Neck System)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.LBSS",
+    "codes_tit_printed": "S23.LBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Neck Fracture"
+      },
+      {
+        "label": "Size",
+        "value": "18.0.mm to 90.0mm (Diff. 2.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Titanium"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Size printed '18.0.mm to 90.0 mm ( Diff. 2.0 mm)' - '18.0.mm' has an extra '.' (apparent typo for 18.0mm) and 'to' is lower case; transcribed as printed with spacing normalised. Material row says 'Titanium' although an SS catalogue code is also printed."
+  },
+  {
+    "id": "p16_03",
+    "pdf_page": 16,
+    "printed_page": "14",
+    "page_banner": "FEMORAL NECK SYSTEM",
+    "index_on_page": "03",
+    "name_printed": "ANTIROTATIONAL SCREW (FEMORAL NECK SYSTEM)",
+    "name": "Antirotational Screw (Femoral Neck System)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.HBLSS",
+    "codes_tit_printed": "S23.HBLTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Neck Fracture"
+      },
+      {
+        "label": "Size",
+        "value": "75.0.mm to 130.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Titanium"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop is broken: the extractor erased almost the whole screw (~2900 product pixels in the shaft/thread area), leaving only fragments of the outline. The page itself shows a complete screw inside the bbox, so the crop needs to be re-extracted from the page.",
+    "confidence": "high",
+    "notes": "Size printed '75.0.mm to 130.0 mm (Diff. 5.0 mm)' - '75.0.mm' has an extra '.' (apparent typo for 75.0mm) and 'to' is lower case; transcribed as printed with spacing normalised. Material row says 'Titanium' although an SS catalogue code is also printed. Code prefix 'HBL' does not obviously match the title (Antirotational Screw); transcribed as printed."
+  },
+  {
+    "id": "p16_04",
+    "pdf_page": 16,
+    "printed_page": "14",
+    "page_banner": "FEMORAL NECK SYSTEM",
+    "index_on_page": "04",
+    "name_printed": "BOLT (FEMORAL NECK SYSTEM)",
+    "name": "Bolt (Femoral Neck System)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.LBOLTSS",
+    "codes_tit_printed": "S23.LBOLTTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Neck Fracture"
+      },
+      {
+        "label": "Size",
+        "value": "75.0.mm to 130.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Material",
+        "value": "Titanium"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Tiny (~18px) erasure at the upper-left tip of the bolt; not visibly noticeable.",
+    "confidence": "high",
+    "notes": "Size printed '75.0.mm to 130.0 mm (Diff. 5.0 mm)' (same as card 03; extra '.' in '75.0.mm', lower-case 'to'); transcribed as printed with spacing normalised. Material row says 'Titanium' although an SS catalogue code is also printed."
+  },
+  {
+    "id": "p16_05",
+    "pdf_page": 16,
+    "printed_page": "14",
+    "page_banner": "FEMORAL NECK SYSTEM",
+    "index_on_page": "05",
+    "name_printed": "FEMORAL NECK LOCKED PLATE (FEMORAL NECK SYSTEM)",
+    "name": "Femoral Neck Locked Plate (Femoral Neck System)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.NPLSS",
+    "codes_tit_printed": "S23.NPLTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Neck Fracture"
+      },
+      {
+        "label": "Hole",
+        "value": "1.0 Hole & 2.0 Hole"
+      },
+      {
+        "label": "Material",
+        "value": "Titanium"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Shows two plates (1-hole and 2-hole versions).",
+    "confidence": "high",
+    "notes": "Material row says 'Titanium' although an SS catalogue code is also printed."
+  }
+]

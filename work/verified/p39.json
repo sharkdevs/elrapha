@@ -1,0 +1,172 @@
+[
+  {
+    "id": "p39_01",
+    "pdf_page": 39,
+    "printed_page": "37",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "RECONSTRUCTION PLATE ( 3.5MM )( DC HOLE & ROUND HOLE )",
+    "name": "Reconstruction Plate (3.5mm) (DC Hole & Round Hole)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.RPSDCHSS",
+    "codes_tit_printed": "S23.RPSDCHTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Clavicle & Distal Humerus Fracture, Olecranon Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw, 4.0mm Cortex Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole & 26 Hole (Diff.1 Hole)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Codes S23.RPSDCHSS / S23.RPSDCHTT are identical to those printed for \"RECONSTRUCTION PLATE (4.5MM )\" (p38_05) - same codes for the 3.5mm and 4.5mm versions as printed. Title lists DC hole & round hole but a single code pair is printed."
+  },
+  {
+    "id": "p39_02",
+    "pdf_page": 39,
+    "printed_page": "37",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "OLECRANON PLATE",
+    "name": "Olecranon Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "ULNA BONE",
+    "codes_ss_printed": "S23.OPSS",
+    "codes_tit_printed": "S23.OPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Olecranon Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw, 4.0mm Cancellous Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "5 Hole To 12 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p39_03",
+    "pdf_page": 39,
+    "printed_page": "37",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DYNAMIC COMPRESSION PLATE ( DCP ) SMALL",
+    "name": "Dynamic Compression Plate (DCP) Small",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS / ULNA BONE",
+    "codes_ss_printed": "S23.DCPSSS",
+    "codes_tit_printed": "S23.DCPSTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Radius / Ulna Shaft Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p39_04",
+    "pdf_page": 39,
+    "printed_page": "37",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "LOW CONTACT DYNAMIC COMPRESSION PLATE ( LC - DCP ) SMALL",
+    "name": "Low Contact Dynamic Compression Plate (LC-DCP) Small",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS / ULNA BONE",
+    "codes_ss_printed": "S23.LCDCPSS / S23.LCDCPSS",
+    "codes_tit_printed": "S23.LCDCPSS / S23.LCDCPSS",
+    "code_label_anomaly": "TIT codes printed as \"S23.LCDCPSS / S23.LCDCPSS\" - end in SS and are identical to the SS codes.",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Radius / Ulna Shaft Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 14 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Both SS and TIT fields print the same code twice (\"S23.LCDCPSS / S23.LCDCPSS\"), with no L/R or other distinction and TIT ending in SS. Likely a printed error - kept as printed."
+  },
+  {
+    "id": "p39_05",
+    "pdf_page": 39,
+    "printed_page": "37",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "1/3RD TUBULAR PLATE",
+    "name": "1/3rd Tubular Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS / ULNA BONE",
+    "codes_ss_printed": "S23.OTPSS",
+    "codes_tit_printed": "S23.OTPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Radius Ulna Shaft Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole & 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  }
+]

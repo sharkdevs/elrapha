@@ -1,0 +1,178 @@
+[
+  {
+    "id": "p33_01",
+    "pdf_page": 33,
+    "printed_page": "31",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "H - LOCKED PLATE ( FOOT PLATE )",
+    "name": "H-Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TARSAL / METATARSAL BONE",
+    "codes_ss_printed": "S23.H-LPSS",
+    "codes_tit_printed": "S23.H-LPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Lisfranc Arthrodesis TN & CC Arthrodesis"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm & 3.0mm Cortex Locked Screw, 2.7mm & 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p33_02",
+    "pdf_page": 33,
+    "printed_page": "31",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CURVED LOCKED PLATE ( FOOT PLATE )",
+    "name": "Curved Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TARSAL / METATARSAL BONE",
+    "codes_ss_printed": "S23.CLPSS",
+    "codes_tit_printed": "S23.CLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Osteotomy Of MT 1-5"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Cortex Locked Screw, 3.0mm Cortex Locked Screw, 2.7mm & 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Codes S23.CLPSS / S23.CLPTT are also printed for \"CALCANEUM LOCKED PLATE\" (p34_03) and \"CLOVERLEAF PLATE\" (p36_04) - same catalogue codes on three different products as printed."
+  },
+  {
+    "id": "p33_03",
+    "pdf_page": 33,
+    "printed_page": "31",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "L- LOCKED PLATE ( FOOT PLATE ) ( LEFT & RIGHT )",
+    "name": "L-Locked Plate (Foot Plate) (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TARSAL / METATARSAL BONE",
+    "codes_ss_printed": "S23.L-LPSS",
+    "codes_tit_printed": "S23.L-LPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Metatarsal Fracture Lapidus Fusion"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm & 3.0mm Cortex Locked Screw, 2.7mm & 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title says LEFT & RIGHT but only a single code per material is printed (no separate L/R codes)."
+  },
+  {
+    "id": "p33_04",
+    "pdf_page": 33,
+    "printed_page": "31",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "OBLIQUE T- LOCKED PLATE ( FOOT PLATE ) ( LEFT & RIGHT )",
+    "name": "Oblique T-Locked Plate (Foot Plate) (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TARSAL / METATARSAL BONE",
+    "codes_ss_printed": "S23.OTPRFPSS",
+    "codes_tit_printed": "S23.OTPRFPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Metatarsal Fracturelapidus Fusion"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm & 3.0mm Cortex Locked Screw, 2.7mm & 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title says LEFT & RIGHT but only a single code per material is printed (code contains \"PR\", possibly right-side only; no left code printed). Character after \"S23.\" verified as letter O (not zero) by comparison with digit 0 in the same font. Suitable For printed as \"Metatarsal Fracturelapidus Fusion\" (missing space, lowercase l; likely means \"Metatarsal Fracture Lapidus Fusion\") - kept as printed."
+  },
+  {
+    "id": "p33_05",
+    "pdf_page": 33,
+    "printed_page": "31",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "RECTANGULAR LOCKED PLATE ( FOOT PLATE )",
+    "name": "Rectangular Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TARSAL / METATARSAL BONE",
+    "codes_ss_printed": "S23.RLPFPSS",
+    "codes_tit_printed": "S23.RLPFPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Arthodesis & Fracture Of Lisfanc"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cortex Locked Screw 2.7mm & 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Suitable For contains printed typos \"Arthodesis\" (Arthrodesis) and \"Lisfanc\" (Lisfranc) - kept as printed. Screw value has no comma between \"5.0mm Cortex Locked Screw\" and \"2.7mm & 3.5mm Cortical Screw\" (two printed lines)."
+  }
+]

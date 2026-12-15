@@ -1,0 +1,175 @@
+[
+  {
+    "id": "p37_01",
+    "pdf_page": 37,
+    "printed_page": "35",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "SPOON PLATE",
+    "name": "Spoon Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.SPSS",
+    "codes_tit_printed": "S23.SPPT",
+    "code_label_anomaly": "TIT code printed as \"S23.SPPT\" - ends in single T (not TT) and its stem (SPP) differs from the SS code stem (SP).",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Humerus Fracture & Distal Tibia Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5m Cancellous Screw, 4.5mm Or 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 7 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "SS \"S23.SPSS\" and TIT \"S23.SPPT\" are inconsistent with each other as printed (possibly intended S23.SPSS / S23.SPTT); kept as printed. Screw value printed as \"6.5m Cancellous Screw\" (likely typo for 6.5mm) - kept as printed."
+  },
+  {
+    "id": "p37_02",
+    "pdf_page": 37,
+    "printed_page": "35",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "LOW CONTACT DYNAMIC COMPRESSION PLATE ( LC - DCP ) NARROW",
+    "name": "Low Contact Dynamic Compression Plate (LC-DCP) Narrow",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.LCDCPNSS",
+    "codes_tit_printed": "S23.LCDCPNSS",
+    "code_label_anomaly": "TIT code printed as \"S23.LCDCPNSS\" - ends in SS and is identical to the SS code.",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Humerus & Tibia Shaft Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole & 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "TIT code ends in SS (identical to SS code) as printed; likely intended S23.LCDCPNTT. Kept as printed."
+  },
+  {
+    "id": "p37_03",
+    "pdf_page": 37,
+    "printed_page": "35",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DYNAMIC COMPRESSION PLATE ( DCP ) NARROW",
+    "name": "Dynamic Compression Plate (DCP) Narrow",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.DCPNSS",
+    "codes_tit_printed": "S23.DCPNSS",
+    "code_label_anomaly": "TIT code printed as \"S23.DCPNSS\" - ends in SS and is identical to the SS code.",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Humerus & Tibia Shaft Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole & 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "TIT code ends in SS (identical to SS code) as printed; likely intended S23.DCPNTT. Kept as printed."
+  },
+  {
+    "id": "p37_04",
+    "pdf_page": 37,
+    "printed_page": "35",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DISTAL MEDIAL HUMERUS PLATE ( LEFT & RIGHT )",
+    "name": "Distal Medial Humerus Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.DMHPLSS / S23.DMHPRSS",
+    "codes_tit_printed": "S23.DMHPLTT / S23.DMHPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra Articular, Supracondylar Fracture, Non Union, Osteotomies Of Distal Humerus"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "6 Hole & 10 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p37_05",
+    "pdf_page": 37,
+    "printed_page": "35",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "Y - PLATE",
+    "name": "Y-Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.YPLSS",
+    "codes_tit_printed": "S23.YPLTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Humerus Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole & 12 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Bottom edge of crop contains a short light-blue segment of the card border line just below the right end of the plate (rows ~171-172, x ~235-264; also present in the alpha mask). Plate itself is complete. Trim ~5px from the bottom or remove the blue stroke.",
+    "confidence": "high",
+    "notes": ""
+  }
+]

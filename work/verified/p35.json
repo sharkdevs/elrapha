@@ -1,0 +1,172 @@
+[
+  {
+    "id": "p35_01",
+    "pdf_page": 35,
+    "printed_page": "33",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": null,
+    "name_printed": "R TYPE CALCANEUM LOCKED PLATE",
+    "name": "R Type Calcaneum Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.RTCLPSS",
+    "codes_tit_printed": "S23.RTCLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra-Articular Calcaneum Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw Or 4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Small, Medium, Large"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "OCR did not capture the title; title read from the page image. Product photo shows a single plate although Hole lists Small, Medium, Large."
+  },
+  {
+    "id": "p35_02",
+    "pdf_page": 35,
+    "printed_page": "33",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": null,
+    "name_printed": "P TYPE CALCANEUM LOCKED PLATE",
+    "name": "P Type Calcaneum Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.PTCLPSS",
+    "codes_tit_printed": "S23.PTCLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra-Articular Calcaneum Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw Or 4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Small, Medium, Large"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p35_03",
+    "pdf_page": 35,
+    "printed_page": "33",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": null,
+    "name_printed": "D TYPE CALCANEUM LOCKED PLATE ( FOOT PLATE )",
+    "name": "D Type Calcaneum Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.DTCLPSS",
+    "codes_tit_printed": "S23.DTCLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra-Articular Calcaneum Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Locked Screw 4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Small, Medium, Large"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Screw value printed on two lines with no comma/separator between \"4.0mm Cancellous Locked Screw\" and \"4.0mm Cortex Locked Screw\"."
+  },
+  {
+    "id": "p35_04",
+    "pdf_page": 35,
+    "printed_page": "33",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": null,
+    "name_printed": "CALC LOCKED PLATE ( FOOT PLATE )",
+    "name": "Calc Locked Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.CLPFPSS",
+    "codes_tit_printed": "S23.CLPFPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fracture Of Calcaneum"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm & 3.0mm"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Crop is tight at the bottom edge (only ~1px of anti-aliased edge of the lowest hole is cut); product otherwise complete and clean.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p35_05",
+    "pdf_page": 35,
+    "printed_page": "33",
+    "page_banner": "Trauma Product Catalogue",
+    "index_on_page": null,
+    "name_printed": "CALCANEUM Y PLATE ( FOOT PLATE )",
+    "name": "Calcaneum Y Plate (Foot Plate)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CALCANEUM BONE",
+    "codes_ss_printed": "S23.YCLPSS",
+    "codes_tit_printed": "S23.YCLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fracture Of Calcaneum"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm & 3.0mm"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-left of crop contains the end of the navy title underline (line + dot) touching the top-left hole of the plate. Plate itself is complete. Needs the navy stroke removed (e.g. trim ~8px from top-left or paint white).",
+    "confidence": "high",
+    "notes": ""
+  }
+]

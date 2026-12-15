@@ -1,0 +1,209 @@
+[
+  {
+    "id": "p10_01",
+    "pdf_page": 10,
+    "printed_page": "08",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "RADIUS ULNA NAIL",
+    "name": "Radius Ulna Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS / ULNA BONE",
+    "codes_ss_printed": "S23.RUN1.5SS",
+    "codes_tit_printed": "S23.RUN1.5TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Radius / Ulna Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "3.0mm & 1.5mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "3.0mm, 3.5mm, 4.0mm, 4.5mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "14.0cm to 30.0cm (Diff. 1.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Codes contain a decimal point: S23.RUN1.5SS / S23.RUN1.5TT (verified at 6x)."
+  },
+  {
+    "id": "p10_02",
+    "pdf_page": 10,
+    "printed_page": "08",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "PROXIMAL FEMUR NAIL",
+    "name": "Proximal Femur Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.PFNL&LSS",
+    "codes_tit_printed": "S23.PFNL&LTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Subtrochanteric Femoral Fracture Neck Fracture & Long Nail For Shaft Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "8.0mm, 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "8.0mm, 9.0mm & 10.0mm & 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "30cm To 44cm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Codes contain '&': S23.PFNL&LSS / S23.PFNL&LTT. Nail Diameter printed '8.0mm, 9.0mm & 10.0mm & 11.0mm, 12.0mm ,13.0mm' (mixed '&' separators and misplaced comma; spacing normalised). Suitable For mentions a long nail for shaft fracture but the title has no SHORT/LONG option."
+  },
+  {
+    "id": "p10_03",
+    "pdf_page": 10,
+    "printed_page": "08",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "SSTN NAIL ( SHORT & LONG )",
+    "name": "SSTN Nail (Short & Long)",
+    "side_options": [],
+    "length_options": [
+      "Short",
+      "Long"
+    ],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.SSTNS8SS",
+    "codes_tit_printed": "S23.SSTNS8TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Subtrochanteric Femoral Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "8.0mm, 6.0mm & 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "8.0mm, 9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Degree",
+        "value": "130° To 135°"
+      },
+      {
+        "label": "Nail Length",
+        "value": "Short - 24cm Long - 30cm To 44cm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Nail Diameter printed with misplaced comma '12.0mm ,13.0mm' (spacing normalised). Nail Length printed on two lines 'Short - 24cm' / 'Long - 30cm To 44cm'. Single code pair covers both lengths. Crop shows both short and long nails."
+  },
+  {
+    "id": "p10_04",
+    "pdf_page": 10,
+    "printed_page": "08",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "STFN NAIL ( SHORT & LONG )",
+    "name": "STFN Nail (Short & Long)",
+    "side_options": [],
+    "length_options": [
+      "Short",
+      "Long"
+    ],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.STFNS8SS",
+    "codes_tit_printed": "S23.STFNS8SS",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Subtrochanteric Femoral Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "8.0mm, 6.0mm & 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "8.0mm, 9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Degree",
+        "value": "130° To 135°"
+      },
+      {
+        "label": "Nail Length",
+        "value": "Short - 18cm, 20cm Long - 30cm To 44cm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Crop shows both short and long nails complete; the 'Short'/'Long' text labels from the page have been removed cleanly.",
+    "confidence": "high",
+    "notes": "TIT code printed 'S23.STFNS8SS' - identical to the SS code and ends in SS (likely typo for S23.STFNS8TT); kept as printed. Nail Diameter misplaced comma '12.0mm ,13.0mm' (spacing normalised). Nail Length printed on two lines."
+  },
+  {
+    "id": "p10_05",
+    "pdf_page": 10,
+    "printed_page": "08",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "EASY UNIVERSAL FEMUR NAIL (CANNULATED / SOLID) (LEFT & RIGHT)",
+    "name": "Easy Universal Femur Nail (Cannulated / Solid) (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.EUFNLC8SS / S23.EUFNRC8SS",
+    "codes_tit_printed": "S23.EUFNLC8TT / S23.EUFNRC8TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Femoral Neck Fracture, Shaft & Distal Fracture Of Femur"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "6.0mm, 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "30.0cm To 44.0cm (Diff. 2.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Product complete, but a faint lavender card-border fragment remains at the bottom-right edge of the crop (~x269-295, y~136).",
+    "confidence": "high",
+    "notes": "Codes are L/R pairs (EUFNLC8 = left, EUFNRC8 = right). Printed with irregular spacing: '6.0mm ,5.0mm', '12.0mm ,13.0mm', '30.0 cm To 44.0cm' (spacing normalised)."
+  }
+]

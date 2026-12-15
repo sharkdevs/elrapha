@@ -1,0 +1,60 @@
+{%- render 'breadcrumbs' -%}
+<div class="page-hero">
+  <div class="page-width">
+    <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+    <h1>{{ page.title }}</h1>
+    <div class="lead prose rte">{{ page.content }}</div>
+  </div>
+</div>
+<section class="section section--tight">
+  <div class="page-width">
+    <div class="contact-cards">
+      {%- if settings.contact_phone_display != blank -%}
+        <a class="contact-card" href="tel:{{ settings.contact_phone_e164 }}">{% render 'icon', name: 'phone' %}<strong>{{ settings.contact_phone_display }}</strong><span>{{ 'contact.phone' | t }}</span></a>
+      {%- endif -%}
+      {%- if settings.contact_email != blank -%}
+        <a class="contact-card" href="mailto:{{ settings.contact_email }}">{% render 'icon', name: 'mail' %}<strong>{{ settings.contact_email }}</strong><span>{{ 'contact.email' | t }}</span></a>
+      {%- endif -%}
+      <a class="contact-card" href="{{ settings.quote_page_url | default: '/pages/quote' }}">{% render 'icon', name: 'quote' %}<strong>{{ 'quote.request' | t }}</strong><span>{{ 'contact.quote_hint' | t }}</span></a>
+      {%- if settings.business_address != blank -%}
+        <div class="contact-card">{% render 'icon', name: 'pin' %}<strong>{{ 'contact.location' | t }}</strong><span>{{ settings.business_address }}</span></div>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+<section class="section section--pale">
+  <div class="page-width split" style="align-items:start;">
+    <div>
+      <h2>{{ section.settings.form_heading }}</h2>
+      <p class="lead">{{ section.settings.form_text }}</p>
+    </div>
+    <div class="panel">
+      {%- form 'contact', id: 'ContactForm' -%}
+        {%- if form.posted_successfully? -%}
+          <div class="form-status form-status--ok" role="status">{{ 'contact.success' | t }}</div>
+        {%- elsif form.errors -%}
+          <div class="form-status form-status--err" role="alert">{{ form.errors | default_errors }}</div>
+        {%- endif -%}
+        <div class="form-grid">
+          <div class="field"><label for="CName">{{ 'quote.name' | t }}</label><input id="CName" name="contact[name]" autocomplete="name" value="{{ form.name }}"></div>
+          <div class="field"><label for="CEmail">{{ 'quote.email' | t }} *</label><input id="CEmail" type="email" name="contact[email]" autocomplete="email" required value="{{ form.email }}"></div>
+          <div class="field full"><label for="CPhone">{{ 'quote.phone' | t }}</label><input id="CPhone" type="tel" name="contact[phone]" autocomplete="tel" value="{{ form.phone }}"></div>
+          <div class="field full"><label for="CBody">{{ 'quote.message' | t }}</label><textarea id="CBody" name="contact[body]" rows="5">{{ form.body }}</textarea></div>
+        </div>
+        <button type="submit" class="btn btn--grad" style="margin-top:14px;">{{ 'contact.send' | t }}</button>
+      {%- endform -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Contact page",
+  "tag": "section",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Contact us" },
+    { "type": "text", "id": "form_heading", "label": "Form heading", "default": "Send us a message" },
+    { "type": "text", "id": "form_text", "label": "Form text", "default": "For inquiries, support or business collaboration." }
+  ]
+}
+{% endschema %}

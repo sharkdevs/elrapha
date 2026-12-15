@@ -1,0 +1,178 @@
+[
+  {
+    "id": "p28_01",
+    "pdf_page": 28,
+    "printed_page": "26",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DYNAMICAL COMPRESSION LOCKED PLATE ( DCP ) BROAD",
+    "name": "Dynamical Compression Locked Plate (DCP) Broad",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.DCPLPBSS",
+    "codes_tit_printed": "S23.DCPLPBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Shaft Fracture Of The Femur"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cortex Locked Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Crop correctly excludes the halftone dot pattern at the card's left edge.",
+    "confidence": "high",
+    "notes": "Card has no printed index badge. "
+  },
+  {
+    "id": "p28_02",
+    "pdf_page": 28,
+    "printed_page": "26",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DISTAL FEMUR LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Distal Femur Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.DFLPLSS / S23.DFLPRSS",
+    "codes_tit_printed": "S23.DFLPLTT / S23.DFLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Supracondylar, Intra-Articular, Extra-Articular, Distal Shaft Fracture Of The Femur"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm & 6.5mm Cancellous Screw, 5.0mm Cortex Locked Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Crop correctly excludes the halftone dot pattern at the card's left edge.",
+    "confidence": "high",
+    "notes": "Card has no printed index badge. The closing ')' of the printed title is partly cut off by the card's right border in the layout."
+  },
+  {
+    "id": "p28_03",
+    "pdf_page": 28,
+    "printed_page": "26",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "D.C.S LOCKED PLATE 95°",
+    "name": "D.C.S Locked Plate 95°",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.DCSLPSS",
+    "codes_tit_printed": "S23.DCSLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Femoral Condylar Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 12.5mm Lag Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Card has no printed index badge. Title printed as 'D.C.S' (dynamic condylar screw); kept as printed."
+  },
+  {
+    "id": "p28_04",
+    "pdf_page": 28,
+    "printed_page": "26",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DISTAL FEMUR OSTOTOMY LOCKED PLATE",
+    "name": "Distal Femur Ostotomy Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.DFOLPSS",
+    "codes_tit_printed": "S23.DFOLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fixation of Closed - Wedge Osteotomies Close To The Knee"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cortex Locked Screw 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 8 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Card has no printed index badge. Title printed 'OSTOTOMY' (likely typo for 'OSTEOTOMY'); kept as printed in name_printed and name. Screw value printed without a comma between the two screw types; 'of' printed lower-case."
+  },
+  {
+    "id": "p28_05",
+    "pdf_page": 28,
+    "printed_page": "26",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "LOW PROFILE PROXIMAL LATERAL TIBIA LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Low Profile Proximal Lateral Tibia Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.LPPLTLPLSS / S23.LPPLTLPRSS",
+    "codes_tit_printed": "S23.LPPLTLPLTT / S23.LPPLTLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Lateral Condylar Fracture With Shaft Fracture Of The Tibia"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 3.5mm Cortical Screw, 4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Card has no printed index badge. "
+  }
+]

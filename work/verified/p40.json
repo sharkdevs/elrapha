@@ -1,0 +1,178 @@
+[
+  {
+    "id": "p40_01",
+    "pdf_page": 40,
+    "printed_page": "38",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DCP 2.7MM MINI PLATE",
+    "name": "DCP 2.7mm Mini Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS / ULNA BONE",
+    "codes_ss_printed": "S23.DCP2.7MPSS",
+    "codes_tit_printed": "S23.DCP2.7MPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "DCP 2.7mm Is Extensively Used In Orthopedics For Internal Fixation And In Many Other Suitable Applications"
+      },
+      {
+        "label": "Screw",
+        "value": "2.7mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole & 12 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p40_02",
+    "pdf_page": 40,
+    "printed_page": "38",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "SMALL BONE PLATE",
+    "name": "Small Bone Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS / ULNA BONE",
+    "codes_ss_printed": "S23.SBPSS",
+    "codes_tit_printed": "S23.SBPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Radius Ulna Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 8 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p40_03",
+    "pdf_page": 40,
+    "printed_page": "38",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "SMALL T - PLATE",
+    "name": "Small T-Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.ST-PSS",
+    "codes_tit_printed": "S23.ST-PTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Radius Fracture, Osteotomies & Non-Union Of The Radius"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 14 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p40_04",
+    "pdf_page": 40,
+    "printed_page": "38",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "OBLIQUE T - PLATE ( LEFT & RIGHT )",
+    "name": "Oblique T-Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.OTPLSS / S23.OTPRSS",
+    "codes_tit_printed": "S23.OTPLTT / S23.OTPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Osteotomies & Non-Union Of The Radius"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 14 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p40_05",
+    "pdf_page": 40,
+    "printed_page": "38",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "SMALL L - PLATE ( LEFT & RIGHT )",
+    "name": "Small L-Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.SLPLSS / S23.SLPRSS",
+    "codes_tit_printed": "S23.SLPLTT / S23.SLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fracture Osteotomies & Non Union Of The Distal Radius"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 12 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  }
+]

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "p19_01",
+    "pdf_page": 19,
+    "printed_page": "17",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "DYNAMIC COMPRESSION LOCKED PLATE (DCP) NARROW",
+    "name": "Dynamic Compression Locked Plate (DCP) Narrow",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.DCPLPNSS",
+    "codes_tit_printed": "S23.DCPLPNTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Shaft Fracture Of Humerus And Tibia"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cortex Locked Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p19_02",
+    "pdf_page": 19,
+    "printed_page": "17",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "ANATOMICAL DISTAL HUMERUS LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Anatomical Distal Humerus Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.ADHLPLSS/ S23.ADHLPRSS",
+    "codes_tit_printed": "S23.ADHLPLTT/ S23.ADHLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Supracondylar Fracture Of Distal Humerus"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw, 3.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p19_03",
+    "pdf_page": 19,
+    "printed_page": "17",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "LATERAL POSTERIOR DISTAL HUMERUS LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Lateral Posterior Distal Humerus Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.LPDHPLSS/ S23.LPDHLPRSS",
+    "codes_tit_printed": "S23.LPDHPLTT/ S23.LPDHLPRTT",
+    "code_label_anomaly": "Left and right codes use different stems: left \"S23.LPDHPLSS\"/\"S23.LPDHPLTT\" (LPDH+PL) vs right \"S23.LPDHLPRSS\"/\"S23.LPDHLPRTT\" (LPDH+LP+R); printed this way in both SS and TIT cells.",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra - Articular , Supra Condylar Fractures, Non - Union & Osteotomies Of Distal Humerus"
+      },
+      {
+        "label": "Screw",
+        "value": "3.0mm & 4.0mm Cortex Locked Screw, 3.5 mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Inconsistent L/R code stems transcribed as printed. Suitable For spacing printed as 'Intra - Articular ,' and 'Non - Union'."
+  },
+  {
+    "id": "p19_04",
+    "pdf_page": 19,
+    "printed_page": "17",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "DISTAL MEDIAL HUMERUS LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Distal Medial Humerus Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.DMHLPLSS/ DMHLPRTT",
+    "codes_tit_printed": "S23.DMHLPLTT / S23.DMHLPRTT",
+    "code_label_anomaly": "SS right code printed as \"DMHLPRTT\" - lacks the \"S23.\" prefix and ends in TT (titanium suffix); expected pattern would be S23.DMHLPRSS.",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra - Articular & Supracondylar Fractures & Osteotomies Of Distal Humerus"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw, 3.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "SS cell's right code looks like a typo (TT suffix, no S23. prefix); transcribed as printed."
+  },
+  {
+    "id": "p19_05",
+    "pdf_page": 19,
+    "printed_page": "17",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "DISTAL HUMERUS EXTRA ARTICULAR LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Distal Humerus Extra Articular Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.EADHLPLSS/ S23.EADHLPRSS",
+    "codes_tit_printed": "S23.EADHLPLTT/ S23.EADHLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Extra Articular Fractures Of Distal Humerus Non Union, Mal Union Of Distal Humerus"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 4.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Suitable For printed on two lines with no separating comma."
+  }
+]

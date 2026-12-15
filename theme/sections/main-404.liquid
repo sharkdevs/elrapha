@@ -1,0 +1,22 @@
+<section class="section">
+  <div class="page-width" style="text-align:center;max-width:760px;">
+    <p class="eyebrow">404</p>
+    <h1>{{ 'general.not_found' | t }}</h1>
+    <p class="lead">{{ 'general.not_found_help' | t }}</p>
+    <div class="search-box hero__search" style="margin:24px auto;" data-predictive-search>
+      <form action="{{ routes.search_url }}" method="get" role="search">
+        <label class="visually-hidden" for="NotFoundSearch">{{ 'search.label' | t }}</label>
+        <input id="NotFoundSearch" type="search" name="q" placeholder="{{ 'search.placeholder' | t }}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="NotFoundResults" aria-autocomplete="list" data-predictive-input>
+        <input type="hidden" name="options[unavailable_products]" value="show">
+        <input type="hidden" name="options[prefix]" value="last">
+        <button type="submit">{% render 'icon', name: 'search', class: 'icon--sm' %}<span>{{ 'search.submit' | t }}</span></button>
+      </form>
+      <div class="predictive" id="NotFoundResults" role="listbox" hidden data-predictive-results></div>
+    </div>
+    <p><a class="btn btn--ghost" href="{{ routes.collections_url }}">{{ 'collections.all_ranges' | t }}</a></p>
+  </div>
+</section>
+
+{% schema %}
+{ "name": "404", "tag": "section", "settings": [] }
+{% endschema %}

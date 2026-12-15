@@ -1,0 +1,66 @@
+{%- render 'breadcrumbs' -%}
+<div class="page-hero">
+  <div class="page-width">
+    <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+    <h1>{{ page.title }}</h1>
+    <div class="lead prose rte">{{ page.content }}</div>
+  </div>
+</div>
+<section class="section section--tight">
+  <div class="page-width">
+    <div class="index-filter no-print">
+      <label class="visually-hidden" for="IndexFilter">{{ 'catalogue.filter_label' | t }}</label>
+      <input id="IndexFilter" type="search" placeholder="{{ 'catalogue.filter_placeholder' | t }}" data-index-filter>
+      <span class="toolbar__count" data-index-count role="status"></span>
+    </div>
+    {%- paginate collections.all.products by 250 -%}
+      <div class="table-wrap">
+        <table class="index-table" data-index-table>
+          <caption class="visually-hidden">{{ page.title }}</caption>
+          <thead>
+            <tr>
+              <th scope="col">{{ 'catalogue.product' | t }}</th>
+              <th scope="col" class="no-print"><span class="visually-hidden">{{ 'catalogue.quote' | t }}</span></th>
+              <th scope="col">{{ 'catalogue.codes' | t }}</th>
+              <th scope="col">{{ 'catalogue.system' | t }}</th>
+              <th scope="col">{{ 'catalogue.anatomy' | t }}</th>
+              <th scope="col">{{ 'catalogue.page' | t }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {%- for product in collections.all.products -%}
+              <tr>
+                <th scope="row" class="index-table__name"><a href="{{ product.url }}">{{ product.title }}</a></th>
+                <td class="index-table__quote no-print">
+                  <button type="button" class="btn btn--sm btn--ghost" data-quote-add data-quote-handle="{{ product.handle }}" aria-label="{{ 'quote.add_named' | t: title: product.title | escape }}"{% if product.variants.size > 1 %} aria-haspopup="dialog"{% endif %}>
+                    {%- render 'icon', name: 'plus', class: 'icon--sm' -%}{{ 'catalogue.quote' | t }}
+                  </button>
+                </td>
+                <td>{%- for v in product.variants -%}{%- if v.sku != blank -%}<span class="index-code"><code>{{ v.sku }}</code>{% unless product.has_only_default_variant %} <small>({{ v.title }})</small>{% endunless %}</span>{%- endif -%}{%- endfor -%}</td>
+                <td>{{ product.type }}</td>
+                <td>{%- for tag in product.tags -%}{%- if tag contains 'bone-' -%}<span class="index-code">{%- render 'tag-label', tag: tag -%}</span>{%- endif -%}{%- endfor -%}</td>
+                <td>{%- render 'catalogue-page', product: product -%}</td>
+              </tr>
+            {%- endfor -%}
+          </tbody>
+        </table>
+      </div>
+      <script type="application/json" data-quote-catalogue>
+        {
+          {%- for product in collections.all.products -%}
+            {{ product.handle | json }}: {% render 'quote-payload', product: product %}{% unless forloop.last %},{% endunless %}
+          {%- endfor -%}
+        }
+      </script>
+      {%- render 'pagination', paginate: paginate -%}
+    {%- endpaginate -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Catalogue index",
+  "tag": "section",
+  "settings": [ { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Catalogue number index" } ]
+}
+{% endschema %}

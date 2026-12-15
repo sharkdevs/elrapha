@@ -1,0 +1,190 @@
+[
+  {
+    "id": "p52_01",
+    "pdf_page": 52,
+    "printed_page": "50",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DYNAMIC COMPRESSION SCREW ( DHS COMPRESSION SCREW )",
+    "name": "Dynamic Compression Screw (DHS Compression Screw)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.DCsorDHSSS",
+    "codes_tit_printed": "S23.DCsorDHSTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Length (Star Drive)",
+        "value": "Intra Capsular And Inter Cervical Fracture Of Femur"
+      },
+      {
+        "label": "Size",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Row labelled 'LENGTH ( STAR DRIVE )' contains an indication text ('Intra Capsular And Inter Cervical Fracture Of Femur') rather than a length - likely a mislabelled 'Suitable For' row; kept as printed. Codes contain mixed-case 'DCsorDHS' (verified by zoom)."
+  },
+  {
+    "id": "p52_02",
+    "pdf_page": 52,
+    "printed_page": "50",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "LAG SCREW",
+    "name": "Lag Screw",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.LSSS",
+    "codes_tit_printed": "S23.LSTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Length (Hex Drive)",
+        "value": "Intra Capsular And Inter Cervical Fracture Of Femur"
+      },
+      {
+        "label": "Length (Star Drive)",
+        "value": "50.0mm To 150.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Size",
+        "value": "12.5mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Row labelled 'LENGTH ( HEX DRIVE )' contains an indication text rather than a length - likely a mislabelled 'Suitable For' row; kept as printed."
+  },
+  {
+    "id": "p52_03",
+    "pdf_page": 52,
+    "printed_page": "50",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CANNULATED CANCELLOUS SCREW 4.0MM",
+    "name": "Cannulated Cancellous Screw 4.0mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.4CCSSS",
+    "codes_tit_printed": "S23.4CCSTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "4.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "10.0mm To 120.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Photo shows two screws (full thread and partial thread)."
+  },
+  {
+    "id": "p52_04",
+    "pdf_page": 52,
+    "printed_page": "50",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "WASHER",
+    "name": "Washer",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.WSS",
+    "codes_tit_printed": "S23.WTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Length (Hex Drive)",
+        "value": "Washer Is Use To Avoid Penetration Of The Screw Heads Through The Thin Cortex"
+      },
+      {
+        "label": "Length",
+        "value": "2.7mm To 12.0mm"
+      },
+      {
+        "label": "Size",
+        "value": "4.0mm, 5.0mm, 6.5mm, 7.0mm, 8.0mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop has artefacts where the printed size labels (4.0mm, 5.0mm, 6.5mm, 7.0mm, 8.0mm) were erased: tops of the upper washers are flattened/clipped, and the 7.0mm and 8.0mm washers have visible notches cut into their rims. Labels themselves are removed (good), so washers are no longer identified by size in the image.",
+    "confidence": "high",
+    "notes": "Product is a washer listed under the NON-LOCKED SCREW header. Row labelled 'LENGTH ( HEX DRIVE )' contains a description ('Washer Is Use To Avoid...', grammar as printed) rather than a length; kept as printed. Photo in catalogue labels five washer sizes."
+  },
+  {
+    "id": "p52_05",
+    "pdf_page": 52,
+    "printed_page": "50",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CANNULATED CANCELLOUS SCREW 5.0MM",
+    "name": "Cannulated Cancellous Screw 5.0mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.5CCSHTSS",
+    "codes_tit_printed": "S23.5CCSHTTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "5.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "10.0mm To 120.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Small notch missing on the left side of the leftmost screw head where the adjacent title text ('5.0MM') was erased. Photo shows three screws.",
+    "confidence": "high",
+    "notes": "Code pattern 'S23.5CCSHT..' (with 'HT') differs from the 4.0mm cannulated screw 'S23.4CCS..' and matches the half-thread pattern of p51_03 'S23.4CCSHT..'; kept as printed."
+  },
+  {
+    "id": "p52_06",
+    "pdf_page": 52,
+    "printed_page": "50",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CORTICAL SCREW 3.5MM (20 TPI) (NON SELF TAPPING) (SELF TAPPING)",
+    "name": "Cortical Screw 3.5mm (20 TPI) (Non Self Tapping) (Self Tapping)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.3.5CSNSTSS",
+    "codes_tit_printed": "S23.3.5CSNSTTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "3.5mm"
+      },
+      {
+        "label": "Length",
+        "value": "10.0mm To 60.0mm (Diff. 2.0mm), 60.0mm To 130.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "DUPLICATE of p51_01 (same title, codes S23.3.5CSNSTSS / S23.3.5CSNSTTT, size and length values). Here the length row is a single 'LENGTH' row instead of separate Hex/Star Drive rows."
+  }
+]

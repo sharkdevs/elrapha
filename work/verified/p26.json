@@ -1,0 +1,172 @@
+[
+  {
+    "id": "p26_01",
+    "pdf_page": 26,
+    "printed_page": "24",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "PELVIC FLEX LOCKED PLATE",
+    "name": "Pelvic Flex Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.PFLPSS",
+    "codes_tit_printed": "S23.PFLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Pelvic Ring, Internal & External Aspect Of the Illum. Posterior Wall & Anterior Wall Or Wall Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Locked Screw, 4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 To 22 ( Diff. 1 Hole )"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-left end hole of the plate is clipped in the crop (notch at the top edge).",
+    "confidence": "high",
+    "notes": "Suitable For printed as 'Illum.' (likely typo for 'Ilium') with lower-case 'the'; kept as printed."
+  },
+  {
+    "id": "p26_02",
+    "pdf_page": 26,
+    "printed_page": "24",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "PELVIC CURVED LOCKED PLATE",
+    "name": "Pelvic Curved Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.PCLPSS",
+    "codes_tit_printed": "S23.PCLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Pelvic Ring, Internal & External Aspect Of the Illum. Posterior Wall & Anterior Wall Or Wall Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Locked Screw, 4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 To 20 ( Diff. 1 Hole )"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-left end of the plate (first one-two holes) is clipped in the crop, leaving a notch.",
+    "confidence": "high",
+    "notes": "Suitable For printed as 'Illum.' (likely typo for 'Ilium') with lower-case 'the'; kept as printed."
+  },
+  {
+    "id": "p26_03",
+    "pdf_page": 26,
+    "printed_page": "24",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "PELVIC STRAIGHT LOCKED PLATE",
+    "name": "Pelvic Straight Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.PSTLPSS",
+    "codes_tit_printed": "S23.PSTLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Pelvic Ring, Internal & External Aspect Of the Illum. Posterior Wall & Anterior Wall Or Wall Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Locked Screw, 4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 To 20 ( Diff. 1 Hole )"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-left end hole of the plate is cut by the crop's top edge.",
+    "confidence": "high",
+    "notes": "Suitable For printed as 'Illum.' (likely typo for 'Ilium') with lower-case 'the'; kept as printed."
+  },
+  {
+    "id": "p26_04",
+    "pdf_page": 26,
+    "printed_page": "24",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "PELVIC SYMPHYSIS LOCKED PLATE",
+    "name": "Pelvic Symphysis Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.PSLPSS",
+    "codes_tit_printed": "S23.PSLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Pelvic Symphysis Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole & 6 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Left end of the plate (first hole) is clipped in the crop, leaving a notch.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p26_05",
+    "pdf_page": 26,
+    "printed_page": "24",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "ACETABULAR SURFACE PLATE",
+    "name": "Acetabular Surface Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.ASPSS",
+    "codes_tit_printed": "S23.ASPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Quadrilateral Surface Commination Associated With Acetabular Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Small, Medium & Large"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Shows three plates (small/medium/large); the top tab of the largest (left) plate is clipped in the crop, leaving a notch.",
+    "confidence": "high",
+    "notes": "'Commination' printed (likely typo for 'Comminution'); kept as printed. Hole row lists sizes (Small, Medium & Large) rather than hole counts."
+  }
+]

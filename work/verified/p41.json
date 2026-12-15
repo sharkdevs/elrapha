@@ -1,0 +1,176 @@
+[
+  {
+    "id": "p41_01",
+    "pdf_page": 41,
+    "printed_page": "39",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "TROCHANTER PLATE",
+    "name": "Trochanter Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.TPSS",
+    "codes_tit_printed": "S23.TPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Used For Proximal Femur Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 10 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p41_02",
+    "pdf_page": 41,
+    "printed_page": "39",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "TROCHANTERIC STEBILIZING PLATE",
+    "name": "Trochanteric Stebilizing Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.TSPSS",
+    "codes_tit_printed": "S23.TSPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Trochanteric Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title printed as \"STEBILIZING\" (likely typo for \"Stabilizing\") - kept as printed in both name_printed and name."
+  },
+  {
+    "id": "p41_03",
+    "pdf_page": 41,
+    "printed_page": "39",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "ANGLED BLADE PLATE ( ANY SIZE ) D.C. HOLE",
+    "name": "Angled Blade Plate (Any Size) D.C. Hole",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.ABP3.5SS",
+    "codes_tit_printed": "S23.ABP3.5TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Femur Neck & Trochanteric Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Code contains \"3.5\" although the title says \"( ANY SIZE ) D.C. HOLE\"; SS code S23.ABP3.5SS is also printed for \"3.5MM ANGLE BLADE\" (p42_03). Meanwhile the \"DC hole\" style code S23.ABPDCHSS/TT is printed under the COBRA PLATE (p41_04). Codes on p41_03/p41_04 may be mixed up in the catalogue - kept as printed."
+  },
+  {
+    "id": "p41_04",
+    "pdf_page": 41,
+    "printed_page": "39",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "COBRA PLATE",
+    "name": "Cobra Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.ABPDCHSS",
+    "codes_tit_printed": "S23.ABPDCHTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Arthodesis Of The Hip Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.5mm Cortical Screw, 6.5mm Cancellous Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Codes \"S23.ABPDCH..\" look like Angled Blade Plate DC Hole codes rather than Cobra Plate codes (possible mix-up with p41_03) - kept as printed. Suitable For printed as \"Arthodesis\" (typo for Arthrodesis) - kept as printed."
+  },
+  {
+    "id": "p41_05",
+    "pdf_page": 41,
+    "printed_page": "39",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DHS PLATE ( L/B , D.C/H & R/H )",
+    "name": "DHS Plate (L/B, D.C/H & R/H)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.SSDHSPLBSS",
+    "codes_tit_printed": "S23.SSDHSPLBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Trochanteric Fracture Of Femur"
+      },
+      {
+        "label": "Degree",
+        "value": "125°, 130°, 135°, 140°, 145°"
+      },
+      {
+        "label": "Screw",
+        "value": "12.5mm Lag Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 20 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title lists D.C/H & R/H (DC hole & round hole) but a single code pair is printed."
+  }
+]

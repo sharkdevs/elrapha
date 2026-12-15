@@ -1,0 +1,31 @@
+/* Static-demo additions (GitHub Pages preview only; not part of the Shopify theme). */
+.preview-banner {
+  display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; justify-content: center;
+  padding: 7px var(--gutter, 16px); background: var(--ink, #1b0f45); color: #fff;
+  font: 500 .82rem/1.4 var(--font-body, system-ui, sans-serif); text-align: center;
+}
+.preview-banner strong {
+  padding: 1px 8px; border-radius: 999px; background: rgba(255, 255, 255, .16);
+  font-size: .72rem; letter-spacing: .06em; text-transform: uppercase;
+}
+.preview-banner span { opacity: .92; }
+@media (max-width: 600px) {
+  .preview-banner { flex-wrap: nowrap; justify-content: flex-start; align-items: center; padding: 6px 14px; font-size: .72rem; line-height: 1.35; text-align: left; }
+  .preview-banner strong { flex: none; font-size: .64rem; }
+}
+@media print { .preview-banner { display: none; } }
+
+/* No cart or checkout in the preview; the form submit already composes the email. */
+.is-static-demo [data-quote-buyable],
+.is-static-demo [data-cart-submit],
+.is-static-demo [data-quote-mailto] { display: none !important; }
+
+.static-mail-note { margin-bottom: 14px; padding: 14px 16px; border-radius: var(--radius-sm, 12px); background: var(--pale, #eef3fc); border: 1px solid var(--line-strong, #cfd3e6); color: var(--text, #221c3d); }
+.static-mail-note p { margin: 0 0 8px; font-size: .92rem; }
+.static-mail-note p:last-child { margin-bottom: 0; }
+.static-mail-note__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.static-loading { grid-column: 1 / -1; padding: 32px 0; color: var(--muted, #5b5775); }
+.static-fail { grid-column: 1 / -1; }
+[data-results-root][aria-busy="true"] [data-results] { opacity: .55; transition: opacity .2s; }
+.static-cart { max-width: 720px; }
+.static-cart p { margin-top: 12px; }

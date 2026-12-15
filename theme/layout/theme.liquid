@@ -1,0 +1,136 @@
+<!doctype html>
+<html class="no-js" lang="{{ request.locale.iso_code | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="{{ settings.color_ink }}">
+    <link rel="canonical" href="{{ canonical_url }}">
+    {%- if settings.favicon != blank -%}
+      <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 192, height: 192 }}">
+    {%- else -%}
+      <link rel="icon" type="image/png" sizes="192x192" href="{{ 'favicon-192.png' | asset_url }}">
+      <link rel="icon" type="image/png" sizes="48x48" href="{{ 'favicon-48.png' | asset_url }}">
+    {%- endif -%}
+    <link rel="apple-touch-icon" href="{{ 'apple-touch-icon.png' | asset_url }}">
+    {{ 'outfit-var-latin.woff2' | asset_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: 'anonymous' }}
+    {{ 'atkinson-next-var-latin.woff2' | asset_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: 'anonymous' }}
+
+    {%- liquid
+      assign title_suffix = shop.name
+      if current_tags
+        assign tag_labels = ''
+        for t in current_tags
+          capture lbl
+            render 'tag-label', tag: t
+          endcapture
+          assign tag_labels = tag_labels | append: lbl
+          unless forloop.last
+            assign tag_labels = tag_labels | append: ', '
+          endunless
+        endfor
+      endif
+    -%}
+    <title>
+      {{- page_title -}}
+      {%- if current_tags %} – {{ tag_labels }}{% endif -%}
+      {%- if current_page != 1 %} – Page {{ current_page }}{% endif -%}
+      {%- unless page_title contains shop.name %} | {{ title_suffix }}{% endunless -%}
+    </title>
+    {%- liquid
+      assign meta_description = page_description
+      if meta_description == blank
+        assign meta_description = settings.seo_default_description
+      endif
+      if current_tags and collection
+        assign meta_description = collection.title | append: ' – ' | append: tag_labels | append: '. ' | append: meta_description
+      endif
+    -%}
+    {%- if meta_description != blank -%}
+      <meta name="description" content="{{ meta_description | strip_html | strip_newlines | truncate: 300 | escape }}">
+    {%- endif -%}
+    {%- if template.name == 'search' or template.name == 'cart' or template.suffix == 'quote' or template contains 'customers' -%}
+      <meta name="robots" content="noindex,follow">
+    {%- endif -%}
+
+    {%- render 'meta-tags', meta_description: meta_description -%}
+    {%- render 'structured-data-site' -%}
+
+    {%- render 'font-faces' -%}
+    {%- style -%}
+      :root {
+        --ink: {{ settings.color_ink }};
+        --ink-2: {{ settings.color_primary }};
+        --purple: {{ settings.color_purple }};
+        --violet: {{ settings.color_violet }};
+        --sky: {{ settings.color_sky }};
+        --magenta: {{ settings.color_magenta }};
+        --pale: {{ settings.color_pale }};
+        --tile: {{ settings.color_tile }};
+      }
+    {%- endstyle -%}
+    {{ 'base.css' | asset_url | stylesheet_tag }}
+
+    <script>
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+    {{ content_for_header }}
+  </head>
+
+  <body class="template-{{ template.name }}{% if template.suffix %} template-{{ template.name }}-{{ template.suffix }}{% endif %}">
+    <a class="skip-link" href="#MainContent">{{ 'accessibility.skip_to_content' | t }}</a>
+    {% sections 'header-group' %}
+
+    <main id="MainContent" role="main" tabindex="-1">
+      {{ content_for_layout }}
+    </main>
+
+    {% sections 'footer-group' %}
+    {%- render 'quote-drawer' -%}
+    {%- render 'quote-chooser' -%}
+
+    <script>
+      window.Elrapha = {
+        routes: {
+          root: {{ routes.root_url | json }},
+          search: {{ routes.search_url | json }},
+          predictive: {{ routes.predictive_search_url | json }},
+          cart: {{ routes.cart_url | json }},
+          cartAdd: {{ routes.cart_add_url | json }},
+          quote: {{ settings.quote_page_url | default: '/pages/quote' | json }}
+        },
+        shop: {{ shop.name | json }},
+        contact: {
+          email: {{ settings.quote_email | default: settings.contact_email | json }},
+          phone: {{ settings.contact_phone_display | json }},
+          phoneE164: {{ settings.contact_phone_e164 | json }},
+          whatsapp: {{ settings.whatsapp_number | json }}
+        },
+        moneyFormat: {{ shop.money_format | json }},
+        strings: {
+          added: {{ 'quote.added' | t | json }},
+          view: {{ 'quote.view_list' | t | json }},
+          empty: {{ 'quote.empty' | t | json }},
+          chooseFirst: {{ 'quote.choose_first' | t | json }},
+          chooseLabel: {{ 'products.choose' | t | json }},
+          comboMissing: {{ 'quote.combo_missing' | t | json }},
+          noCode: {{ 'quote.no_code' | t | json }},
+          catNo: {{ 'products.cat_no' | t | json }},
+          storageFailed: {{ 'quote.storage_failed' | t | json }},
+          storageEmail: {{ 'quote.storage_email' | t | json }},
+          storageContact: {{ 'quote.storage_contact' | t | json }},
+          lineNeedsOption: {{ 'quote.line_needs_option' | t | json }},
+          linesNeedOption: {{ 'quote.lines_need_option' | t | json }},
+          searching: {{ 'search.searching' | t | json }},
+          noResults: {{ 'search.no_results_short' | t | json }},
+          viewAll: {{ 'search.view_all' | t | json }},
+          products: {{ 'search.products' | t | json }},
+          collections: {{ 'search.collections' | t | json }},
+          pages: {{ 'search.pages' | t | json }}
+        },
+        contactUrl: {{ '/pages/contact' | json }}
+      };
+    </script>
+    <script src="{{ 'theme.js' | asset_url }}" defer></script>
+  </body>
+</html>

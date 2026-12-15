@@ -1,0 +1,175 @@
+[
+  {
+    "id": "p46_01",
+    "pdf_page": 46,
+    "printed_page": "44",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "PELVIC SYMPHYSIS PLATE",
+    "name": "Pelvic Symphysis Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.PSPSS",
+    "codes_tit_printed": "S23.PSPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fracture Of Pelvic Symphysis"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole & 6 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p46_02",
+    "pdf_page": 46,
+    "printed_page": "44",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "PELVIC FLEX PLATE",
+    "name": "Pelvic Flex Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.PFPSS",
+    "codes_tit_printed": "S23.PFPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Pelvic Ring, Internal & External Aspect Of The Illum . Posterior Wall & Anterior Wall Or Wall Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole & 22 Hole (Diff. 1 Hole)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Suitable For printed 'Illum' (likely typo of 'Ilium'; verified at pixel level: three full-height strokes, no i-dot) with a space before the full stop ('Illum .'); kept as printed."
+  },
+  {
+    "id": "p46_03",
+    "pdf_page": 46,
+    "printed_page": "44",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "PELVIC CURVED PLATE",
+    "name": "Pelvic Curved Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.PCPSS",
+    "codes_tit_printed": "S23.PCPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Pelvic Ring, Internal & External Aspect Of The Illum . Posterior Wall & Anterior Wall Or Wall Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole & 20 Hole (Diff. 1 Hole)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Suitable For printed 'Illum' (likely typo of 'Ilium'; verified at pixel level: three full-height strokes, no i-dot) with a space before the full stop ('Illum .'); kept as printed."
+  },
+  {
+    "id": "p46_04",
+    "pdf_page": 46,
+    "printed_page": "44",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "PELVIC STRAIGHT PLATE",
+    "name": "Pelvic Straight Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.PSTPSS",
+    "codes_tit_printed": "S23.PSTPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Pelvic Ring, Internal & External Aspect Of The Illum . Posterior Wall & Anterior Wall Or Wall Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole & 20 Hole (Diff. 1 Hole)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Suitable For printed 'Illum' (likely typo of 'Ilium'; verified at pixel level: three full-height strokes, no i-dot) with a space before the full stop ('Illum .'); kept as printed."
+  },
+  {
+    "id": "p46_05",
+    "pdf_page": 46,
+    "printed_page": "44",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "PELVIC J PLATE",
+    "name": "Pelvic J Plate",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "PELVIC BONE",
+    "codes_ss_printed": "S23.PCJPLSS / S23.PCJPRSS",
+    "codes_tit_printed": "S23.PCJPLTT / S23.PCJPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Sacrum Fracture, Subluxation Fracture Posterior iliac Fracture, Quadrilateral Surface Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "10 Hole To 16 Hole (Diff. 2.0)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title does not say LEFT & RIGHT but codes are an L/R pair (PCJPL / PCJPR), so side_options set to Left/Right. SS codes printed 'S23.PCJPLSS/ S23.PCJPRSS' (no space before slash; normalised to ' / '). Code stem 'PCJP' contains an extra 'C' relative to the title 'Pelvic J Plate'. 'iliac' printed lower case."
+  }
+]

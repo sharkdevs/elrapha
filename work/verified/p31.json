@@ -1,0 +1,175 @@
+[
+  {
+    "id": "p31_01",
+    "pdf_page": 31,
+    "printed_page": "29",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "PILON LOCKED PLATE",
+    "name": "Pilon Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.PLPSS",
+    "codes_tit_printed": "S23.PLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Distal Tibia Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw, 3.0mm Cortex Locked Screw 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 17 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "No comma between \"3.0mm Cortex Locked Screw\" and \"3.5mm Cortical Screw\" as printed."
+  },
+  {
+    "id": "p31_02",
+    "pdf_page": 31,
+    "printed_page": "29",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "DISTAL MEDIAL TIBIA MULTIPLE LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Distal Medial Tibia Multiple Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.DMTMLPLSS / S23.DMTMLPRSS",
+    "codes_tit_printed": "S23.DMTMLPLTT / S23.DMTMLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra And Extra Articular Fracture And Osteotomies Of Distal Tibia"
+      },
+      {
+        "label": "Screw",
+        "value": "3.0mm & 4.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 21 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p31_03",
+    "pdf_page": 31,
+    "printed_page": "29",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "TIBIA OSTOTOMY LOCKED PLATE",
+    "name": "Tibia Ostotomy Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.TOLPSS",
+    "codes_tit_printed": "S23.TOLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Tibia Fracture And High Tibia Osteotomies"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cortex Locked Screw, 5.0mm Cancellous Screw 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 12 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Title printed as \"OSTOTOMY\" (likely typo for \"Osteotomy\"; Suitable For spells \"Osteotomies\") - kept as printed in both name_printed and name. No comma between \"5.0mm Cancellous Screw\" and \"4.5mm Cortical Screw\"."
+  },
+  {
+    "id": "p31_04",
+    "pdf_page": 31,
+    "printed_page": "29",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "TIBIA DISTAL LOW BAND LOCKED PLATE",
+    "name": "Tibia Distal Low Band Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.TDLBLPSS",
+    "codes_tit_printed": "S23.TDLBLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fixation Of Complex Intra - And Extra Articular Fracture Of The Distal Tibia And Osteotomies Of The Distal Tibia"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortex Locked Screw 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 12 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "No comma between \"3.5mm Cortex Locked Screw\" and \"3.5mm Cortical Screw\" as printed. Suitable For printed on three lines with \"Intra - And\"."
+  },
+  {
+    "id": "p31_05",
+    "pdf_page": 31,
+    "printed_page": "29",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "PROXIMAL TIBIA OSTEOTOMY LOCKED PLATE",
+    "name": "Proximal Tibia Osteotomy Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.PTOLPSS",
+    "codes_tit_printed": "S23.PTOLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "For Treatment Of Proximal Tibia Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "5.0mm Cortex Locked Screw 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "4 Hole To 8 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "No comma between \"5.0mm Cortex Locked Screw\" and \"4.5mm Cortical Screw\" as printed."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "p53_01",
+    "pdf_page": 53,
+    "printed_page": "51",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": null,
+    "name_printed": "CANNULATED CANCELLOUS SCREW 6.5MM",
+    "name": "Cannulated Cancellous Screw 6.5mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "NON-LOCKED SCREW",
+    "codes_ss_printed": "S23.6.5CCS16TSS",
+    "codes_tit_printed": "S23.6.5CCS16TTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "6.5mm"
+      },
+      {
+        "label": "Length",
+        "value": "10.0mm To 120.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Clean crop of three screws (long smooth shank with short thread, partial thread, full thread); decorative page dots correctly excluded.",
+    "confidence": "high",
+    "notes": "Only product on the page. Codes S23.6.5CCS16TSS / S23.6.5CCS16TTT are identical to p51_04 'CANCELLOUS SCREW 6.5MM ( 16MM, 32MM, FULL THREAD )' even though this title says CANNULATED; the '16T' code fragment suggests the 16mm-thread variant only. Possible duplicate/shared code - needs client confirmation before publishing as separate SKUs."
+  }
+]

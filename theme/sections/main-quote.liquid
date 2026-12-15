@@ -1,0 +1,104 @@
+{%- render 'breadcrumbs' -%}
+<div class="page-hero">
+  <div class="page-width">
+    <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+    <h1>{{ page.title | default: section.settings.heading }}</h1>
+    <div class="lead prose">{{ page.content | default: section.settings.intro }}</div>
+  </div>
+</div>
+
+<div class="page-width quote-page" data-quote-page>
+  <div>
+    <div class="toolbar no-print">
+      <p class="toolbar__count" role="status" data-quote-summary>{{ 'quote.empty' | t }}</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="btn btn--sm btn--ghost" data-quote-print>{% render 'icon', name: 'print', class: 'icon--sm' %}{{ 'quote.print' | t }}</button>
+        <button type="button" class="btn btn--sm btn--ghost" data-quote-csv>{% render 'icon', name: 'download', class: 'icon--sm' %}CSV</button>
+        <button type="button" class="btn btn--sm btn--ghost" data-quote-clear>{{ 'quote.clear' | t }}</button>
+      </div>
+    </div>
+    <table class="quote-table" data-quote-table>
+      <caption class="visually-hidden">{{ 'quote.title' | t }}</caption>
+      <thead>
+        <tr>
+          <th scope="col" style="width:64px;"><span class="visually-hidden">{{ 'quote.image' | t }}</span></th>
+          <th scope="col">{{ 'quote.item' | t }}</th>
+          <th scope="col" style="width:22%;">{{ 'quote.size' | t }}</th>
+          <th scope="col" style="width:120px;">{{ 'quote.qty' | t }}</th>
+          <th scope="col" style="width:40px;"><span class="visually-hidden">{{ 'quote.remove' | t }}</span></th>
+        </tr>
+      </thead>
+      <tbody data-quote-rows></tbody>
+    </table>
+    <div class="empty-state" data-quote-empty>
+      <h2>{{ 'quote.empty_title' | t }}</h2>
+      <p>{{ 'quote.empty_help' | t }}</p>
+      <p><a class="btn btn--grad" href="{{ routes.collections_url }}">{{ 'quote.browse' | t }}</a></p>
+    </div>
+    <p class="notice notice--warn no-print" role="alert" hidden data-quote-needs-option></p>
+    <p class="notice notice--warn no-print" role="alert" hidden data-quote-storage>{%- render 'icon', name: 'info' -%}<span>{{ 'quote.storage_unavailable' | t }}</span></p>
+    {%- if settings.enable_checkout -%}
+      <div class="notice no-print" data-quote-buyable hidden>
+        {%- render 'icon', name: 'cart' -%}
+        <span>{{ 'quote.buyable_notice' | t }} <button type="button" class="btn btn--sm" data-quote-to-cart>{{ 'quote.move_to_cart' | t }}</button></span>
+      </div>
+    {%- endif -%}
+  </div>
+
+  <div class="panel panel--sticky no-print">
+    <h2 style="font-size:1.4rem;">{{ section.settings.form_heading }}</h2>
+    <p style="color:var(--muted);font-size:.92rem;">{{ section.settings.form_text }}</p>
+    {%- form 'contact', id: 'QuoteForm', data-quote-form: '' -%}
+      {%- if form.posted_successfully? -%}
+        <div class="form-status form-status--ok" role="status" tabindex="-1" data-quote-sent>{{ 'quote.sent' | t }}</div>
+      {%- elsif form.errors -%}
+        <div class="form-status form-status--err" role="alert">{{ form.errors | default_errors }}</div>
+      {%- endif -%}
+      <input type="hidden" name="contact[tags]" value="quote-request">
+      <input type="hidden" name="contact[Quote list]" value="" data-quote-field>
+      <div class="form-grid">
+        <div class="field"><label for="QName">{{ 'quote.name' | t }} *</label><input id="QName" name="contact[name]" autocomplete="name" required value="{{ form.name }}"></div>
+        <div class="field"><label for="QOrg">{{ 'quote.organisation' | t }} *</label><input id="QOrg" name="contact[Organisation]" autocomplete="organization" required></div>
+        <div class="field"><label for="QEmail">{{ 'quote.email' | t }} *</label><input id="QEmail" type="email" name="contact[email]" autocomplete="email" required value="{{ form.email }}"></div>
+        <div class="field"><label for="QPhone">{{ 'quote.phone' | t }} *</label><input id="QPhone" type="tel" name="contact[phone]" autocomplete="tel" required value="{{ form.phone }}"></div>
+        <div class="field"><label for="QRole">{{ 'quote.role' | t }}</label>
+          <select id="QRole" name="contact[Role]">
+            <option value="">{{ 'quote.select' | t }}</option>
+            {%- assign roles = 'quote.roles' | t | split: '|' -%}
+            {%- for r in roles -%}<option>{{ r }}</option>{%- endfor -%}
+          </select>
+        </div>
+        <div class="field"><label for="QTown">{{ 'quote.town' | t }}</label><input id="QTown" name="contact[Town / county]" autocomplete="address-level2"></div>
+        <div class="field full"><label for="QDate">{{ 'quote.needed_by' | t }}</label><input id="QDate" type="date" name="contact[Required by]"></div>
+        <div class="field full"><label for="QMsg">{{ 'quote.message' | t }}</label><textarea id="QMsg" name="contact[body]" rows="3" placeholder="{{ 'quote.message_placeholder' | t }}" aria-describedby="QPrivacy">{{ form.body }}</textarea></div>
+      </div>
+      <p class="field"><small id="QPrivacy">{{ 'quote.privacy' | t }}</small></p>
+      <div class="send-options">
+        <button type="submit" class="btn btn--grad btn--block" data-quote-submit>{% render 'icon', name: 'quote', class: 'icon--sm' %}{{ 'quote.send' | t }}</button>
+        {%- if settings.quote_email != blank or settings.contact_email != blank -%}
+          <button type="button" class="btn btn--ghost btn--block" data-quote-mailto>{% render 'icon', name: 'mail', class: 'icon--sm' %}{{ 'quote.send_email_app' | t }}</button>
+        {%- endif -%}
+        {%- if settings.whatsapp_number != blank -%}
+          <button type="button" class="btn btn--ghost btn--block" data-quote-whatsapp>{% render 'icon', name: 'chat', class: 'icon--sm' %}{{ 'quote.send_whatsapp' | t }}</button>
+        {%- endif -%}
+        {%- if settings.contact_phone_display != blank -%}
+          <a class="btn btn--ghost btn--block" href="tel:{{ settings.contact_phone_e164 }}">{% render 'icon', name: 'phone', class: 'icon--sm' %}{{ 'contact.call' | t }} {{ settings.contact_phone_display }}</a>
+        {%- endif -%}
+      </div>
+    {%- endform -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Quote request",
+  "tag": "section",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Procurement" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Your quotation list" },
+    { "type": "richtext", "id": "intro", "label": "Intro (used if page content is empty)", "default": "<p>Review items, sizes and quantities, then send the list to our sales team.</p>" },
+    { "type": "text", "id": "form_heading", "label": "Form heading", "default": "Send for quotation" },
+    { "type": "text", "id": "form_text", "label": "Form text", "default": "Our team will reply with pricing and availability." }
+  ]
+}
+{% endschema %}

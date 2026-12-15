@@ -1,0 +1,275 @@
+{%- liquid
+  assign current_variant = product.selected_or_first_available_variant
+  assign chosen_variant = product.selected_variant
+  if product.has_only_default_variant
+    assign chosen_variant = current_variant
+  endif
+  capture buyable
+    render 'is-buyable', product: product
+  endcapture
+  assign quote_only = true
+  if buyable == 'true'
+    assign quote_only = false
+  endif
+  assign bone_tag = ''
+  for tag in product.tags
+    if tag contains 'bone-'
+      assign bone_tag = tag
+      break
+    endif
+  endfor
+  assign main_collection = blank
+  for c in product.collections
+    if c.handle != 'all' and c.handle != 'frontpage'
+      assign main_collection = c
+      break
+    endif
+  endfor
+  capture payload
+    render 'quote-payload', product: product
+  endcapture
+  capture catalogue_page
+    render 'catalogue-page', product: product
+  endcapture
+  assign catalogue_page = catalogue_page | strip
+  assign summary = product.metafields.custom.summary.value
+  if summary == blank
+    assign summary = product.description | split: '</p>' | first | strip_html | strip_newlines | strip
+  endif
+  assign stage_alt = product.featured_media.alt | default: product.title
+-%}
+
+{%- render 'breadcrumbs', crumb_collection: main_collection -%}
+
+<div class="page-width">
+  <div class="product" data-product data-product-handle="{{ product.handle }}" data-quote-product="{{ payload | strip | escape }}">
+    <div class="product__media">
+      <button type="button" class="tile product__stage" data-zoom-open aria-label="{{ 'products.zoom' | t }}" style="width:100%;border:1px solid #dfe7f6;">
+        {%- if product.featured_media -%}
+          {{- product.featured_media | image_url: width: 1400 | image_tag: widths: '480, 720, 960, 1200, 1400', sizes: '(min-width: 990px) 54vw, 94vw', loading: 'eager', fetchpriority: 'high', alt: stage_alt -}}
+        {%- else -%}
+          {{- 'product-1' | placeholder_svg_tag -}}
+        {%- endif -%}
+        <span class="product__stage-label">{% render 'icon', name: 'eye', class: 'icon--sm' %} {{ 'products.click_to_zoom' | t }}</span>
+      </button>
+      {%- if product.media.size > 1 -%}
+        <div class="chips-row" style="margin-top:12px;">
+          {%- for media in product.media -%}
+            <button type="button" class="tile" style="width:84px;height:84px;border:1px solid var(--line);cursor:pointer;" data-media-thumb data-src="{{ media | image_url: width: 1400 }}" aria-label="{{ 'products.view_image' | t: number: forloop.index }}">
+              {{- media | image_url: width: 168 | image_tag: loading: 'lazy', alt: '' -}}
+            </button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+      <dialog class="zoom" data-zoom>
+        <form method="dialog"><button class="icon-btn" aria-label="{{ 'general.close' | t }}" style="background:#fff;">{% render 'icon', name: 'close' %}</button></form>
+        {%- if product.featured_media -%}
+          <img src="{{ product.featured_media | image_url: width: 2000 }}" alt="{{ stage_alt | escape }}" width="{{ product.featured_media.width }}" height="{{ product.featured_media.height }}" loading="lazy" data-zoom-img>
+        {%- endif -%}
+      </dialog>
+    </div>
+
+    <div class="product__info">
+      <div class="product__kicker">
+        {%- if product.type != blank -%}<a class="badge" href="{{ main_collection.url | default: routes.all_products_collection_url }}">{{ product.type }}</a>{%- endif -%}
+        {%- if bone_tag != blank -%}<span class="badge">{% render 'icon', name: 'bone', class: 'icon--sm' %}{% render 'tag-label', tag: bone_tag %}</span>{%- endif -%}
+        {%- if catalogue_page != blank -%}<span class="badge">{{ 'products.catalogue_page' | t: page: catalogue_page }}</span>{%- endif -%}
+      </div>
+      <h1>{{ product.title }}</h1>
+      {%- if summary != blank -%}<p class="lead" style="font-size:1.02rem;">{{ summary }}</p>{%- endif -%}
+
+      <div class="codes" aria-label="{{ 'products.catalogue_numbers' | t }}">
+        {%- for v in product.variants -%}
+          {%- if v.sku != blank -%}
+            <div class="code" data-variant-code="{{ v.id }}"{% if chosen_variant and v.id == chosen_variant.id %} aria-current="true"{% endif %}>
+              <div>
+                <span>{{ 'products.cat_no' | t }}{% unless product.has_only_default_variant %} · {{ v.title }}{% endunless %}</span>
+                <strong>{{ v.sku }}</strong>
+              </div>
+              <button type="button" data-copy="{{ v.sku | escape }}">{{ 'products.copy' | t }}</button>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+
+      {%- form 'product', product, id: 'ProductForm', class: 'product-form', novalidate: 'novalidate', data-product-form: '' -%}
+        <noscript>
+          <div class="field">
+            <label for="VariantSelectNoJs">{{ 'products.variant' | t }}</label>
+            <select id="VariantSelectNoJs" name="id">
+              {%- for v in product.variants -%}
+                <option value="{{ v.id }}"{% if v.id == current_variant.id %} selected{% endif %}>{{ v.title }}{% if v.sku != blank %} – {{ v.sku }}{% endif %}</option>
+              {%- endfor -%}
+            </select>
+          </div>
+        </noscript>
+        <input type="hidden" name="id" value="{{ chosen_variant.id }}" data-variant-id disabled>
+
+        {%- unless product.has_only_default_variant -%}
+          {%- for option in product.options_with_values -%}
+            {%- liquid
+              assign fixed = false
+              if option.values.size == 1
+                assign fixed = true
+              endif
+            -%}
+            <fieldset class="option-group js-only" data-option-name="{{ option.name | escape }}">
+              <legend>{{ option.name }}: <output data-option-label="{{ forloop.index0 }}">{% if chosen_variant or fixed %}{{ option.selected_value }}{% else %}{{ 'products.choose' | t }}{% endif %}</output></legend>
+              <div class="pills">
+                {%- for value in option.values -%}
+                  {%- assign oid = section.id | append: '-' | append: forloop.parentloop.index0 | append: '-' | append: forloop.index0 -%}
+                  <input type="radio" id="Opt-{{ oid }}" name="option-{{ forloop.parentloop.index0 }}" value="{{ value | escape }}"{% if fixed or chosen_variant and option.selected_value == value %} checked{% endif %} data-option-index="{{ forloop.parentloop.index0 }}">
+                  <label for="Opt-{{ oid }}">{{ value }}</label>
+                {%- endfor -%}
+              </div>
+            </fieldset>
+          {%- endfor -%}
+          <p class="field-error" role="alert" hidden data-option-error></p>
+        {%- endunless -%}
+
+        <div class="config" data-config>
+          <h2>{{ 'products.configure_title' | t }}</h2>
+          <p>{{ 'products.configure_text' | t }}</p>
+          <div class="config__grid" data-size-fields>
+            <div class="field">
+              <label for="Size-{{ section.id }}">{{ 'products.size_required' | t }}</label>
+              <input id="Size-{{ section.id }}" type="text" name="properties[Size / specification]" placeholder="{{ 'products.size_placeholder' | t }}" data-size-free>
+            </div>
+          </div>
+          <div class="field">
+            <label for="Notes-{{ section.id }}">{{ 'products.notes' | t }}</label>
+            <input id="Notes-{{ section.id }}" type="text" name="properties[Notes]" placeholder="{{ 'products.notes_placeholder' | t }}" data-notes>
+          </div>
+        </div>
+
+        {%- if quote_only == false -%}
+          <div class="price-block" data-price-block>
+            <span class="price" data-price>{% if chosen_variant %}{{ chosen_variant.price | money }}{% elsif product.price_varies %}{{ product.price_min | money }} – {{ product.price_max | money }}{% else %}{{ product.price | money }}{% endif %}</span>
+            {%- if chosen_variant.compare_at_price > chosen_variant.price -%}<s>{{ chosen_variant.compare_at_price | money }}</s>{%- endif -%}
+          </div>
+        {%- endif -%}
+
+        <div class="buy">
+          <div class="qty">
+            <button type="button" data-qty-step="-1" aria-label="{{ 'products.decrease' | t }}">−</button>
+            <label class="visually-hidden" for="Qty-{{ section.id }}">{{ 'products.quantity' | t }}</label>
+            <input id="Qty-{{ section.id }}" type="number" name="quantity" min="1" value="1" inputmode="numeric" data-qty>
+            <button type="button" data-qty-step="1" aria-label="{{ 'products.increase' | t }}">+</button>
+          </div>
+          <button type="button" class="btn btn--grad" data-quote-add-form>{% render 'icon', name: 'quote', class: 'icon--sm' %}{{ 'quote.add' | t }}</button>
+          {%- if quote_only == false -%}
+            <div class="buy__secondary">
+              <button type="submit" name="add" class="btn" data-cart-submit{% unless chosen_variant and chosen_variant.available and chosen_variant.price > 0 %} disabled{% endunless %}>{% render 'icon', name: 'cart', class: 'icon--sm' %}{{ 'products.add_to_cart' | t }}</button>
+              <button type="button" class="btn btn--ghost" onclick="window.print()">{% render 'icon', name: 'print', class: 'icon--sm' %}{{ 'products.print' | t }}</button>
+            </div>
+          {%- else -%}
+            <div class="buy__secondary">
+              {%- if settings.whatsapp_number != blank -%}
+                {%- capture wa_text -%}{{ 'products.whatsapp_message' | t: title: product.title, url: canonical_url }}{%- endcapture -%}
+                <a class="btn btn--ghost" href="https://wa.me/{{ settings.whatsapp_number | remove: '+' | remove: ' ' }}?text={{ wa_text | url_encode }}" target="_blank" rel="noopener">{% render 'icon', name: 'chat', class: 'icon--sm' %}WhatsApp</a>
+              {%- elsif settings.contact_phone_display != blank -%}
+                <a class="btn btn--ghost" href="tel:{{ settings.contact_phone_e164 }}">{% render 'icon', name: 'phone', class: 'icon--sm' %}{{ 'contact.call' | t }}</a>
+              {%- endif -%}
+              <button type="button" class="btn btn--ghost" onclick="window.print()">{% render 'icon', name: 'print', class: 'icon--sm' %}{{ 'products.print' | t }}</button>
+            </div>
+          {%- endif -%}
+        </div>
+      {%- endform -%}
+
+      <p class="notice">
+        {%- render 'icon', name: 'info' -%}
+        <span>
+          {%- if quote_only -%}
+            {{ 'products.quote_notice' | t }}
+          {%- else -%}
+            {{ 'products.priced_notice' | t }}
+          {%- endif -%}
+          {%- if settings.contact_phone_display != blank %} {{ 'products.questions_call' | t: phone: settings.contact_phone_display }}{% endif -%}
+        </span>
+      </p>
+    </div>
+  </div>
+
+  <div class="product-details section--tight" style="padding-top:0;">
+    <div>
+      <div class="spec-card">
+        <div class="spec-card__head">
+          <span>{{ 'products.specifications' | t }}</span>
+          <small>{{ 'products.supplied_by' | t: vendor: product.vendor }}</small>
+        </div>
+        <div class="rte" style="padding: 6px 0 0;" data-spec-source>
+          {{ product.description }}
+        </div>
+      </div>
+    </div>
+    <aside>
+      <div class="panel">
+        <h2 style="font-size:1.25rem;">{{ 'products.procurement_title' | t }}</h2>
+        <ul style="padding-left:1.1em;color:var(--muted);margin:0 0 14px;">
+          <li>{{ 'products.procurement_1' | t }}</li>
+          <li>{{ 'products.procurement_2' | t }}</li>
+          <li>{{ 'products.procurement_3' | t }}</li>
+        </ul>
+        <div class="send-options">
+          <a class="btn btn--ghost btn--block" href="{{ settings.quote_page_url | default: '/pages/quote' }}">{% render 'icon', name: 'quote', class: 'icon--sm' %}{{ 'quote.view_list' | t }}</a>
+          {%- if settings.contact_email != blank -%}
+            {%- capture mail_subject -%}{{ 'products.email_subject' | t: title: product.title }}{%- endcapture -%}
+            <a class="btn btn--ghost btn--block" href="mailto:{{ settings.contact_email }}?subject={{ mail_subject | url_encode }}&amp;body={{ canonical_url | url_encode }}">{% render 'icon', name: 'mail', class: 'icon--sm' %}{{ settings.contact_email }}</a>
+          {%- endif -%}
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+{%- if main_collection != blank -%}
+  <section class="section section--pale" aria-labelledby="Related-{{ section.id }}">
+    <div class="page-width">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">{{ 'products.same_range' | t }}</p>
+          <h2 id="Related-{{ section.id }}">{{ 'products.more_from' | t: range: main_collection.title }}</h2>
+        </div>
+        <a class="link-arrow" href="{{ main_collection.url }}">{{ 'collections.view_all_count' | t: count: main_collection.products_count }}</a>
+      </div>
+      <div class="grid grid--products">
+        {%- assign shown = 0 -%}
+        {%- for p in main_collection.products -%}
+          {%- if p.id != product.id and shown < section.settings.related_count -%}
+            {%- assign shown = shown | plus: 1 -%}
+            {%- render 'product-card', product: p -%}
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </section>
+{%- endif -%}
+
+<div class="sticky-bar" data-sticky-bar>
+  <strong>{{ product.title }}</strong>
+  <button type="button" class="btn btn--grad btn--sm" data-quote-add-form>{{ 'quote.add_short' | t }}</button>
+</div>
+
+{%- render 'structured-data-product', product: product, quote_only: quote_only -%}
+
+<script type="application/json" data-product-json>
+  {
+    "variants": [
+      {%- for v in product.variants -%}
+        { "id": {{ v.id }}, "title": {{ v.title | json }}, "sku": {{ v.sku | json }}, "options": {{ v.options | json }}, "available": {{ v.available | json }}, "price": {{ v.price | json }}, "price_formatted": {{ v.price | money | json }}, "image": {% if v.featured_media %}{{ v.featured_media | image_url: width: 1400 | json }}{% else %}null{% endif %} }{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ],
+    "quoteOnly": {{ quote_only | json }}
+  }
+</script>
+
+{% schema %}
+{
+  "name": "Product details",
+  "tag": "section",
+  "class": "section-main-product",
+  "settings": [
+    { "type": "range", "id": "related_count", "label": "Related products", "min": 4, "max": 12, "step": 4, "default": 8 }
+  ]
+}
+{% endschema %}

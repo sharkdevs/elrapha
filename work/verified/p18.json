@@ -1,0 +1,175 @@
+[
+  {
+    "id": "p18_01",
+    "pdf_page": 18,
+    "printed_page": "16",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "PROXIMAL HUMERUS LOCKED PLATE",
+    "name": "Proximal Humerus Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.PHLPSS",
+    "codes_tit_printed": "S23.PHLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Humerus Fracture, Dislocation, Osteotomy Of Proximal Humerus"
+      },
+      {
+        "label": "Screw",
+        "value": "6.5mm Cancellous, 5.0mm Cortex Locked Screw, 4.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p18_02",
+    "pdf_page": 18,
+    "printed_page": "16",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "LOW PROFILE PROXIMAL HUMERUS LOCKED PLATE ( LPPHP )",
+    "name": "Low Profile Proximal Humerus Locked Plate (LPPHP)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.LPPHPLPSS",
+    "codes_tit_printed": "S23.LPPHPLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Fractures, Dislocations, Osteotomies & Non Union Of Proximal Humerus"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 4.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop contains a short lavender horizontal line segment (part of the card's bottom border) under the plate's distal tip at the bottom-right; product itself is complete.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p18_03",
+    "pdf_page": 18,
+    "printed_page": "16",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "ANATOMICAL PROXIMAL HUMERUS LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Anatomical Proximal Humerus Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.APHLPLSS",
+    "codes_tit_printed": "S23.APHLPLTT/S23.APHLPRTT",
+    "code_label_anomaly": "SS cell prints only the left code \"S23.APHLPLSS\" (no right SS code), while the TIT cell prints the L/R pair \"S23.APHLPLTT/S23.APHLPRTT\".",
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Humerus Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 4.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop contains a short lavender horizontal line segment (part of the card's bottom border) under the plate's distal tip at the bottom-right; product itself is complete.",
+    "confidence": "high",
+    "notes": "Title says LEFT & RIGHT and TIT lists an L/R pair (S23.APHLPLTT/S23.APHLPRTT), but SS prints only the left code S23.APHLPLSS (no S23.APHLPRSS printed)."
+  },
+  {
+    "id": "p18_04",
+    "pdf_page": 18,
+    "printed_page": "16",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "PROXIMAL HUMERUS MULTIPLE LOCKED PLATE",
+    "name": "Proximal Humerus Multiple Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.PHMLPSS",
+    "codes_tit_printed": "S23.PHMLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal Humerus Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 4.0mm Cortex Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Holes"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Crop contains a short lavender horizontal line segment (part of the card's bottom border) under the plate's distal tip at the bottom-right; product itself is complete.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p18_05",
+    "pdf_page": 18,
+    "printed_page": "16",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "CLOVERLEAF LOCKED PLATE",
+    "name": "Cloverleaf Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "HUMERUS BONE",
+    "codes_ss_printed": "S23.CLPSS",
+    "codes_tit_printed": "S23.CLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra- Articular Fracture Of Proximal Humerus & Distal Tibia"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cancellous Screw, 4.5mm Cortex Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 16 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Codes S23.CLPSS / S23.CLPTT are also printed for p33_02 (Curved Locked Plate (Foot Plate)), p34_03 (Calcaneum Locked Plate) and p36_04 (Cloverleaf Plate) - same codes on multiple products as printed. 'Intra- Articular' printed with a space after the hyphen."
+  }
+]

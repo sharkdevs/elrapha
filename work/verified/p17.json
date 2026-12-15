@@ -1,0 +1,187 @@
+[
+  {
+    "id": "p17_01",
+    "pdf_page": 17,
+    "printed_page": "15",
+    "page_banner": "LOCKED PLATING SYSTEM",
+    "index_on_page": "01",
+    "name_printed": "CLAVICLE LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Clavicle Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "CLAVICLE BONE",
+    "codes_ss_printed": "S23.CLPLSS/ S23.CLPRSS",
+    "codes_tit_printed": "S23.CLPLTT/ S23.CLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Clavicle Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm Cortex Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 14 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p17_02",
+    "pdf_page": 17,
+    "printed_page": "15",
+    "page_banner": "LOCKED PLATING SYSTEM",
+    "index_on_page": "02",
+    "name_printed": "CLAVICLE HOOK LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Clavicle Hook Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "CLAVICLE BONE",
+    "codes_ss_printed": "S23.CHLPLSS/ S23.CHLPRSS",
+    "codes_tit_printed": "S23.CHLPLTT/ S23.CHLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Lateral Clavicle Fractures With AC Joint Dislocation"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm & 3.0 Cortex Locked, 3.5mm Cortical Screw, 3mm Cortex Locked (TIT)"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 14 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Screw value prints '3.0' without unit; transcribed as printed."
+  },
+  {
+    "id": "p17_03",
+    "pdf_page": 17,
+    "printed_page": "15",
+    "page_banner": "LOCKED PLATING SYSTEM",
+    "index_on_page": "03",
+    "name_printed": "CLAVICLE SUPERIOR ANTERIOR DISTAL LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Clavicle Superior Anterior Distal Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "CLAVICLE BONE",
+    "codes_ss_printed": "S23.CSADLPLSS/ S23.CSADLPRSS",
+    "codes_tit_printed": "S23.CSADLPLTT/ S23.CSADLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Non Union, Mal Union, Osteotomy & Fracture Of Clavicle"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm & 3.0 Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 14 Holes"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Screw value prints '3.0' without unit; transcribed as printed."
+  },
+  {
+    "id": "p17_04",
+    "pdf_page": 17,
+    "printed_page": "15",
+    "page_banner": "LOCKED PLATING SYSTEM",
+    "index_on_page": "04",
+    "name_printed": "CLAVICLE SUPERIOR ANTERIOR MEDIAL LATERAL LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Clavicle Superior Anterior Medial Lateral Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "CLAVICLE BONE",
+    "codes_ss_printed": "S23.CSAMLPLSS/ S23.CSAMLPRSS",
+    "codes_tit_printed": "S23.CSAMLPLTT/ S23.CSAMLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Non Union, Mal Union, Osteotomy & Fracture Of Clavicle"
+      },
+      {
+        "label": "Screw",
+        "value": "4.0mm & 3.0mm Cortex Locked Screw, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2 Hole To 14 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p17_05",
+    "pdf_page": 17,
+    "printed_page": "15",
+    "page_banner": "LOCKED PLATING SYSTEM",
+    "index_on_page": "05",
+    "name_printed": "CLAVICLE ANATOMICAL LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Clavicle Anatomical Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "CLAVICLE BONE",
+    "codes_ss_printed": "S23.CALPNLSS/ S23.CALPNRSS",
+    "codes_tit_printed": "S23.CALPNLTT/ S23.CALPNRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Clavicle Plating System Provides Surgeons With The Ability To Address Acute Clavicle Fracture"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "3 Hole To 14 Holes"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  }
+]

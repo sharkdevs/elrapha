@@ -1,0 +1,192 @@
+[
+  {
+    "id": "p12_01",
+    "pdf_page": 12,
+    "printed_page": "10",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "SUPRACONDYLAR NAIL ( IMSC NAIL )",
+    "name": "Supracondylar Nail (IMSC Nail)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.IMSCN8SS",
+    "codes_tit_printed": "S23.IMSCN8TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Supracondylar Fracture, Distal Femoral Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "6.0mm & 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "9.0mm, 10.0mm, 11.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "15.0cm To 40.0cm (Diff. 5.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p12_02",
+    "pdf_page": 12,
+    "printed_page": "10",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "SUPRACONDYLAR NAIL ( DIMSC NAIL )",
+    "name": "Supracondylar Nail (DIMSC Nail)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "S23.DIMSCN8SS",
+    "codes_tit_printed": "S23.DIMSCN8TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Supracondylar Fracture, Distal Femoral Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "6.0mm & 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0MM, 13.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "15.0cm To 40.0cm (Diff. 5.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Proximal (upper-left) end of the nail was erased by the extractor (~24x23px chunk removed where the badge corner was cleaned), leaving a visible notch/missing nail end.",
+    "confidence": "high",
+    "notes": "Nail Diameter value prints '12.0MM' in upper case (others 'mm'); transcribed as printed."
+  },
+  {
+    "id": "p12_03",
+    "pdf_page": 12,
+    "printed_page": "10",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "DIMSC LOCKED NAIL",
+    "name": "DIMSC Locked Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "FEMUR BONE",
+    "codes_ss_printed": "STFNSS",
+    "codes_tit_printed": "STFNTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Subtrochanteric Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "7.0mm & 5.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "15.0cm To 35.0cm (Diff. 5.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed codes 'STFNSS' / 'STFNTT' lack the 'S23.' prefix used everywhere else and look like STFN (subtrochanteric femoral nail) codes rather than DIMSC; Suitable For is 'Subtrochanteric Fracture'. Title/code/spec mismatch possible in source; transcribed as printed. Printed spacing irregular ('12.0mm ,13.0mm', '35.0cm(Diff.5.0cm)'), normalised."
+  },
+  {
+    "id": "p12_04",
+    "pdf_page": 12,
+    "printed_page": "10",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "XPERT TIBIA NAIL ( CANNULATED / SOLID )",
+    "name": "Xpert Tibia Nail (Cannulated / Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.XTNC7SS",
+    "codes_tit_printed": "S23.XTNC7TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Proximal, Shaft And Distal Fracture Of Tibia"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm, 4.0mm, 3.7mm & 3.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "8.0mm To 12.0mm (Diff. 1.0mm)"
+      },
+      {
+        "label": "Nail Length",
+        "value": "26.0cm To 40.0cm (Diff. 2.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Proximal (upper-left) end of the nail and its locking bolts were partly erased (~31x26px) and bolt tips are clipped at the top edge of the crop; proximal end looks broken.",
+    "confidence": "high",
+    "notes": "Nail Length printed as '26.0 cm To 40.0cm ( Diff. 2.0cm )'; spacing normalised."
+  },
+  {
+    "id": "p12_05",
+    "pdf_page": 12,
+    "printed_page": "10",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "UNIVERSAL TIBIA NAIL (CANNULATED / SOLID )",
+    "name": "Universal Tibia Nail (Cannulated / Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "TIBIA BONE",
+    "codes_ss_printed": "S23.UTNC10SS",
+    "codes_tit_printed": "S23.UTNC10TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Shaft Tibia Fracture"
+      },
+      {
+        "label": "Locking Bolt",
+        "value": "5.0mm & 4.0mm"
+      },
+      {
+        "label": "Nail Diameter",
+        "value": "8.0mm, 9.0mm, 10.0mm, 11.0mm, 12.0mm, 13.0mm"
+      },
+      {
+        "label": "Nail Length",
+        "value": "26.0cm To 40.0cm (Diff. 2.0cm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Proximal (left) end of the nail extends ~8px beyond the crop's left edge and a ~20x16px area at that end was erased; nail end and first bolt look truncated.",
+    "confidence": "high",
+    "notes": "Nail Length printed as '26.0 cm To 40.0cm ( Diff. 2.0cm )'; spacing normalised."
+  }
+]

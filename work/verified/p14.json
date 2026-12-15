@@ -1,0 +1,152 @@
+[
+  {
+    "id": "p14_01",
+    "pdf_page": 14,
+    "printed_page": "12",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "LOCKING BOLT - 5.0MM",
+    "name": "Locking Bolt - 5.0mm",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.LB5SS",
+    "codes_tit_printed": "S23.LB5TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "5.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "20.0mm To 95.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Badge number printed '05' continues the numbering from p13 (whose last card, LOCKING BOLT - 4.0MM, is also badged '05'), so badge '05' appears twice in the catalogue; transcribed as printed."
+  },
+  {
+    "id": "p14_02",
+    "pdf_page": 14,
+    "printed_page": "12",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "06",
+    "name_printed": "LOCKING BOLT - 6.0MM ( CANNULATED / SOLID )",
+    "name": "Locking Bolt - 6.0mm (Cannulated / Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.LBC6SS",
+    "codes_tit_printed": "S23.LBC6TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "6.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "10.0mm To 120.0mm (Diff. 2.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Shows two bolts (short and long).",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p14_03",
+    "pdf_page": 14,
+    "printed_page": "12",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "07",
+    "name_printed": "LOCKING BOLT - 6.3MM ( CANNULATED / SOLID )",
+    "name": "Locking Bolt - 6.3mm (Cannulated / Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.LBC6.3SS",
+    "codes_tit_printed": "S23.LBC6.3TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "6.3mm"
+      },
+      {
+        "label": "Length",
+        "value": "30.0mm To 120.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Shows two bolts (short and long).",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p14_04",
+    "pdf_page": 14,
+    "printed_page": "12",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "08",
+    "name_printed": "LOCKING BOLT - 7.0MM ( CANNULATED )",
+    "name": "Locking Bolt - 7.0mm (Cannulated)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.LBC7SS",
+    "codes_tit_printed": "S23.LBC7TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "7.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "50.0mm To 100.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Same catalogue codes (S23.LBC7SS / S23.LBC7TT) are printed for p14_05 LOCKING BOLT - 7.0MM ( SOLID ), which has a different length range; codes are not unique between the cannulated and solid 7.0mm bolts."
+  },
+  {
+    "id": "p14_05",
+    "pdf_page": 14,
+    "printed_page": "12",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "09",
+    "name_printed": "LOCKING BOLT - 7.0MM ( SOLID )",
+    "name": "Locking Bolt - 7.0mm (Solid)",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.LBC7SS",
+    "codes_tit_printed": "S23.LBC7TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "7.0mm"
+      },
+      {
+        "label": "Length",
+        "value": "50.0mm To 120.0mm (Diff. 5.0mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Printed codes S23.LBC7SS / S23.LBC7TT are identical to p14_04 LOCKING BOLT - 7.0MM ( CANNULATED ) (the 'C' in LBC elsewhere denotes the cannulated/solid series); duplicate codes in source, transcribed as printed."
+  }
+]

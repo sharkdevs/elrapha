@@ -1,0 +1,209 @@
+[
+  {
+    "id": "p25_01",
+    "pdf_page": 25,
+    "printed_page": "23",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "VOLAR EXTRA ARTICULAR STANDARD LOCKED PLATE ( LEFT & RIGHT )",
+    "name": "Volar Extra Articular Standard Locked Plate (Left & Right)",
+    "side_options": [
+      "Left",
+      "Right"
+    ],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.VEASLPLSS",
+    "codes_tit_printed": "S23.VEASLPRTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intra And Extra Articular Fractures And Osteotomies Of Distal Radius"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Cortex Locked Screw, 2.7mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "5 x 4 Hole To 5 x 8 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Negligible: a few pixels at the very top edge of the plate head are shaved where the plate touches the title text; product otherwise complete.",
+    "confidence": "high",
+    "notes": "Title says LEFT & RIGHT but only one code per material is printed: SS code has 'L' (S23.VEASLPLSS) and TIT code has 'R' (S23.VEASLPRTT) - looks like a catalogue inconsistency (expected L/R pairs for each material). Codes kept as printed."
+  },
+  {
+    "id": "p25_02",
+    "pdf_page": 25,
+    "printed_page": "23",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "ROUND LOCKED PLATE",
+    "name": "Round Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CARPAL BONES",
+    "codes_ss_printed": "S23.RLPSS",
+    "codes_tit_printed": "S23.RLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Intercarpal Fusion System Carpal Bones Fractures"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Cortex Locked Screw, 2.7mm Cortical Locked Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p25_03",
+    "pdf_page": 25,
+    "printed_page": "23",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "WRIST ANATOMICAL FUSION LOCKED PLATE",
+    "name": "Wrist Anatomical Fusion Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CARPAL BONES",
+    "codes_ss_printed": "S23.WAFLPSS",
+    "codes_tit_printed": "S23.WAFLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Wrist Fusion System Is Indicated For Wrist Arthrodesis And Fracture Of Other Small Bone Of The Carpus"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm, 2.7mm Cortex Locked Screw, 2.7mm, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-left end of the plate is clipped in the crop (end hole cut off, leaving a flat/notched edge).",
+    "confidence": "high",
+    "notes": "Screw value printed as '3.5mm , 2.7mm Cortex Locked Screw, 2.7mm, 3.5mm Cortical Screw' (stray space before first comma normalised)."
+  },
+  {
+    "id": "p25_04",
+    "pdf_page": 25,
+    "printed_page": "23",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "04",
+    "name_printed": "WRIST STRAIGHT FUSION LOCKED PLATE",
+    "name": "Wrist Straight Fusion Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CARPAL BONES",
+    "codes_ss_printed": "S23.WSFLPSS",
+    "codes_tit_printed": "S23.WSFLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Wrist Fusion System Is Indicated For Wrist Arthrodesis And Fracture Of Other Small Bone Of The Carpus"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm, 2.7mm Cortex Locked Screw, 2.7mm, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-left end of the plate is clipped in the crop (end hole cut off at the crop's top edge).",
+    "confidence": "high",
+    "notes": "Screw value printed as '3.5mm , 2.7mm Cortex Locked Screw, 2.7mm, 3.5mm Cortical Screw' (stray space before first comma normalised)."
+  },
+  {
+    "id": "p25_05",
+    "pdf_page": 25,
+    "printed_page": "23",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "05",
+    "name_printed": "WRIST CURVED FUSION LOCKED PLATE",
+    "name": "Wrist Curved Fusion Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "CARPAL BONES",
+    "codes_ss_printed": "S23.WCFLPSS",
+    "codes_tit_printed": "S23.WCFLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Wrist Fusion System Is Indicated For Wrist Arthrodesis And Fracture Of Other Small Bone Of The Carpus"
+      },
+      {
+        "label": "Screw",
+        "value": "3.5mm, 2.7mm Cortex Locked Screw, 2.7mm, 3.5mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "Standard"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Top-left end of the plate is clipped in the crop (end hole cut off, leaving a notch/spike).",
+    "confidence": "high",
+    "notes": "Screw value printed as '3.5mm , 2.7mm Cortex Locked Screw, 2.7mm, 3.5mm Cortical Screw' (stray space before first comma normalised)."
+  },
+  {
+    "id": "p25_06",
+    "pdf_page": 25,
+    "printed_page": "23",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "06",
+    "name_printed": "DORSAL DISTAL RADIUS T - OBLIQUE LOCKED PLATE",
+    "name": "Dorsal Distal Radius T-Oblique Locked Plate",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "RADIUS BONE",
+    "codes_ss_printed": "S23.DDRTOLPSS",
+    "codes_tit_printed": "S23.DDRTOLPTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Suitable For",
+        "value": "Dorsal Plates For Fractures And Osteotomies Of The Distal Radius"
+      },
+      {
+        "label": "Screw",
+        "value": "2.4mm Cortex Locked Screw, 2.7mm Cortical Screw"
+      },
+      {
+        "label": "Hole",
+        "value": "2.4mm- 3 x 04 Hole To 2.4mm- 3 x 18 Hole"
+      }
+    ],
+    "indications": [],
+    "image_ok": false,
+    "image_notes": "Upper part of the T-head is cut off in the crop (most of the head holes missing); the page shows a full T-head.",
+    "confidence": "high",
+    "notes": "Duplicate of p24_01 (same name, codes S23.DDRTOLPSS / S23.DDRTOLPTT and same specs); product photo differs slightly."
+  }
+]

@@ -1,0 +1,9894 @@
+[
+ {
+  "handle": "humerus-nail-helical-blade-long",
+  "title": "Humerus Nail Helical Blade (Long)",
+  "system": "nail",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p03_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-3-9mm"
+  ]
+ },
+ {
+  "handle": "humerus-nail-helical-blade-short",
+  "title": "Humerus Nail Helical Blade (Short)",
+  "system": "nail",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p03_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-3-9mm"
+  ]
+ },
+ {
+  "handle": "new-gam-nail-pfna-short",
+  "title": "New GAM Nail (PFNA) (Short)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p04_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "new-gam-nail-pfna-long",
+  "title": "New GAM Nail (PFNA) (Long)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p04_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "gam-nail",
+  "title": "GAM Nail",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p05_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-3mm-cannulated-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "universal-femur-nail",
+  "title": "Universal Femur Nail",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p05_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "new-antigrade-femur-nail-long",
+  "title": "New Antigrade Femur Nail (Long)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p06_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-6-3mm-cannulated-solid"
+  ]
+ },
+ {
+  "handle": "new-antigrade-femur-nail-short",
+  "title": "New Antigrade Femur Nail (Short)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p06_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-6-3mm-cannulated-solid"
+  ]
+ },
+ {
+  "handle": "supracondylar-nail",
+  "title": "Supracondylar Nail",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p07_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-6-0mm-cannulated-solid"
+  ]
+ },
+ {
+  "handle": "universal-tibia-nail",
+  "title": "Universal Tibia Nail",
+  "system": "nail",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p07_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-4-0mm"
+  ]
+ },
+ {
+  "handle": "xpert-tibia-nail",
+  "title": "Xpert Tibia Nail",
+  "system": "nail",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p08_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-4-0mm"
+  ]
+ },
+ {
+  "handle": "humerus-multiple-locking-nail",
+  "title": "Humerus Multiple Locking Nail",
+  "system": "nail",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p08_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-3-7mm",
+   "locking-bolt-4-0mm"
+  ]
+ },
+ {
+  "handle": "proximal-humerus-nail",
+  "title": "Proximal Humerus Nail",
+  "system": "nail",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p09_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PHNSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PHNTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-4-0mm",
+   "locking-bolt-3-0mm"
+  ]
+ },
+ {
+  "handle": "elastic-nail-flexible-nail",
+  "title": "Elastic Nail (Flexible Nail)",
+  "system": "nail",
+  "bones": [
+   "humerus",
+   "femur",
+   "tibia"
+  ],
+  "sources": [
+   "p09_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.FNSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.FNTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "compression-humerus-nail-cannulated-solid",
+  "title": "Compression Humerus Nail (Cannulated / Solid)",
+  "system": "nail",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p09_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CHNSSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CHN5TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-4-0mm",
+   "locking-bolt-3-0mm"
+  ]
+ },
+ {
+  "handle": "humerus-nail-cannulated-solid",
+  "title": "Humerus Nail (Cannulated / Solid)",
+  "system": "nail",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p09_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.HN5SSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.HN5STT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-3-7mm",
+   "locking-bolt-3-0mm"
+  ]
+ },
+ {
+  "handle": "humerus-locked-nail-reamed-unreamed",
+  "title": "Humerus Locked Nail (Reamed / Unreamed)",
+  "system": "nail",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p09_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.HLN5SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.HLN5TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-0mm-cannulated-solid",
+   "locking-bolt-3-7mm",
+   "locking-bolt-3-0mm"
+  ]
+ },
+ {
+  "handle": "radius-ulna-nail",
+  "title": "Radius Ulna Nail",
+  "system": "nail",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p10_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RUN1.5SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RUN1.5TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-3-0mm"
+  ]
+ },
+ {
+  "handle": "proximal-femur-nail",
+  "title": "Proximal Femur Nail",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p10_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PFNL&LSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PFNL&LTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "sstn-nail-short-and-long",
+  "title": "SSTN Nail (Short & Long)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p10_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Short"
+    ],
+    "sku": "S23.SSTNS8SS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Long"
+    ],
+    "sku": "S23.SSTNS8SS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Short"
+    ],
+    "sku": "S23.SSTNS8TT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Long"
+    ],
+    "sku": "S23.SSTNS8TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Version",
+    [
+     "Short",
+     "Long"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-0mm-cannulated-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "stfn-nail-short-and-long",
+  "title": "STFN Nail (Short & Long)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p10_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Short"
+    ],
+    "sku": "S23.STFNS8SS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Long"
+    ],
+    "sku": "S23.STFNS8SS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Short"
+    ],
+    "sku": "S23.STFNS8SS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Long"
+    ],
+    "sku": "S23.STFNS8SS"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Version",
+    [
+     "Short",
+     "Long"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-0mm-cannulated-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "easy-universal-femur-nail-cannulated-solid-left-and-right",
+  "title": "Easy Universal Femur Nail (Cannulated / Solid) (Left & Right)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p10_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.EUFNLC8SS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.EUFNRC8SS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.EUFNLC8TT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.EUFNRC8TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-0mm-cannulated-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "new-antigrade-femur-nail-left-and-right-cannulated-solid",
+  "title": "New Antigrade Femur Nail (Left & Right) (Cannulated / Solid)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p11_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.NAFNURL9SS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.NAFNURR9SS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.NAFNURL9TT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.NAFNURR9TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-7-0mm-cannulated",
+   "locking-bolt-7-0mm-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "reconstruction-nail-cannulated-solid-left-and-right",
+  "title": "Reconstruction Nail (Cannulated / Solid) (Left & Right)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p11_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.RNSLC9SS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.RNSLC9SS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.RNSLC9TT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.RNSLC9TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-0mm-cannulated-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "universal-femur-nail-cannulated-solid",
+  "title": "Universal Femur Nail (Cannulated / Solid)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p11_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.UFN8SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.UFN8TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "k-nail",
+  "title": "K-Nail",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p11_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.KN6SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.KN6TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-0mm-cannulated-solid",
+   "locking-bolt-7-0mm-cannulated",
+   "locking-bolt-7-0mm-solid"
+  ]
+ },
+ {
+  "handle": "retrograde-femur-nail-cannulated-solid",
+  "title": "Retrograde Femur Nail (Cannulated / Solid)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p11_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RGFN8SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RGFN8TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-0mm-cannulated-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "supracondylar-nail-imsc-nail",
+  "title": "Supracondylar Nail (IMSC Nail)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p12_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.IMSCN8SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.IMSCN8TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-0mm-cannulated-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "supracondylar-nail-dimsc-nail",
+  "title": "Supracondylar Nail (DIMSC Nail)",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p12_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DIMSCN8SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DIMSCN8TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-6-0mm-cannulated-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "dimsc-locked-nail",
+  "title": "DIMSC Locked Nail",
+  "system": "nail",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p12_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "STFNSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "STFNTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-7-0mm-cannulated",
+   "locking-bolt-7-0mm-solid",
+   "locking-bolt-5-0mm"
+  ]
+ },
+ {
+  "handle": "xpert-tibia-nail-cannulated-solid",
+  "title": "Xpert Tibia Nail (Cannulated / Solid)",
+  "system": "nail",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p12_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.XTNC7SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.XTNC7TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-4-0mm",
+   "locking-bolt-3-7mm",
+   "locking-bolt-3-0mm"
+  ]
+ },
+ {
+  "handle": "universal-tibia-nail-cannulated-solid",
+  "title": "Universal Tibia Nail (Cannulated / Solid)",
+  "system": "nail",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p12_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.UTNC10SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.UTNC10TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "locking-bolt-5-0mm",
+   "locking-bolt-4-0mm"
+  ]
+ },
+ {
+  "handle": "interlocking-nail-cap",
+  "title": "Interlocking Nail Cap",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p13_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.ILNCSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.ILNCTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-bolt-3-0mm",
+  "title": "Locking Bolt - 3.0mm",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p13_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LB3SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LB3TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-bolt-3-7mm",
+  "title": "Locking Bolt - 3.7mm",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p13_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LB3.7SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LB3.7TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-bolt-3-9mm",
+  "title": "Locking Bolt - 3.9mm",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p13_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LB3.9SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LB3.9TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-bolt-4-0mm",
+  "title": "Locking Bolt - 4.0mm",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p13_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LB4SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LB4TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-bolt-5-0mm",
+  "title": "Locking Bolt - 5.0mm",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p14_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LB5SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LB5TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-bolt-6-0mm-cannulated-solid",
+  "title": "Locking Bolt - 6.0mm (Cannulated / Solid)",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p14_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LBC6SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LBC6TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-bolt-6-3mm-cannulated-solid",
+  "title": "Locking Bolt - 6.3mm (Cannulated / Solid)",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p14_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LBC6.3SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LBC6.3TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-bolt-7-0mm-cannulated",
+  "title": "Locking Bolt - 7.0mm (Cannulated)",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p14_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LBC7SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LBC7TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-bolt-7-0mm-solid",
+  "title": "Locking Bolt - 7.0mm (Solid)",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p14_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LBC7SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LBC7TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "gam-nail-bolt-interlocking-bolts-and-nail-caps",
+  "title": "GAM Nail Bolt – Interlocking Bolts & Nail Caps",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p15_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.GNBSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.GNBTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "helical-blade-locking-bolt",
+  "title": "Helical Blade Locking Bolt",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p15_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.HBLB4SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.HBLB4TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "nail-cap-for-gam-nail",
+  "title": "Nail Cap For GAM Nail",
+  "system": "bolt",
+  "bones": [],
+  "sources": [
+   "p15_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.NCGNSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.NCGNSTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "gam-nail-bolt-femoral-neck-system",
+  "title": "GAM Nail Bolt – Femoral Neck System",
+  "system": "neck",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p16_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.GNBSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.GNBTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "locking-screw-femoral-neck-system",
+  "title": "Locking Screw (Femoral Neck System)",
+  "system": "neck",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p16_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LBSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LBTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "antirotational-screw-femoral-neck-system",
+  "title": "Antirotational Screw (Femoral Neck System)",
+  "system": "neck",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p16_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.HBLSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.HBLTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "bolt-femoral-neck-system",
+  "title": "Bolt (Femoral Neck System)",
+  "system": "neck",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p16_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LBOLTSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LBOLTTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "femoral-neck-locked-plate-femoral-neck-system",
+  "title": "Femoral Neck Locked Plate (Femoral Neck System)",
+  "system": "neck",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p16_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.NPLSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.NPLTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "clavicle-locked-plate-left-and-right",
+  "title": "Clavicle Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "clavicle"
+  ],
+  "sources": [
+   "p17_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.CLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.CLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.CLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.CLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "clavicle-hook-locked-plate-left-and-right",
+  "title": "Clavicle Hook Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "clavicle"
+  ],
+  "sources": [
+   "p17_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.CHLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.CHLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.CHLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.CHLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping",
+   "cortex-locked-screw-3-0mm-solid"
+  ]
+ },
+ {
+  "handle": "clavicle-superior-anterior-distal-locked-plate-left-and-right",
+  "title": "Clavicle Superior Anterior Distal Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "clavicle"
+  ],
+  "sources": [
+   "p17_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.CSADLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.CSADLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.CSADLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.CSADLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "clavicle-superior-anterior-medial-lateral-locked-plate-left-and-right",
+  "title": "Clavicle Superior Anterior Medial Lateral Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "clavicle"
+  ],
+  "sources": [
+   "p17_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.CSAMLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.CSAMLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.CSAMLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.CSAMLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "clavicle-anatomical-locked-plate-left-and-right",
+  "title": "Clavicle Anatomical Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "clavicle"
+  ],
+  "sources": [
+   "p17_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.CALPNLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.CALPNRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.CALPNLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.CALPNRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "proximal-humerus-locked-plate",
+  "title": "Proximal Humerus Locked Plate",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p18_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PHLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PHLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "low-profile-proximal-humerus-locked-plate-lpphp",
+  "title": "Low Profile Proximal Humerus Locked Plate (LPPHP)",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p18_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LPPHPLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LPPHPLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "anatomical-proximal-humerus-locked-plate-left-and-right",
+  "title": "Anatomical Proximal Humerus Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p18_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.APHLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.APHLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.APHLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "proximal-humerus-multiple-locked-plate",
+  "title": "Proximal Humerus Multiple Locked Plate",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p18_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PHMLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PHMLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "cloverleaf-locked-plate",
+  "title": "Cloverleaf Locked Plate",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p18_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dynamic-compression-locked-plate-dcp-narrow",
+  "title": "Dynamic Compression Locked Plate (DCP) Narrow",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p19_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DCPLPNSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DCPLPNTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "anatomical-distal-humerus-locked-plate-left-and-right",
+  "title": "Anatomical Distal Humerus Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p19_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.ADHLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.ADHLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.ADHLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.ADHLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-3-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "lateral-posterior-distal-humerus-locked-plate-left-and-right",
+  "title": "Lateral Posterior Distal Humerus Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p19_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.LPDHPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.LPDHLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.LPDHPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.LPDHLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-3-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "distal-medial-humerus-locked-plate-left-and-right",
+  "title": "Distal Medial Humerus Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p19_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DMHLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "DMHLPRTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DMHLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DMHLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-3-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "distal-humerus-extra-articular-locked-plate-left-and-right",
+  "title": "Distal Humerus Extra Articular Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p19_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.EADHLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.EADHLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.EADHLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.EADHLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "3-5mm-y-locked-plate",
+  "title": "3.5mm Y Locked Plate",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p20_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.YLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.YLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "reconstruction-locked-plate-3-5mm-dc-and-round-hole",
+  "title": "Reconstruction Locked Plate 3.5mm (DC & Round Hole)",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p20_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RLPSDCHSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RLPSDCHTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "reconstruction-locked-plate-4-5mm-dc-and-round-hole",
+  "title": "Reconstruction Locked Plate 4.5mm (DC & Round Hole)",
+  "system": "locked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p20_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RLPLDCHSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RLPLDCHTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "olecranon-anatomical-locked-plate",
+  "title": "Olecranon Anatomical Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p20_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.OALPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.OALPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.OALPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.OALPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-3-5mm-solid"
+  ]
+ },
+ {
+  "handle": "olecranon-locked-plate",
+  "title": "Olecranon Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p20_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.OLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.OLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.OLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.OLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "proximal-radius-locked-plate",
+  "title": "Proximal Radius Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p21_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.PRLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.PRLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.PRLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.PRLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-2-7mm-solid"
+  ]
+ },
+ {
+  "handle": "1-3rd-tubular-locked-plate",
+  "title": "1.3rd Tubular Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p21_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.1/3TLPLSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.1/3TLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "semi-tubular-locked-plate",
+  "title": "Semi Tubular Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p21_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.STLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.STLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-3-5mm-solid"
+  ]
+ },
+ {
+  "handle": "dynamic-compression-locked-plate-dcp-small",
+  "title": "Dynamic Compression Locked Plate (DCP) Small",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p21_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DCPLPSSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DCPLPSTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "radius-head-neck-locked-plate",
+  "title": "Radius Head Neck Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p21_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RHNLPLSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RHNLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "radial-head-rim-locked-plate",
+  "title": "Radial Head Rim Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p22_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RHRLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RHRLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "distal-radius-locked-plate",
+  "title": "Distal Radius Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p22_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DRLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DRLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-3-5mm-solid"
+  ]
+ },
+ {
+  "handle": "distal-radius-anatomical-locked-plate-left-and-right",
+  "title": "Distal Radius Anatomical Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p22_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DRALPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DRALPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DRALPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DRALPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-2-7mm-solid",
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "t-oblique-locked-plate-left-and-right",
+  "title": "T-Oblique Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p22_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.TOLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.TOLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.TOLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.TOLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-3-5mm-solid"
+  ]
+ },
+ {
+  "handle": "distal-ulna-locked-plate",
+  "title": "Distal Ulna Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p22_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DULPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DULPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "2-4mm-variable-angle-plate",
+  "title": "2.4mm Variable Angle Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p23_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.VAPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.VAPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "variable-angle-volar-articular-distal-radius-locked-plate",
+  "title": "Variable Angle Volar Articular Distal Radius Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p23_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.VAVADRLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.VAVADRLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-2-7mm-solid"
+  ]
+ },
+ {
+  "handle": "variable-angle-connecting-distal-radius-locked-plate",
+  "title": "Variable Angle Connecting Distal Radius Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p23_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CDRLVASS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CDRLVATT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dorsal-distal-radius-t-locked-plate",
+  "title": "Dorsal Distal Radius T-Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p23_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DDRTLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DDRTLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "dorsal-distal-radius-straight-locked-plate",
+  "title": "Dorsal Distal Radius Straight Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p23_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DDRSLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DDRSLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dorsal-distal-radius-t-oblique-locked-plate",
+  "title": "Dorsal Distal Radius T-Oblique Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p24_01",
+   "p25_06"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DDRTOLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DDRTOLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dorsal-distal-radius-oblique-l-locked-plate",
+  "title": "Dorsal Distal Radius Oblique L-Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p24_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DDROLLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DDROLLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DDROLLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DDROLLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dorsal-distal-radius-right-angled-l-locked-plate",
+  "title": "Dorsal Distal Radius Right Angled L-Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p24_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DDRRALLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DDRRALLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DDRRALLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DDRRALLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dorsal-distal-radius-l-locked-plate-left-and-right",
+  "title": "Dorsal Distal Radius L-Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p24_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DDRLLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DDRLLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DDRLLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DDRLLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "volar-juxta-articular-standard-locked-plate",
+  "title": "Volar Juxta Articular Standard Locked Plate",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p24_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DDRSLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DDRSLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "volar-extra-articular-standard-locked-plate-left-and-right",
+  "title": "Volar Extra Articular Standard Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p25_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.VEASLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.VEASLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "round-locked-plate",
+  "title": "Round Locked Plate",
+  "system": "locked",
+  "bones": [
+   "wrist-carpal"
+  ],
+  "sources": [
+   "p25_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-2-7mm-solid"
+  ]
+ },
+ {
+  "handle": "wrist-anatomical-fusion-locked-plate",
+  "title": "Wrist Anatomical Fusion Locked Plate",
+  "system": "locked",
+  "bones": [
+   "wrist-carpal"
+  ],
+  "sources": [
+   "p25_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.WAFLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.WAFLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-2-7mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "wrist-straight-fusion-locked-plate",
+  "title": "Wrist Straight Fusion Locked Plate",
+  "system": "locked",
+  "bones": [
+   "wrist-carpal"
+  ],
+  "sources": [
+   "p25_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.WSFLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.WSFLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-2-7mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "wrist-curved-fusion-locked-plate",
+  "title": "Wrist Curved Fusion Locked Plate",
+  "system": "locked",
+  "bones": [
+   "wrist-carpal"
+  ],
+  "sources": [
+   "p25_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.WCFLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.WCFLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-2-7mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "pelvic-flex-locked-plate",
+  "title": "Pelvic Flex Locked Plate",
+  "system": "locked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p26_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PFLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PFLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "pelvic-curved-locked-plate",
+  "title": "Pelvic Curved Locked Plate",
+  "system": "locked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p26_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PCLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PCLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "pelvic-straight-locked-plate",
+  "title": "Pelvic Straight Locked Plate",
+  "system": "locked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p26_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PSTLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PSTLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "pelvic-symphysis-locked-plate",
+  "title": "Pelvic Symphysis Locked Plate",
+  "system": "locked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p26_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PSLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PSLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "acetabular-surface-plate-locked-plating-system",
+  "title": "Acetabular Surface Plate – Locked Plating System",
+  "system": "locked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p26_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.ASPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.ASPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "proximal-femur-locked-plate-left-and-right",
+  "title": "Proximal Femur Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p27_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.PFLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.PFLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.PFLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.PFLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "dhs-locked-plate-long-barrel-and-short-barrel",
+  "title": "DHS Locked Plate (Long Barrel & Short Barrel)",
+  "system": "locked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p27_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Long Barrel"
+    ],
+    "sku": "DHSPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Short Barrel"
+    ],
+    "sku": "DHSPLSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Long Barrel"
+    ],
+    "sku": "DHSLOPTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Short Barrel"
+    ],
+    "sku": "DHSLOPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Version",
+    [
+     "Long Barrel",
+     "Short Barrel"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "trochanteric-femur-locked-plate-left-and-right",
+  "title": "Trochanteric Femur Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p27_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.TFLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.TFLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.TFLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.TFLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid",
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "trochanteric-support-locked-plate",
+  "title": "Trochanteric Support Locked Plate",
+  "system": "locked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p27_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.TSLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.TSLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "femoral-condylar-buttress-locked-plate-left-and-right",
+  "title": "Femoral Condylar Buttress Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p27_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.FCBLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.FCBLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.FCBLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.FCBLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "dynamical-compression-locked-plate-dcp-broad",
+  "title": "Dynamical Compression Locked Plate (DCP) Broad",
+  "system": "locked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p28_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DCPLPBSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DCPLPBTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "distal-femur-locked-plate-left-and-right",
+  "title": "Distal Femur Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p28_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DFLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DFLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DFLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DFLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "d-c-s-locked-plate-95-degree",
+  "title": "D.C.S Locked Plate 95°",
+  "system": "locked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p28_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DCSLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DCSLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "distal-femur-ostotomy-locked-plate",
+  "title": "Distal Femur Ostotomy Locked Plate",
+  "system": "locked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p28_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DFOLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DFOLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "low-profile-proximal-lateral-tibia-locked-plate-left-and-right",
+  "title": "Low Profile Proximal Lateral Tibia Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p28_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.LPPLTLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.LPPLTLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.LPPLTLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.LPPLTLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping",
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "lateral-tibia-head-buttress-locked-plate-left-and-right",
+  "title": "Lateral Tibia Head Buttress Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p29_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.LTHBLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.LTHBLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.LTHBLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.LTHBLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread"
+  ]
+ },
+ {
+  "handle": "proximal-medial-tibia-locked-plate-left-and-right",
+  "title": "Proximal Medial Tibia Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p29_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.PMTBLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.PMTBLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.PMTBLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.PMTBLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "posterior-medial-proximal-tibia-locked-plate",
+  "title": "Posterior Medial Proximal Tibia Locked Plate",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p29_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PMPTLPLSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PMPTLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "t-locked-plate",
+  "title": "T-Locked Plate",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p29_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.TLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.TLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "t-buttress-locked-plate",
+  "title": "T-Buttress Locked Plate",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p29_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.TBLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.TBLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "l-locked-plate-left-and-right",
+  "title": "L-Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p30_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.LLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.LLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.LLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.LLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "l-buttress-locked-plate-left-and-right",
+  "title": "L-Buttress Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p30_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.LBLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.LBLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.LBLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.LBLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "distal-tibia-anatomical-locked-plate-left-and-right",
+  "title": "Distal Tibia Anatomical Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p30_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DTALPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DTALPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DTALPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DTALPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "distal-medial-tibia-locked-plate",
+  "title": "Distal Medial Tibia Locked Plate",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p30_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DMTLPLSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DMTLPLTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "antero-lateral-distal-tibia-locked-plate",
+  "title": "Antero Lateral Distal Tibia Locked Plate",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p30_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DTALPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DTALPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DTALPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DTALPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "pilon-locked-plate",
+  "title": "Pilon Locked Plate",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p31_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-3-0mm-solid"
+  ]
+ },
+ {
+  "handle": "distal-medial-tibia-multiple-locked-plate-left-and-right",
+  "title": "Distal Medial Tibia Multiple Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p31_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DMTMLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DMTMLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DMTMLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DMTMLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-3-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "tibia-ostotomy-locked-plate",
+  "title": "Tibia Ostotomy Locked Plate",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p31_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.TOLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.TOLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "tibia-distal-low-band-locked-plate",
+  "title": "Tibia Distal Low Band Locked Plate",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p31_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.TDLBLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.TDLBLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-3-5mm-solid"
+  ]
+ },
+ {
+  "handle": "proximal-tibia-osteotomy-locked-plate",
+  "title": "Proximal Tibia Osteotomy Locked Plate",
+  "system": "locked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p31_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PTOLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PTOLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "fibula-lateral-distal-locked-plate-left-and-right",
+  "title": "Fibula Lateral Distal Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "fibula"
+  ],
+  "sources": [
+   "p32_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.FLDPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.FLDPLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.FLDPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.FLDPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-3-0mm-solid"
+  ]
+ },
+ {
+  "handle": "distal-lateral-fibula-multiple-locked-plate-left-and-right",
+  "title": "Distal Lateral Fibula Multiple Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "fibula"
+  ],
+  "sources": [
+   "p32_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DLFMLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DLFMLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": ""
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-3-0mm-solid",
+   "cortex-locked-screw-3-5mm-solid"
+  ]
+ },
+ {
+  "handle": "fibula-posterolateral-locked-plate-left-and-right",
+  "title": "Fibula Posterolateral Locked Plate (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "fibula"
+  ],
+  "sources": [
+   "p32_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.FPLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.FPLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.FPLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.FPLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortex-locked-screw-3-0mm-solid"
+  ]
+ },
+ {
+  "handle": "3d-locked-plate-foot-plate",
+  "title": "3D Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "foot"
+  ],
+  "sources": [
+   "p32_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.3DLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.3DLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "broad-straight-locked-plate-foot-plate",
+  "title": "Broad Straight Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "foot"
+  ],
+  "sources": [
+   "p32_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.BSLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.BSLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "h-locked-plate-foot-plate",
+  "title": "H-Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "foot"
+  ],
+  "sources": [
+   "p33_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.H-LPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.H-LPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "curved-locked-plate-foot-plate",
+  "title": "Curved Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "foot"
+  ],
+  "sources": [
+   "p33_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-3-0mm-solid",
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "l-locked-plate-foot-plate-left-and-right",
+  "title": "L-Locked Plate (Foot Plate) (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "foot"
+  ],
+  "sources": [
+   "p33_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.L-LPSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.L-LPSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.L-LPTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.L-LPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "oblique-t-locked-plate-foot-plate-left-and-right",
+  "title": "Oblique T-Locked Plate (Foot Plate) (Left & Right)",
+  "system": "locked",
+  "bones": [
+   "foot"
+  ],
+  "sources": [
+   "p33_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.OTPRFPSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.OTPRFPSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.OTPRFPTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.OTPRFPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "rectangular-locked-plate-foot-plate",
+  "title": "Rectangular Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "foot"
+  ],
+  "sources": [
+   "p33_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RLPFPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RLPFPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-plate-5-0mm-solid"
+  ]
+ },
+ {
+  "handle": "t-locked-plate-foot-plate",
+  "title": "T-Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "foot"
+  ],
+  "sources": [
+   "p34_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "OT-LPTT"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "OT-LPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "x-curve-plate-foot-plate",
+  "title": "X-Curve Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "foot"
+  ],
+  "sources": [
+   "p34_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.XCPFPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.XCPFPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "calcaneum-locked-plate",
+  "title": "Calcaneum Locked Plate",
+  "system": "locked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p34_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "calcaneus-locked-plate-foot-plate",
+  "title": "Calcaneus Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p34_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CMLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CMLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "calcaneus-standard-locked-plate-foot-plate",
+  "title": "Calcaneus Standard Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p34_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CSLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CSLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "r-type-calcaneum-locked-plate",
+  "title": "R Type Calcaneum Locked Plate",
+  "system": "locked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p35_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RTCLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RTCLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "p-type-calcaneum-locked-plate",
+  "title": "P Type Calcaneum Locked Plate",
+  "system": "locked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p35_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PTCLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PTCLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "d-type-calcaneum-locked-plate-foot-plate",
+  "title": "D Type Calcaneum Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p35_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DTCLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DTCLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortex-locked-screw-4-0mm-solid"
+  ]
+ },
+ {
+  "handle": "calc-locked-plate-foot-plate",
+  "title": "Calc Locked Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p35_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CLPFPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CLPFPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "calcaneum-y-plate-foot-plate",
+  "title": "Calcaneum Y Plate (Foot Plate)",
+  "system": "locked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p35_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.YCLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.YCLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "clavicle-rc-plate",
+  "title": "Clavicle RC Plate",
+  "system": "nonlocked",
+  "bones": [
+   "clavicle"
+  ],
+  "sources": [
+   "p36_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "CRPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "CRPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "clavicle-hook-plate-left-and-right",
+  "title": "Clavicle Hook Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "clavicle"
+  ],
+  "sources": [
+   "p36_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.CHPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.CHPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.CHPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.CHPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "anatomical-proximal-humerus-plate-left-and-right",
+  "title": "Anatomical Proximal Humerus Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p36_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.APHPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.APHPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.APHPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.APHPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "cloverleaf-plate",
+  "title": "Cloverleaf Plate",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p36_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CLPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CLPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "proximal-humerus-plate-left-and-right",
+  "title": "Proximal Humerus Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p36_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.PHPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.PHPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.PHPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.PHPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "spoon-plate",
+  "title": "Spoon Plate",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p37_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.SPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.SPPT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "low-contact-dynamic-compression-plate-lc-dcp-narrow",
+  "title": "Low Contact Dynamic Compression Plate (LC-DCP) Narrow",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p37_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LCDCPNSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LCDCPNSS"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dynamic-compression-plate-dcp-narrow",
+  "title": "Dynamic Compression Plate (DCP) Narrow",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p37_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DCPNSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DCPNSS"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "distal-medial-humerus-plate-left-and-right",
+  "title": "Distal Medial Humerus Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p37_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DMHPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DMHPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DMHPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DMHPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "y-plate",
+  "title": "Y-Plate",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p37_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.YPLSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.YPLTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "humerus-y-plate-left-and-right",
+  "title": "Humerus Y Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p38_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.HYPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.HYPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.HYPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.HYPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "lateral-posterior-distal-humerus-plate-left-and-right",
+  "title": "Lateral Posterior Distal Humerus Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p38_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.LPDPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.LPDPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.LPDPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.LPDPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "distal-humerus-double-columns-medial-plate-dc-hole-round-hole",
+  "title": "Distal Humerus Double Columns Medial Plate (DC Hole) (Round Hole)",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p38_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DHDCMPDCHLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DHDCMPDCHRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DHDCMPDCHLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DHDCMPDCHETT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping",
+   "cancellous-screw-4-0mm-half-thread-full-thread"
+  ]
+ },
+ {
+  "handle": "distal-humerus-double-columns-lateral-plate-round-hole-dc-hole",
+  "title": "Distal Humerus Double Columns Lateral Plate (Round Hole) (DC Hole)",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p38_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DHDCMPRHLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DHDCMPRHRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DHDCMPRHLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DHDCMPRHRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping",
+   "cancellous-screw-4-0mm-half-thread-full-thread"
+  ]
+ },
+ {
+  "handle": "reconstruction-plate-4-5mm-dc-hole-and-round-hole",
+  "title": "Reconstruction Plate (4.5mm) (DC Hole & Round Hole)",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p38_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RPSDCHSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RPSDCHTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "reconstruction-plate-3-5mm-dc-hole-and-round-hole",
+  "title": "Reconstruction Plate (3.5mm) (DC Hole & Round Hole)",
+  "system": "nonlocked",
+  "bones": [
+   "humerus"
+  ],
+  "sources": [
+   "p39_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.RPSDCHSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.RPSDCHTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "olecranon-plate",
+  "title": "Olecranon Plate",
+  "system": "nonlocked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p39_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.OPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.OPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping",
+   "cancellous-screw-4-0mm-half-thread-full-thread"
+  ]
+ },
+ {
+  "handle": "dynamic-compression-plate-dcp-small",
+  "title": "Dynamic Compression Plate (DCP) Small",
+  "system": "nonlocked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p39_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DCPSSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DCPSTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "low-contact-dynamic-compression-plate-lc-dcp-small",
+  "title": "Low Contact Dynamic Compression Plate (LC-DCP) Small",
+  "system": "nonlocked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p39_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LCDCPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LCDCPSS"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "one-third-tubular-plate",
+  "title": "1/3rd Tubular Plate",
+  "system": "nonlocked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p39_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.OTPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.OTPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dcp-2-7mm-mini-plate",
+  "title": "DCP 2.7mm Mini Plate",
+  "system": "nonlocked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p40_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DCP2.7MPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DCP2.7MPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-2-7mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "small-bone-plate",
+  "title": "Small Bone Plate",
+  "system": "nonlocked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p40_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.SBPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.SBPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "small-t-plate",
+  "title": "Small T-Plate",
+  "system": "nonlocked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p40_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.ST-PSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.ST-PTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "oblique-t-plate-left-and-right",
+  "title": "Oblique T-Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p40_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.OTPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.OTPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.OTPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.OTPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "small-l-plate-left-and-right",
+  "title": "Small L-Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "radius-ulna"
+  ],
+  "sources": [
+   "p40_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.SLPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.SLPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.SLPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.SLPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "trochanter-plate",
+  "title": "Trochanter Plate",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p41_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.TPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.TPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "trochanteric-stebilizing-plate",
+  "title": "Trochanteric Stebilizing Plate",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p41_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.TSPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.TSPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "angled-blade-plate-any-size-d-c-hole",
+  "title": "Angled Blade Plate (Any Size) D.C. Hole",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p41_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.ABP3.5SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.ABP3.5TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "cobra-plate",
+  "title": "Cobra Plate",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p41_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.ABPDCHSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.ABPDCHTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping",
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread"
+  ]
+ },
+ {
+  "handle": "dhs-plate-l-b-d-c-h-and-r-h",
+  "title": "DHS Plate (L/B, D.C/H & R/H)",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p41_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.SSDHSPLBSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.SSDHSPLBTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dhs-plate-s-b-d-c-h-and-r-h",
+  "title": "DHS Plate (S/B, D.C/H & R/H)",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p42_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.SSDHSPBSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.SSDHSPBTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "condylar-plate-95-degree-with-blade",
+  "title": "Condylar Plate (95°) With Blade",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p42_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "3-5mm-angle-blade",
+  "title": "3.5mm Angle Blade",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p42_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.ABP3.5SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.ABP3.5SS"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dhs-plate-95-degree-r-h-d-c-h",
+  "title": "DHS Plate 95° (R/H, D.C/H)",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p42_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DHSSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DHSTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "dynamic-compression-plate-dcp-broad",
+  "title": "Dynamic Compression Plate (DCP) Broad",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p42_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DCPBSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DCPBTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "low-contact-dynamic-compression-plate-lc-dcp-broad",
+  "title": "Low Contact Dynamic Compression Plate (LC-DCP) Broad",
+  "system": "nonlocked",
+  "bones": [
+   "femur",
+   "tibia"
+  ],
+  "sources": [
+   "p43_01",
+   "p44_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LCDCPBSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LCDCPBTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "femoral-condylar-buttress-plate-left-and-right",
+  "title": "Femoral Condylar Buttress Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p43_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.FCBPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.FCBPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.FCBPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.FCBPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "anatomical-distal-femur-plate-left-and-right",
+  "title": "Anatomical Distal Femur Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p43_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.ADFPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.ADFPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.ADFPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.ADFPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "distal-femur-plate-left-and-right",
+  "title": "Distal Femur Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "femur"
+  ],
+  "sources": [
+   "p43_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DFPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DFPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DFPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DFPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "anatomical-proximal-medial-plate-left-and-right",
+  "title": "Anatomical Proximal Medial Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p43_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.APMTPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": ""
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.APMTPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "anatomical-proximal-lateral-tibial-plate-left-and-right",
+  "title": "Anatomical Proximal Lateral Tibial Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p44_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.APLTPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.APLTPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.APLTPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.APLTPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "t-plate-left-and-right",
+  "title": "T-Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p44_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.TPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.TPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.TPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.TPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "t-buttress-plate-left-and-right",
+  "title": "T-Buttress Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p44_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.TBPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.TBPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.TBPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.TBPLiTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "lateral-tibia-head-buttress-plate-left-and-right",
+  "title": "Lateral Tibia Head Buttress Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p44_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.LTHBPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.LTHBPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.LTHBPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.LTHBPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping",
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread"
+  ]
+ },
+ {
+  "handle": "l-plate-left-and-right",
+  "title": "L-Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p45_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.LPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.LPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.LPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.LPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "l-buttress-plate-left-and-right",
+  "title": "L-Buttress Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p45_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.LBPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.LBPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.LBPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.LBPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "pilon-plate",
+  "title": "Pilon Plate",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p45_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "distal-tibia-anatomical-plate-left-and-right",
+  "title": "Distal Tibia Anatomical Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p45_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.DTAPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.DTAPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.DTAPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.DTAPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+   "cortical-screw-4-5mm-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "eight-plate",
+  "title": "Eight Plate",
+  "system": "nonlocked",
+  "bones": [
+   "tibia"
+  ],
+  "sources": [
+   "p45_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.EPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.EPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "pelvic-symphysis-plate",
+  "title": "Pelvic Symphysis Plate",
+  "system": "nonlocked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p46_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PSPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PSPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "pelvic-flex-plate",
+  "title": "Pelvic Flex Plate",
+  "system": "nonlocked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p46_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PFPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PFPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread"
+  ]
+ },
+ {
+  "handle": "pelvic-curved-plate",
+  "title": "Pelvic Curved Plate",
+  "system": "nonlocked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p46_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PCPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PCPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread"
+  ]
+ },
+ {
+  "handle": "pelvic-straight-plate",
+  "title": "Pelvic Straight Plate",
+  "system": "nonlocked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p46_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.PSTPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.PSTPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread"
+  ]
+ },
+ {
+  "handle": "pelvic-j-plate",
+  "title": "Pelvic J Plate",
+  "system": "nonlocked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p46_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.PCJPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.PCJPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.PCJPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.PCJPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "acetabular-surface-plate-non-locked-plating-system",
+  "title": "Acetabular Surface Plate – Non-Locked Plating System",
+  "system": "nonlocked",
+  "bones": [
+   "pelvis-acetabulum"
+  ],
+  "sources": [
+   "p47_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.ASPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.ASPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "fibula-lateral-distal-plate-left-and-right",
+  "title": "Fibula Lateral Distal Plate (Left & Right)",
+  "system": "nonlocked",
+  "bones": [
+   "fibula"
+  ],
+  "sources": [
+   "p47_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel",
+     "Left"
+    ],
+    "sku": "S23.FLDPLSS"
+   },
+   {
+    "values": [
+     "Stainless Steel",
+     "Right"
+    ],
+    "sku": "S23.FLDPRSS"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Left"
+    ],
+    "sku": "S23.FLDPLTT"
+   },
+   {
+    "values": [
+     "Titanium",
+     "Right"
+    ],
+    "sku": "S23.FLDPRTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ],
+   [
+    "Side",
+    [
+     "Left",
+     "Right"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "calcaneum-plate",
+  "title": "Calcaneum Plate",
+  "system": "nonlocked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p47_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping"
+  ]
+ },
+ {
+  "handle": "wave-plate",
+  "title": "Wave Plate",
+  "system": "nonlocked",
+  "bones": [
+   "calcaneum"
+  ],
+  "sources": [
+   "p47_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.WPSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.WPTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": [
+   "cancellous-screw-4-0mm-half-thread-full-thread",
+   "cannulated-cancellous-screw-4-0mm"
+  ]
+ },
+ {
+  "handle": "cancellous-locked-screw-3-0mm-solid",
+  "title": "Cancellous Locked Screw 3.0mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p48_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.3.OCLSHDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.3.OCLSHDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cortex-locked-screw-3-0mm-solid",
+  "title": "Cortex Locked Screw 3.0mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p48_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.3.COLSHDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.3.COLSHDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cortex-locked-screw-3-5mm-solid",
+  "title": "Cortex Locked Screw 3.5mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p48_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.3.5COLSHDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.3.5COLSHDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cancellous-locked-screw-2-7mm-solid",
+  "title": "Cancellous Locked Screw 2.7mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p48_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.2.7CLSHDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.2.7CLSHDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cortex-locked-screw-2-7mm-solid",
+  "title": "Cortex Locked Screw 2.7mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p48_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.2.7COLSHDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.2.7COLSHDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "mounting-block",
+  "title": "Mounting Block",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p49_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.MBSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.MBTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cancellous-locked-screw-6-5mm-cannulated-and-solid",
+  "title": "Cancellous Locked Screw 6.5mm (Cannulated And Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p49_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.6.5CLS16THDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.6.5CLS16THDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cancellous-locked-screw-5-0mm-solid",
+  "title": "Cancellous Locked Screw 5.0mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p49_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.5CLSHDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.5CLSHDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cortex-locked-plate-5-0mm-solid",
+  "title": "Cortex Locked Plate 5.0mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p49_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.5COLSSDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.5COLSSDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cortex-locked-screw-4-0mm-solid",
+  "title": "Cortex Locked Screw 4.0mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p49_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.4COLSHDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.4COLSHDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cancellous-locked-screw-4-0mm-solid",
+  "title": "Cancellous Locked Screw 4.0mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p50_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.4CLSHDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.4CLSHDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cancellous-locked-screw-3-5mm-solid",
+  "title": "Cancellous Locked Screw 3.5mm (Solid)",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p50_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.3.5CLSHDSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.3.5CLSHDTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "spacer-locked-screw",
+  "title": "Spacer Locked Screw",
+  "system": "lscrew",
+  "bones": [],
+  "sources": [
+   "p50_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.6.5SLSSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.6.5SLSTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cortical-screw-2-0mm",
+  "title": "Cortical Screw 2.0mm",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p50_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CS2.0SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CS2.0TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cortical-screw-2-7mm-non-self-tapping-self-tapping",
+  "title": "Cortical Screw 2.7mm (Non Self Tapping) (Self Tapping)",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p50_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CS2.7NSTSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CS2.7NSTTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cortical-screw-3-5mm-20-tpi-non-self-tapping-self-tapping",
+  "title": "Cortical Screw 3.5mm (20 TPI) (Non Self Tapping) (Self Tapping)",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p51_01",
+   "p52_06"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.3.5CSNSTSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.3.5CSNSTTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cortical-screw-4-5mm-non-self-tapping-self-tapping",
+  "title": "Cortical Screw 4.5mm (Non Self Tapping) (Self Tapping)",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p51_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.CS4.5NSTSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.CS4.5NSTTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cancellous-screw-4-0mm-half-thread-full-thread",
+  "title": "Cancellous Screw 4.0mm (Half Thread, Full Thread)",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p51_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.4CCSHTSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.4CCSHTTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cancellous-screw-6-5mm-16mm-32mm-full-thread",
+  "title": "Cancellous Screw 6.5mm (16mm, 32mm, Full Thread)",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p51_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.6.5CCS16TSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.6.5CCS16TTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "malleolar-screw-4-5mm",
+  "title": "Malleolar Screw 4.5mm",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p51_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.MS4.5SS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.MS4.5TT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "dynamic-compression-screw-dhs-compression-screw",
+  "title": "Dynamic Compression Screw (DHS Compression Screw)",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p52_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.DCsorDHSSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.DCsorDHSTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "lag-screw",
+  "title": "Lag Screw",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p52_02"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.LSSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.LSTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cannulated-cancellous-screw-4-0mm",
+  "title": "Cannulated Cancellous Screw 4.0mm",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p52_03"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.4CCSSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.4CCSTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "washer",
+  "title": "Washer",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p52_04"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.WSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.WTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cannulated-cancellous-screw-5-0mm",
+  "title": "Cannulated Cancellous Screw 5.0mm",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p52_05"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.5CCSHTSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.5CCSHTTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ },
+ {
+  "handle": "cannulated-cancellous-screw-6-5mm",
+  "title": "Cannulated Cancellous Screw 6.5mm",
+  "system": "nlscrew",
+  "bones": [],
+  "sources": [
+   "p53_01"
+  ],
+  "variants": [
+   {
+    "values": [
+     "Stainless Steel"
+    ],
+    "sku": "S23.6.5CCS16TSS"
+   },
+   {
+    "values": [
+     "Titanium"
+    ],
+    "sku": "S23.6.5CCS16TTT"
+   }
+  ],
+  "options": [
+   [
+    "Material",
+    [
+     "Stainless Steel",
+     "Titanium"
+    ]
+   ]
+  ],
+  "related": []
+ }
+]

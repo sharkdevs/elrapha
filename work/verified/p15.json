@@ -1,0 +1,96 @@
+[
+  {
+    "id": "p15_01",
+    "pdf_page": 15,
+    "printed_page": "13",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "01",
+    "name_printed": "GAM NAIL BOLT",
+    "name": "GAM Nail Bolt",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.GNBSS",
+    "codes_tit_printed": "S23.GNBTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "10.5mm"
+      },
+      {
+        "label": "Length",
+        "value": "75mm To 120mm (Diff. 5mm)"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": "Same product title and codes (S23.GNBSS / S23.GNBTT) are printed again on p16 (card 01, group FEMUR BONE). Length values printed without decimals ('75mm To 120mm ( Diff. 5mm )'); transcribed as printed. Badge numbering restarts at 01 on this page."
+  },
+  {
+    "id": "p15_02",
+    "pdf_page": 15,
+    "printed_page": "13",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "02",
+    "name_printed": "HELICAL BLADE LOCKING BOLT",
+    "name": "Helical Blade Locking Bolt",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.HBLB4SS",
+    "codes_tit_printed": "S23.HBLB4TT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "Standard"
+      },
+      {
+        "label": "Length",
+        "value": "75.0mm To 120.0mm (Diff. 5.0mm)"
+      },
+      {
+        "label": "Dia.",
+        "value": "12.2mm, 10.5mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "id": "p15_03",
+    "pdf_page": 15,
+    "printed_page": "13",
+    "page_banner": "TRAUMA PRODUCT CATALOGUE",
+    "index_on_page": "03",
+    "name_printed": "NAIL CAP FOR GAM NAIL",
+    "name": "Nail Cap For GAM Nail",
+    "side_options": [],
+    "length_options": [],
+    "group_header": "INTERLOCKING BOLT",
+    "codes_ss_printed": "S23.NCGNSS",
+    "codes_tit_printed": "S23.NCGNSTT",
+    "code_label_anomaly": null,
+    "specs": [
+      {
+        "label": "Size",
+        "value": "0.0mm & Regular"
+      },
+      {
+        "label": "Length",
+        "value": "0.0mm, 5.0mm, 10.0mm, 15.0mm"
+      }
+    ],
+    "indications": [],
+    "image_ok": true,
+    "image_notes": "Shows 4 nail caps of increasing length; all fully inside the crop, no artefacts.",
+    "confidence": "high",
+    "notes": "TIT code is printed 'S23.NCGNSTT' (with an extra 'S' before 'TT', unlike the SS code 'S23.NCGNSS' and the usual SS/TT pattern, which would give 'S23.NCGNTT'); transcribed exactly as printed. Group header reads 'INTERLOCKING BOLT' for a nail cap."
+  }
+]

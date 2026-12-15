@@ -1,0 +1,69 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Elrapha Orthomed",
+    "theme_version": "1.0.0",
+    "theme_author": "Elrapha Orthomed Supplies",
+    "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com"
+  },
+  {
+    "name": "Brand colours",
+    "settings": [
+      { "type": "color", "id": "color_ink", "label": "Ink (headings)", "default": "#1b0f45" },
+      { "type": "color", "id": "color_primary", "label": "Primary (buttons, header)", "default": "#251151" },
+      { "type": "color", "id": "color_purple", "label": "Royal purple", "default": "#4e2f85" },
+      { "type": "color", "id": "color_violet", "label": "Violet", "default": "#754392" },
+      { "type": "color", "id": "color_sky", "label": "Sky blue", "default": "#3a8dc9" },
+      { "type": "color", "id": "color_magenta", "label": "Magenta accent", "default": "#c5187a" },
+      { "type": "color", "id": "color_pale", "label": "Pale blue background", "default": "#eef3fc" },
+      { "type": "color", "id": "color_tile", "label": "Product tile background", "default": "#edf2fb" }
+    ]
+  },
+  {
+    "name": "Logo & social image",
+    "settings": [
+      { "type": "image_picker", "id": "logo", "label": "Logo for structured data", "info": "Leave empty to use the bundled logo." },
+      { "type": "image_picker", "id": "favicon", "label": "Favicon", "info": "Leave empty to use the bundled Elrapha mark." },
+      { "type": "image_picker", "id": "share_image", "label": "Default social sharing image", "info": "Leave empty to use the bundled 1200×630 image." }
+    ]
+  },
+  {
+    "name": "Business details",
+    "settings": [
+      { "type": "paragraph", "content": "Only enter verified business details. Empty fields are hidden and left out of structured data." },
+      { "type": "text", "id": "brand_tagline", "label": "Tagline", "default": "Supporting Mobility, Enhancing Care" },
+      { "type": "text", "id": "brand_promise", "label": "Promise line", "default": "Precision. Innovation. Quality." },
+      { "type": "text", "id": "contact_phone_display", "label": "Phone (as displayed)", "default": "0119 277 429" },
+      { "type": "text", "id": "contact_phone_e164", "label": "Phone (international format for links)", "default": "+254119277429" },
+      { "type": "text", "id": "contact_email", "label": "Email", "default": "elraphaorthomed@gmail.com" },
+      { "type": "text", "id": "quote_email", "label": "Quote email (optional)", "info": "Used by the 'Send with email app' button. Defaults to Email." },
+      { "type": "text", "id": "whatsapp_number", "label": "WhatsApp number (optional)", "info": "International format, e.g. +2547XXXXXXXX. Leave empty unless the number is on WhatsApp Business." },
+      { "type": "text", "id": "website_display", "label": "Website (as displayed)", "default": "www.elraphaorthomed.com" },
+      { "type": "textarea", "id": "business_address", "label": "Office address (optional)", "info": "Not printed in the catalogue. Add only when confirmed." },
+      { "type": "textarea", "id": "seo_org_description", "label": "Organisation description (structured data)", "default": "Elrapha Orthomed Supplies is committed to providing high-quality orthopaedic implants and medical devices that meet international standards of safety, reliability, and performance, serving healthcare delivery across Kenya and the East African region." },
+      { "type": "textarea", "id": "seo_default_description", "label": "Default meta description", "default": "Orthopaedic trauma implants from Elrapha Orthomed Supplies, Kenya: interlocking nails, locked and non-locked plates, femoral neck systems and screws in stainless steel and titanium. Search by catalogue number and request a quote." }
+    ]
+  },
+  {
+    "name": "Selling & quotes",
+    "settings": [
+      { "type": "checkbox", "id": "enable_checkout", "label": "Enable native checkout for priced items", "default": true, "info": "Products are only purchasable when priced above zero, in stock and not tagged with the quote-only tag." },
+      { "type": "text", "id": "quote_only_tag", "label": "Quote-only product tag", "default": "quote-only" },
+      { "type": "checkbox", "id": "show_price_filters", "label": "Show price and stock filters", "default": false, "info": "Leave off while products are priced on quotation. When on, price and availability filters and price sorting appear on collection and search pages." },
+      { "type": "url", "id": "quote_page_url", "label": "Quote page", "info": "Page using the 'page.quote' template. Defaults to /pages/quote." }
+    ]
+  },
+  {
+    "name": "Social media",
+    "settings": [
+      { "type": "paragraph", "content": "Add official profiles only. Used in the footer and Organization structured data (sameAs)." },
+      { "type": "url", "id": "social_facebook", "label": "Facebook" },
+      { "type": "url", "id": "social_instagram", "label": "Instagram" },
+      { "type": "url", "id": "social_linkedin", "label": "LinkedIn" },
+      { "type": "url", "id": "social_x", "label": "X (Twitter)" },
+      { "type": "url", "id": "social_youtube", "label": "YouTube" },
+      { "type": "url", "id": "social_tiktok", "label": "TikTok" }
+    ]
+  }
+]

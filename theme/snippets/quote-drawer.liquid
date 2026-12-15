@@ -1,0 +1,17 @@
+{%- comment -%} Quote list drawer (populated by theme.js from the browser's saved quote list). {%- endcomment -%}
+<div class="drawer" id="QuoteDrawer" hidden data-drawer>
+  <div class="drawer__overlay" data-drawer-close></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="QuoteDrawerTitle">
+    <div class="drawer__head">
+      <h2 id="QuoteDrawerTitle">{{ 'quote.title' | t }} <span class="badge-count" data-quote-count data-count="0">0</span></h2>
+      <button type="button" class="icon-btn" data-drawer-close aria-label="{{ 'general.close' | t }}">{% render 'icon', name: 'close' %}</button>
+    </div>
+    <div class="drawer__body" data-quote-drawer-items>
+      <p class="predictive__empty">{{ 'quote.empty' | t }}</p>
+    </div>
+    <div class="drawer__foot">
+      <a class="btn btn--grad btn--block" href="{{ settings.quote_page_url | default: '/pages/quote' }}">{% render 'icon', name: 'quote' %}{{ 'quote.review_and_send' | t }}</a>
+      <a class="btn btn--ghost btn--block" href="{{ routes.collections_url }}">{{ 'quote.keep_browsing' | t }}</a>
+    </div>
+  </div>
+</div>
